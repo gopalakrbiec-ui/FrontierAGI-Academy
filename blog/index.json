@@ -1,6 +1,96 @@
 {
   "posts": [
     {
+      "slug": "ent-agents-map",
+      "title": "Agents in the Enterprise: Which Work Can Agents Take On?",
+      "excerpt": "Four tests for which work agents can take on, what McKinsey, Gartner and the MIT NANDA report say about adoption, claims vs evidence, and an industry × workflow readiness map.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "🏢",
+      "featured": false
+    },
+    {
+      "slug": "ent-agents-workflows",
+      "title": "Six Workflows, Step by Step: Where Agents Save Money and Where They Don’t",
+      "excerpt": "Customer service, invoices, IT desk, insurance claims, KYC and recruitment screening step by step, with a runnable cost model showing savings and payback.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "🔄",
+      "featured": false
+    },
+    {
+      "slug": "ent-agents-industries",
+      "title": "Agents Industry by Industry: Banking, Insurance, Healthcare, Retail and More",
+      "excerpt": "Banking, insurance, healthcare, retail, telecoms, manufacturing, public sector, professional services, IT services and software: first workflows, company examples and brakes.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "🏭",
+      "featured": false
+    },
+    {
+      "slug": "ent-agents-jobs",
+      "title": "Agents and Jobs: Replace, Reshape or Redeploy?",
+      "excerpt": "What Klarna, IBM, Salesforce and Indian IT firms said about agents and jobs, replace vs not backfill vs reshape vs reverse, and a runnable headcount model.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "👥",
+      "featured": false
+    },
+    {
+      "slug": "ent-agents-bets",
+      "title": "Who Is Betting on Enterprise Agents, and Where the Next Products Are",
+      "excerpt": "Platform bets (Salesforce, ServiceNow, Microsoft, Google, Amazon), vertical start-ups, labs and services firms, and a runnable score for where the next agent products are.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "🎯",
+      "featured": false
+    },
+    {
+      "slug": "ent-agents-consulting",
+      "title": "Is There Room for AI Consulting? How Firms Buy and Who Gets Paid",
+      "excerpt": "How enterprises buy agents, pilot purgatory, who sells the help (consultancies, Indian IT, boutiques, FDEs), business models and a playbook for an agent consultancy.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "emoji": "🤝",
+      "featured": false
+    },
+    {
       "slug": "local-agents-landscape",
       "title": "Open-Weight and On-Device Agents: Why Run Your Own Model?",
       "excerpt": "What open-weight means, why teams run their own model (privacy, cost, control, offline, sovereignty), how fast open releases have grown in our data, and the trade-off against frontier APIs.",

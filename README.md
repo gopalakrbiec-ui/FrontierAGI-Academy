@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**431 articles** · **49 series** · **48 interactive maps** + **11 series hubs** · newest post 2026-11-29
+**437 articles** · **50 series** · **49 interactive maps** + **11 series hubs** · newest post 2026-11-29
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -110,11 +110,15 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html"><img src="assets/readme/agent-companies.webp" alt="Who Makes Money From Agents" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html">Who Makes Money From Agents</a></b><br>Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.<br><sub>Data: <code>data/agent-companies.json</code></sub></td>
-<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-opportunity-map.html"><img src="assets/readme/agent-opportunity-map.webp" alt="The Agent Opportunity Map" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-opportunity-map.html">The Agent Opportunity Map</a></b><br>Ten industries × eight workflows: where agents can do the work today, how crowded the market is, and where the next products are.<br><sub>Data: <code>data/enterprise-agents.json</code></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -563,6 +567,20 @@ Who sells agents for one industry, what they have raised and earned (as reported
 | 2 | 🎧 [Support Agents: Sierra, Decagon, Fin and Paying Per Resolution](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-support.html) | 6 min |
 | 3 | ⚖️ [Legal and Code Agents: Harvey, Legora, Cursor and Cognition](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-legal-code.html) | 5 min |
 | 4 | 📈 [The Business of Agent Companies: Pricing, Margins, Moats and the Labs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-business.html) | 5 min |
+
+#### 🏢 Agents in the Enterprise: Workflows, Industries, Jobs and Consulting
+
+Four tests for which work agents can take, survey evidence vs company claims, six workflows with a runnable cost model, ten industries, the Klarna, IBM and Salesforce job claims with a headcount model, the platform bets, an opportunity score, and the consulting market.  
+<sub>6 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🏢 [Agents in the Enterprise: Which Work Can Agents Take On?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-map.html) | 6 min |
+| 2 | 🔄 [Six Workflows, Step by Step: Where Agents Save Money and Where They Don’t](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-workflows.html) | 6 min |
+| 3 | 🏭 [Agents Industry by Industry: Banking, Insurance, Healthcare, Retail and More](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-industries.html) | 6 min |
+| 4 | 👥 [Agents and Jobs: Replace, Reshape or Redeploy?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-jobs.html) | 5 min |
+| 5 | 🎯 [Who Is Betting on Enterprise Agents, and Where the Next Products Are](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-bets.html) | 5 min |
+| 6 | 🤝 [Is There Room for AI Consulting? How Firms Buy and Who Gets Paid](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-consulting.html) | 5 min |
 
 #### 🏭 Inside the Software Factory: How Agent Fleets Ship Code
 

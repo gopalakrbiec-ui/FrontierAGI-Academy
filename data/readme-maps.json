@@ -268,6 +268,13 @@
           "data": "data/agent-companies.json"
         },
         {
+          "name": "The Agent Opportunity Map",
+          "page": "agent-opportunity-map",
+          "line": "Ten industries × eight workflows: where agents can do the work today, how crowded the market is, and where the next products are.",
+          "shot": "agent-opportunity-map.webp",
+          "data": "data/enterprise-agents.json"
+        },
+        {
           "name": "The Agent Incident Timeline",
           "page": "agent-incidents",
           "line": "Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.",

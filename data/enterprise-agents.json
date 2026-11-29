@@ -1,0 +1,641 @@
+{
+ "about": "Industry × workflow grid for pages/agent-opportunity-map.html and the Agents in the Enterprise series. 'ready' (0–3) = how much of the workflow agents can do today with checks; 'crowd' (0–3) = vendor competition. Both are OUR READING, built from the four tests in Part 1, not survey data. Notes cite sources where marked.",
+ "industries": [
+  [
+   "bank",
+   "Banking"
+  ],
+  [
+   "ins",
+   "Insurance"
+  ],
+  [
+   "health",
+   "Healthcare"
+  ],
+  [
+   "retail",
+   "Retail & e-commerce"
+  ],
+  [
+   "telco",
+   "Telecoms"
+  ],
+  [
+   "mfg",
+   "Manufacturing & logistics"
+  ],
+  [
+   "pub",
+   "Public sector"
+  ],
+  [
+   "prof",
+   "Legal & professional services"
+  ],
+  [
+   "itsvc",
+   "IT services & BPO"
+  ],
+  [
+   "soft",
+   "Software & tech"
+  ]
+ ],
+ "workflows": [
+  [
+   "cs",
+   "Customer service"
+  ],
+  [
+   "bo",
+   "Finance & back office"
+  ],
+  [
+   "it",
+   "IT & software"
+  ],
+  [
+   "sm",
+   "Sales & marketing"
+  ],
+  [
+   "hr",
+   "HR & recruiting"
+  ],
+  [
+   "lc",
+   "Legal & compliance"
+  ],
+  [
+   "ops",
+   "Supply chain & operations"
+  ],
+  [
+   "ra",
+   "Research & analysis"
+  ]
+ ],
+ "cells": [
+  {
+   "ind": "bank",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": "Servicing: JPMorgan reports its EVEE assistant cut servicing calls per account by nearly 30% (company claim ⚠️; an assistant, not an agent)."
+  },
+  {
+   "ind": "bank",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "bank",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "bank",
+   "wf": "sm",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "bank",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "bank",
+   "wf": "lc",
+   "ready": 2,
+   "crowd": 2,
+   "note": "KYC onboarding: JPMorgan, ING and Standard Chartered describe agentic KYC; Bank of Singapore drafts source-of-wealth memos with agents (Risk.net ⚠️)."
+  },
+  {
+   "ind": "bank",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "bank",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 1,
+   "note": "Claims intake and triage: reading claim forms, checking policy cover, routing; insurers name claims among top agent targets (Accenture survey via Banking Dive ⚠️)."
+  },
+  {
+   "ind": "ins",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "sm",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "lc",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "ops",
+   "ready": 2,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "ins",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "cs",
+   "ready": 2,
+   "crowd": 3,
+   "note": "Ambient notes (Abridge) and patient messaging; clinicians sign off."
+  },
+  {
+   "ind": "health",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": "Prior authorisation, coding and billing: high cost, rule-heavy, but regulated and audited."
+  },
+  {
+   "ind": "health",
+   "wf": "it",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "sm",
+   "ready": 1,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "health",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "sm",
+   "ready": 3,
+   "crowd": 3,
+   "note": "Product content, campaign copy, merchandising analytics."
+  },
+  {
+   "ind": "retail",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "ops",
+   "ready": 2,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "retail",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": "High-volume support and billing queries; strong case for voice agents."
+  },
+  {
+   "ind": "telco",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "sm",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "ops",
+   "ready": 2,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "telco",
+   "wf": "ra",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "cs",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "it",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "sm",
+   "ready": 1,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "hr",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "mfg",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": "Planning and exceptions handling: data spread across ERP and suppliers; fewer proven agent products (our reading)."
+  },
+  {
+   "ind": "mfg",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "cs",
+   "ready": 2,
+   "crowd": 1,
+   "note": "Citizen chatbots: NYC MyCity gave illegal advice in 2024; see Agent Failures."
+  },
+  {
+   "ind": "pub",
+   "wf": "bo",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "it",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "sm",
+   "ready": 0,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "hr",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "pub",
+   "wf": "ra",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "cs",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "it",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "sm",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "lc",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "prof",
+   "wf": "ra",
+   "ready": 3,
+   "crowd": 3,
+   "note": "Legal research, due diligence, document review (Harvey, Legora)."
+  },
+  {
+   "ind": "itsvc",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": "BPO contact centres face direct substitution; Indian IT reports AI deals as most of new wins (company figures ⚠️)."
+  },
+  {
+   "ind": "itsvc",
+   "wf": "bo",
+   "ready": 3,
+   "crowd": 2,
+   "note": "Back-office outsourcing (invoices, reconciliations) is where agents compete with per-person contracts."
+  },
+  {
+   "ind": "itsvc",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "itsvc",
+   "wf": "sm",
+   "ready": 2,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "itsvc",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "itsvc",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "itsvc",
+   "wf": "ops",
+   "ready": 2,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "itsvc",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "cs",
+   "ready": 3,
+   "crowd": 3,
+   "note": "Support agents sold per resolution (Fin, Sierra, Decagon); see Agents as Products."
+  },
+  {
+   "ind": "soft",
+   "wf": "bo",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "it",
+   "ready": 3,
+   "crowd": 3,
+   "note": "Coding agents and software factories; see the Software Factory series."
+  },
+  {
+   "ind": "soft",
+   "wf": "sm",
+   "ready": 3,
+   "crowd": 3,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "hr",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "lc",
+   "ready": 1,
+   "crowd": 2,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "ops",
+   "ready": 1,
+   "crowd": 1,
+   "note": ""
+  },
+  {
+   "ind": "soft",
+   "wf": "ra",
+   "ready": 2,
+   "crowd": 2,
+   "note": ""
+  }
+ ]
+}

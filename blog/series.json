@@ -361,6 +361,20 @@
       ]
     },
     {
+      "id": "sec-enterprise",
+      "title": "Agents in the Enterprise: Workflows, Industries, Jobs and Consulting",
+      "short": "Agents in the Enterprise",
+      "icon": "🏢",
+      "slugs": [
+        "ent-agents-map",
+        "ent-agents-workflows",
+        "ent-agents-industries",
+        "ent-agents-jobs",
+        "ent-agents-bets",
+        "ent-agents-consulting"
+      ]
+    },
+    {
       "id": "sec-softwarefactory",
       "title": "Inside the Software Factory: How Agent Fleets Ship Code",
       "short": "Inside the Software Factory",
