@@ -18,3 +18,15 @@ tbl(['Question', 'Short answer'], [
 ['Will platforms win everything?', 'They have distribution; vertical products win where depth matters (our reading).'],
 ['Is it too late to start?', 'Not in under-served workflows; it is late for general support chat.'],
 ['What do investors look for?', 'Revenue retention, outcome evidence, low deployment cost per customer.']]))
+sec('pitch5', 'A one-page pitch for an agent product (template)',
+tbl(['Line', 'Fill in'], [
+['Workflow', 'One workflow, named in the buyer’s words'],
+['Today’s cost', 'Volume × minutes × loaded cost'],
+['Agent share and review time', 'From a pilot or test set, not a guess'],
+['What stays with people', 'Accountable decisions, exceptions'],
+['Integrations', 'The systems you read and write'],
+['Proof', 'Eval results and one reference customer'],
+['Price', 'Per outcome, per task or platform fee']]) +
+'<p>Use the <a href="ent-agents-workflows.html">cost model</a> for the numbers and the opportunity script above for whether the market is worth entering.</p>')
+sec('mistakes5', 'Mistakes in picking the opportunity (our reading)',
+pts('Choosing a workflow because the demo is impressive, not because the work is expensive and checkable.', 'Entering support chat late, against well-funded incumbents and the platforms.', 'Ignoring who owns the data: a platform vendor can ship your feature.', 'Underestimating sales cycles and security reviews in regulated industries.'))

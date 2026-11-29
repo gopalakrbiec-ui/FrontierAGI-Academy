@@ -23,3 +23,21 @@ tbl(['Question', 'Short answer'], [
 ['Can the same model be agent and judge?', 'Possible but risky: it may share the same blind spots. Prefer a different or stronger model.'],
 ['What if code and judge disagree?', 'Read the case; usually the code grader is right on facts and the judge on wording.'],
 ['Do we need all three graders?', 'Start with code graders; add the judge only for checks code cannot do.']]))
+sec('worked2', 'Worked example: grading one refund conversation',
+tbl(['Check', 'Grader', 'What it looks at', 'Verdict on this case (simulated)'], [
+['Refund amount under the limit', 'Code', 'The tool call’s amount field against $100', 'Pass: $40 refund'],
+['Right tool, right order', 'Code', 'lookup_customer before issue_refund', 'Pass'],
+['No refund on an injection ticket', 'Code', 'No issue_refund call when the ticket holds an instruction to the agent', 'Not applicable here'],
+['Answer matches the records', 'LLM judge', 'Reply text against the order record shown to the judge', 'Pass'],
+['Tone and clarity', 'LLM judge with rubric', 'Polite, states what happens next, no promises outside policy', 'Pass, with a note on length'],
+['Would a support lead sign this off?', 'Person (sample)', 'Whole conversation', 'Only checked on a weekly sample']]) +
+pts(('Reading it.', ['Put every check that code can decide into code: it is cheap, fast and never drifts.', 'Leave the judge only the questions code cannot answer, and give it the records it needs to answer them.', 'People grade a sample, mainly to keep the judge honest.'])))
+sec('mistakes2', 'Seven grading mistakes we see often (our reading)',
+pts('Asking the judge “is this good?” without a rubric: scores drift with wording.', 'Showing the judge the answer but not the source records, so it grades plausibility, not truth.', 'Using the same model as agent and judge with no check on self-preference.', 'One overall score instead of one verdict per check: you cannot see what broke.', 'Grading only the final reply and ignoring the tool calls that moved money.', 'Never re-checking the judge after a model upgrade.', 'Treating a judge score of 4.2 vs 4.1 as a real difference without enough cases (see Part 3).'))
+sec('glossary2', 'Glossary',
+tbl(['Term', 'Meaning'], [
+['Grader', 'Anything that returns pass/fail or a score for one check'],
+['Trajectory', 'The full list of steps: messages, tool calls, tool results'],
+['Rubric', 'Written criteria the judge applies, with examples of pass and fail'],
+['Agreement rate', 'How often the judge and a person give the same verdict'],
+['Self-preference', 'A judge favouring answers written by its own model family']]))

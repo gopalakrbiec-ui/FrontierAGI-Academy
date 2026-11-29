@@ -22,3 +22,14 @@ tbl(['Question', 'Short answer'], [
 ['Does constrained decoding hurt quality?', 'It can slightly, by forcing tokens the model would not pick; test it (our reading).'],
 ['How small can a tool-calling model be?', 'Depends on the task; measure on your test set rather than trusting a size rule.'],
 ['Can a small model supervise a big one?', 'Rarely useful; the usual direction is big model plans, small models execute narrow steps.']]))
+sec('route3', 'Routing between a small and a big model',
+tbl(['Step', 'Small local model', 'Big model (API or self-hosted)'], [
+['Classify the ticket', '✓', ''],
+['Extract order id and amount', '✓ with a schema', ''],
+['Look up records', 'Tool call', ''],
+['Decide refund under the limit', '✓ rule-based check after', ''],
+['Write a tricky reply or handle an angry customer', '', '✓'],
+['Anything flagged low-confidence', '', '✓']]) +
+'<p>Our reading: send the easy, frequent, checkable steps to the small model and the rare hard ones to the big one. Measure the split with the <a href="eval-agent-gates.html">eval gate</a>.</p>')
+sec('mistakes3', 'Small-model mistakes',
+pts('Giving a small model twenty tools at once; give it the two it needs for this step.', 'Free-text tool calls without a schema the runtime enforces.', 'Long, multi-goal prompts; split into steps.', 'No fallback when the output fails validation.', 'Judging it on a chat demo instead of your own test cases.'))

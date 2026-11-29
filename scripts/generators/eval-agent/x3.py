@@ -20,3 +20,16 @@ tbl(['Question', 'Short answer'], [
 ['Is 100% realistic?', 'Not for real agents on a hard set; aim for 100% on safety slices and a stable bar elsewhere.'],
 ['Should the gate use averages or every-run passes?', 'Every-run passes for safety slices; averages are fine for tone.'],
 ['How long should a full run take?', 'Minutes for a set this size; parallelise runs if it gets slow.']]))
+sec('walk3', 'Walking through one release decision',
+pts(('The situation (simulated).', ['v2 fixes the $150 threshold bug and the ungrounded answers from v1, so its overall pass rate is higher.', 'But the regressions outline on the map shows cases v1 passed and v2 fails: the 25-day refund window bug.']),
+('What the gate says.', ['Overall better is not enough: any regression in the money-moving slice blocks the release.', 'The fix is a v3 with a guard, re-run on all 40 cases × 5 runs, then the gate again.']),
+('What a team would write in the release note.', ['What changed, the pass rate with its interval, every regression and how it was resolved, and who approved.'])))
+sec('mistakes3', 'Comparison mistakes (our reading)',
+pts('Running each version once: agent runs vary, so one run can flatter or punish a version.', 'Changing the test set between versions, so the numbers no longer compare.', 'Reporting only the average and hiding the slice that got worse.', 'Ignoring cost and latency: a version that passes more but costs three times as much may not ship.', 'Letting the person who made the change also approve the gate.'))
+sec('glossary3', 'Glossary',
+tbl(['Term', 'Meaning'], [
+['pass@1', 'Share of runs that pass on the first try, averaged over cases'],
+['Passes all k', 'Share of cases that pass in every one of k runs: a consistency measure'],
+['Wilson interval', 'A range for a pass rate that behaves well with small samples'],
+['Regression', 'A case the previous version passed and the new one fails'],
+['Release gate', 'Written rules that decide whether a version may ship']]))

@@ -16,3 +16,12 @@ tbl(['Question', 'Short answer'], [
 ['Will agents take my job?', 'More likely parts of it first; roles built around checking and owning outcomes grow.'],
 ['Which jobs are safest?', 'Ones with physical work, in-person care, accountability for decisions, or deep relationships (our reading).'],
 ['Did Klarna fail?', 'It reversed part of an AI-first push after service suffered, by its CEO’s own account; agents still handle much of its support.']]))
+sec('worked4b', 'Worked example: one team’s choices (made up)',
+tbl(['Year', 'Agent share of tickets', 'What the company did', 'Effect on people'], [
+['1', '25%', 'Hiring freeze; agents on password and order-status tickets', 'Attrition not replaced'],
+['2', '50%', 'Ten people retrained as escalation and quality leads', 'Smaller team, new roles'],
+['3', '65%', 'Satisfaction dips on complex cases; human route made easier', 'Some rehiring for complex work'],
+['4', '75%', 'Agent operations team formed', 'Team about half its old size']]) +
+'<p>Made up, but it combines the four patterns above: not backfill, reshape, a partial reverse, and new roles.</p>')
+sec('mistakes4b', 'Mistakes companies make (our reading)',
+pts('Announcing cuts before the agent has proven quality on real cases.', 'Measuring cost per ticket and ignoring repeat contacts and complaints.', 'Removing the human route entirely.', 'Not training the remaining staff for the new exception-heavy work.', 'Losing the experienced people who know the edge cases the agent fails on.'))

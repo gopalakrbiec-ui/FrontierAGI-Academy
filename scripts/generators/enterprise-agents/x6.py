@@ -14,3 +14,7 @@ tbl(['Question', 'Short answer'], [
 ['Should a consultancy build its own product?', 'Often yes, as reusable components; a full product competes with your clients’ vendors.'],
 ['How to avoid pilot purgatory?', 'Real data, production intent, agreed success criteria and an owner from day one.'],
 ['Will big consultancies dominate?', 'In large programmes; boutiques win on speed and focus (our reading).']]))
+sec('worked6', 'Worked example: a first year for a small agent studio (made up)',
+pts('Months 1–2: pick insurance claims intake; build a reference agent on synthetic claims with an eval set.', 'Months 3–5: one fixed-price pilot at a mid-size insurer, on real documents, with agreed success criteria.', 'Months 6–9: production build with approvals and monitoring; a second pilot at a similar insurer reusing 60% of the components (our assumption).', 'Months 10–12: move the first client to a monthly operations fee; publish a case study with the client’s approval.', 'The lesson: depth in one workflow compounds; each new client is cheaper to serve.'))
+sec('mistakes6', 'Consultancy mistakes (our reading)',
+pts('Selling strategy decks with no build capability behind them.', 'Pilots on sample data that cannot move to production.', 'Keeping the client’s prompts and eval sets as your property, which kills trust.', 'Pricing on outcomes before you have measured agent performance.', 'Taking every industry; generalists struggle to show references.'))

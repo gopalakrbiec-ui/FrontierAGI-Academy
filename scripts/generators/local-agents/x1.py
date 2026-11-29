@@ -15,3 +15,19 @@ tbl(['Question', 'Short answer'], [
 ['Is open-weight the same as free?', 'The weights cost nothing to download; hardware, power and people do not.'],
 ['Can I fine-tune open models?', 'Yes, licence permitting; that is one of the main reasons to use them.'],
 ['Will open models catch up with closed ones?', 'They have repeatedly reached earlier closed tiers within months in our data; whether that continues is open.']]))
+sec('choose1', 'Picking a model family: what to compare',
+tbl(['Question', 'Why it matters'], [
+['What does the licence allow?', 'Some licences restrict commercial use, user counts or competing products'],
+['Total and active parameters', 'Total sets memory; active sets speed (see above)'],
+['Context length actually supported', 'The figure in the model card vs what your runtime and memory allow'],
+['Tool calling format', 'Whether the runtime and your framework understand it'],
+['Languages', 'Matters for Indic and other non-English work'],
+['Sizes in the family', 'A small sibling for routing or drafts, a big one for hard steps']]) +
+'<p>These are the questions; the answers change with every release, so check the model card and licence text itself.</p>')
+sec('glossary1', 'Glossary',
+tbl(['Term', 'Meaning'], [
+['Open weights', 'The trained numbers are downloadable; training data and code may not be'],
+['Open source (for AI)', 'Weights, code and enough data detail to rebuild: stricter than open weights'],
+['Quantisation', 'Storing weights with fewer bits to save memory'],
+['MoE', 'Mixture of experts: only some parameters run for each token'],
+['Inference runtime', 'The program that loads the model and serves tokens']]))
