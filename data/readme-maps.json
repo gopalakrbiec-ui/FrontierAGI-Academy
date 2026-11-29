@@ -254,6 +254,13 @@
           "data": "in-page"
         },
         {
+          "name": "Who Makes Money From Agents",
+          "page": "agent-companies",
+          "line": "Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.",
+          "shot": "agent-companies.webp",
+          "data": "data/agent-companies.json"
+        },
+        {
           "name": "Timeline of Harness Systems",
           "page": "harness-timeline",
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",

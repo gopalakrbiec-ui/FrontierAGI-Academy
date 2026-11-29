@@ -336,6 +336,18 @@
       ]
     },
     {
+      "id": "sec-vertical",
+      "title": "Vertical Agent Companies: Support, Legal, Code and the Business Underneath",
+      "short": "Vertical Agent Companies",
+      "icon": "💼",
+      "slugs": [
+        "vertical-agents-map",
+        "vertical-agents-support",
+        "vertical-agents-legal-code",
+        "vertical-agents-business"
+      ]
+    },
+    {
       "id": "sec-softwarefactory",
       "title": "Inside the Software Factory: How Agent Fleets Ship Code",
       "short": "Inside the Software Factory",

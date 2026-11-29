@@ -1,0 +1,125 @@
+{
+ "about": "Vertical agent companies for pages/agent-companies.html and the Vertical Agent Companies series. Figures as reported on 29 Nov 2026; most are press or tracker estimates (sec=1 = secondary). autonomy is our reading: 1 copilot/answers, 2 agent doing tasks with a human, 3 sold on outcomes done by the agent. Private-company figures are unaudited.",
+ "fields": [
+  "name",
+  "vertical",
+  "autonomy",
+  "valuation_busd",
+  "valuation_date",
+  "arr_busd",
+  "arr_date",
+  "pricing",
+  "src",
+  "note"
+ ],
+ "items": [
+  [
+   "Sierra",
+   "Support",
+   3,
+   15.8,
+   "2026-05",
+   0.4,
+   "2026-10",
+   "outcome",
+   "https://siliconangle.com/2026/05/04/ai-agent-startup-sierra-valued-15b-new-950m-funding-round",
+   "$950M round May 2026 (reported ~$15B–15.8B). ARR ~$400M Oct 2026 is a Sacra estimate / company post ⚠️. Charges for resolved conversations; ~$1.50 per resolution is one secondary source ⚠️."
+  ],
+  [
+   "Decagon",
+   "Support",
+   3,
+   4.5,
+   "2026-01",
+   null,
+   null,
+   "usage",
+   "https://www.bloomberg.com/news/articles/2026-01-28/ai-customer-support-startup-decagon-valued-at-4-5-billion",
+   "$250M Series D at $4.5B, Jan 2026. Offers per-conversation (most customers, per Decagon) or per-resolution pricing; rates not published."
+  ],
+  [
+   "Intercom Fin",
+   "Support",
+   3,
+   null,
+   null,
+   null,
+   null,
+   "outcome",
+   "https://fin.ai/pricing",
+   "$0.99 per outcome on Intercom's pricing page. Fin revenue estimates vary widely ⚠️; a Salesforce acquisition was reported in one source and is unconfirmed ⚠️."
+  ],
+  [
+   "Harvey",
+   "Legal",
+   2,
+   11,
+   "2026-03",
+   0.3,
+   "2026-05",
+   "seat",
+   "https://www.sacra.com/c/harvey",
+   "$200M at $11B, Mar 2026; ~$300M ARR May 2026 (Sacra estimate ⚠️). Per-seat pricing (Bloomberg). Multi-model: Anthropic, Google DeepMind and OpenAI models (Harvey's blog)."
+  ],
+  [
+   "Legora",
+   "Legal",
+   2,
+   5.6,
+   "2026",
+   0.1,
+   "2026-04",
+   "seat",
+   "https://www.sacra.com/c/harvey",
+   "$100M ARR Apr 2026 (company-reported, via Sacra ⚠️), valued at $5.6B at its Series D ⚠️. Pricing model not confirmed; seat shown as our reading."
+  ],
+  [
+   "Cursor (Anysphere)",
+   "Code",
+   2,
+   60,
+   "2026-06",
+   4.0,
+   "2026-06",
+   "usage",
+   "https://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue",
+   "Passed $2B annualised revenue Feb 2026 (Bloomberg, TechCrunch); ~$4B by Jun 2026 (Dealroom ⚠️). $60B = reported all-stock acquisition by SpaceX, Jun 2026 ⚠️. Seats with usage-based model allowances."
+  ],
+  [
+   "Cognition (Devin, Windsurf)",
+   "Code",
+   3,
+   26,
+   "2026-05",
+   0.49,
+   "2026-05",
+   "usage",
+   "https://siliconangle.com/2026/05/27/vibe-coding-startup-cognition-doubles-valuation-new-1b-round/",
+   "$1B+ at $26B, May 2026; ~$492M ARR May 2026 (reported ⚠️; later reports of $900M–$1B conflict). Bought Windsurf in 2025. Devin is priced on agent compute units ⚠️."
+  ],
+  [
+   "Abridge",
+   "Healthcare",
+   2,
+   5.3,
+   "2025-06",
+   0.1,
+   "2025",
+   "seat",
+   "https://sacra.com/c/abridge/",
+   "$300M Series E at $5.3B, Jun 2025; $316M extension Apr 2026 at the same price ⚠️. ~$100M revenue 2025 (Sacra ⚠️). Ambient clinical notes, sold to health systems."
+  ],
+  [
+   "OpenEvidence",
+   "Healthcare",
+   1,
+   12,
+   "2026-01",
+   null,
+   null,
+   "free",
+   "https://news.crunchbase.com/venture/openevidence-ai-doctors-doubles-valuation-seriesd/",
+   "$250M Series D at $12B, Jan 2026 (a later $15B report is unconfirmed ⚠️). Free for verified clinicians, funded by advertising ⚠️. A search and answer tool more than an agent (our reading)."
+  ]
+ ]
+}

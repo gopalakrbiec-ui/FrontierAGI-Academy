@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**415 articles** · **45 series** · **44 interactive maps** + **11 series hubs** · newest post 2026-11-28
+**419 articles** · **46 series** · **45 interactive maps** + **11 series hubs** · newest post 2026-11-29
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -106,7 +106,11 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html"><img src="assets/readme/voice-call-latency.webp" alt="A Voice Call, Millisecond by Millisecond" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html">A Voice Call, Millisecond by Millisecond</a></b><br>One turn of a support call as a latency waterfall; switch architecture, line, tools and interruptions.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html"><img src="assets/readme/agent-companies.webp" alt="Who Makes Money From Agents" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html">Who Makes Money From Agents</a></b><br>Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.<br><sub>Data: <code>data/agent-companies.json</code></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -437,8 +441,6 @@ When to use more than one agent and how to arrange them: chains, routers, parall
 Read from the specifications themselves: the protocol stack and which ones you need, MCP in depth (including the 2026 stateless revision), A2A 1.0 in depth, and agent payments compared: ACP, UCP, AP2 mandates and x402.  
 <sub>4 articles</sub>
 
-🆕 *Newest series.*
-
 | # | Article | Read |
 |---|---|---|
 | 1 | 🗺️ [Agent Protocols, Mapped: MCP, A2A, Commerce and Payments](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-protocols-map.html) | 8 min |
@@ -530,6 +532,20 @@ The whole production system, not one product: users, entry point, planner and sp
 | 3 | 🟦 [A Production-Ready AI Agent on Azure, Layer by Layer](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-blueprint-azure.html) | 10 min |
 | 4 | 🐧 [A Production-Ready AI Agent, Open-Source and Self-Hosted](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-blueprint-oss.html) | 10 min |
 | 5 | ⚖️ [Production AI Agents Compared: Google Cloud, AWS, Azure and Open-Source](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-blueprint-compared.html) | 7 min |
+
+#### 💼 Vertical Agent Companies: Support, Legal, Code and the Business Underneath
+
+Who sells agents for one industry, what they have raised and earned (as reported), per-seat vs per-use vs per-outcome pricing with runnable margin models, how legal and code agents are built, moats, and the labs moving up the stack.  
+<sub>4 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💼 [Vertical Agent Companies, Mapped: Who Makes Money From Agents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-map.html) | 7 min |
+| 2 | 🎧 [Support Agents: Sierra, Decagon, Fin and Paying Per Resolution](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-support.html) | 6 min |
+| 3 | ⚖️ [Legal and Code Agents: Harvey, Legora, Cursor and Cognition](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-legal-code.html) | 5 min |
+| 4 | 📈 [The Business of Agent Companies: Pricing, Margins, Moats and the Labs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-business.html) | 5 min |
 
 #### 🏭 Inside the Software Factory: How Agent Fleets Ship Code
 

@@ -1,6 +1,66 @@
 {
   "posts": [
     {
+      "slug": "vertical-agents-map",
+      "title": "Vertical Agent Companies, Mapped: Who Makes Money From Agents",
+      "excerpt": "A map of companies selling agents for one industry: support, legal, code and healthcare, with reported funding and revenue, autonomy levels and the questions of pricing and lab competition.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "7 min",
+      "tags": [
+        "Agents",
+        "Business"
+      ],
+      "emoji": "💼",
+      "featured": false
+    },
+    {
+      "slug": "vertical-agents-support",
+      "title": "Support Agents: Sierra, Decagon, Fin and Paying Per Resolution",
+      "excerpt": "Sierra, Decagon and Intercom Fin: what a support agent does, per-seat vs per-conversation vs per-resolution pricing, a runnable margin model and what counts as resolved.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Business"
+      ],
+      "emoji": "🎧",
+      "featured": false
+    },
+    {
+      "slug": "vertical-agents-legal-code",
+      "title": "Legal and Code Agents: Harvey, Legora, Cursor and Cognition",
+      "excerpt": "Harvey and Legora in law, Cursor and Cognition in code: how they are built and priced, reported figures, and what happens when labs ship their own agents.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Business"
+      ],
+      "emoji": "⚖️",
+      "featured": false
+    },
+    {
+      "slug": "vertical-agents-business",
+      "title": "The Business of Agent Companies: Pricing, Margins, Moats and the Labs",
+      "excerpt": "Why seat pricing breaks when agents do the work, margins after model costs, which moats hold up, valuation multiples, and build vs buy vs lab agent.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Business"
+      ],
+      "emoji": "📈",
+      "featured": false
+    },
+    {
       "slug": "voice-agents-production",
       "title": "Voice Agents in Production: Testing, Cost, Consent and India",
       "excerpt": "Testing voice agents, the metrics that matter, cost per call minute against a human (runnable calculator), consent and disclosure, voice-cloning risks and India’s languages.",
