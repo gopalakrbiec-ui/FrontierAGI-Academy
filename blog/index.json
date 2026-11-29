@@ -1,6 +1,66 @@
 {
   "posts": [
     {
+      "slug": "agent-failures-wrong-answers",
+      "title": "When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays",
+      "excerpt": "Five public cases where chatbot answers cost real money or credibility, from fake court citations (Mata v. Avianca) to Air Canada’s invented refund policy and Cursor’s support bot, and what grounding and labelling would have changed.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "7 min",
+      "tags": [
+        "Agents",
+        "Safety"
+      ],
+      "emoji": "🗣️",
+      "featured": false
+    },
+    {
+      "slug": "agent-failures-injection",
+      "title": "Prompt Injection in the Wild: EchoLeak, GitHub MCP, Supabase and the $1 Tahoe",
+      "excerpt": "Prompt injection against real products: EchoLeak in Microsoft 365 Copilot, the GitHub MCP and Supabase MCP proofs of concept, the $1 Tahoe, the lethal trifecta and the defences that reduce the risk.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Safety"
+      ],
+      "emoji": "🪤",
+      "featured": false
+    },
+    {
+      "slug": "agent-failures-destructive",
+      "title": "Agents That Delete Things: Replit, Gemini CLI, Terraform and Claude Code",
+      "excerpt": "Agents that deleted things: Replit’s production database, Gemini CLI’s lost files, the Amazon Q wiper prompt, a Terraform destroy via Claude Code, user reports, and a runnable replay with four guards.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "7 min",
+      "tags": [
+        "Agents",
+        "Safety"
+      ],
+      "emoji": "🧨",
+      "featured": false
+    },
+    {
+      "slug": "agent-failures-playbook",
+      "title": "Learning From Agent Failures: Patterns, Controls and an Incident Playbook",
+      "excerpt": "Patterns across 14 public incidents, where the fixes belong in the stack, a script that scores your design against every case, a pre-mortem, the first hour of an incident and a report template.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Safety"
+      ],
+      "emoji": "📋",
+      "featured": false
+    },
+    {
       "slug": "vertical-agents-map",
       "title": "Vertical Agent Companies, Mapped: Who Makes Money From Agents",
       "excerpt": "A map of companies selling agents for one industry: support, legal, code and healthcare, with reported funding and revenue, autonomy levels and the questions of pricing and lab competition.",

@@ -37,7 +37,7 @@ s += note(24, H - 12, 'Examples from company pages and press (Fin: Intercom pric
 save('2-pricing.svg', s)
 
 # 3 ARR bars
-rows = [(c[0], c[5], VC[c[1]], f'({c[6]}) ⚠️') for c in D if c[5]]
+rows = [(c[0], c[5], VC[c[1]], f'${c[5]:g}B ({c[6]}) ⚠️') for c in D if c[5]]
 rows.sort(key=lambda r: -r[1])
 hbars('3-arr.svg', 'Reported annualised revenue, $ billions', 'Run-rate figures from press and trackers, 2025–26; not audited, different dates', [(a, b, c, d) for a, b, c, d in rows], 4.4, unit='', W=1100, src='Sources per company in data/agent-companies.json. Cursor ≈ 10× the next company; code agents sell to developers who already pay for tools.')
 s = open(OUT + '3-arr.svg').read()

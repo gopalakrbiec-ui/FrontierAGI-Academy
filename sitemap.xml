@@ -5,6 +5,7 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-architectures.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-layer.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-lifecycle.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-memory.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -88,6 +89,10 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-what-is-adlc.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/after-transformers-current-methods-and-dead-ends.html</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-durable-execution.html</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-destructive.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-injection.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-playbook.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-wrong-answers.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-identity-permissions.html</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-layer-map.html</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-memory-and-planning-patterns.html</loc><lastmod>2026-09-26</lastmod></url>

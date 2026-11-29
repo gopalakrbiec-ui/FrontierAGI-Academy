@@ -261,6 +261,13 @@
           "data": "data/agent-companies.json"
         },
         {
+          "name": "The Agent Incident Timeline",
+          "page": "agent-incidents",
+          "line": "Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.",
+          "shot": "agent-incidents.webp",
+          "data": "data/agent-incidents.json"
+        },
+        {
           "name": "Timeline of Harness Systems",
           "page": "harness-timeline",
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",

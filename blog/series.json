@@ -206,6 +206,7 @@
         "eval-llm-judges",
         "eval-human-arenas",
         "eval-agents-long-tasks",
+        "agent-failures-wrong-answers",
         "eval-safety-capability",
         "eval-score-to-ship"
       ]
@@ -378,6 +379,18 @@
         "adlc-maintenance-improvement",
         "adlc-teams-roles",
         "adlc-playbook"
+      ]
+    },
+    {
+      "id": "sec-failures",
+      "title": "Agent Failures, Case by Case: Wrong Answers, Injection and Destructive Actions",
+      "short": "Agent Failures, Case by Case",
+      "icon": "🚨",
+      "slugs": [
+        "agent-failures-wrong-answers",
+        "agent-failures-injection",
+        "agent-failures-destructive",
+        "agent-failures-playbook"
       ]
     },
     {

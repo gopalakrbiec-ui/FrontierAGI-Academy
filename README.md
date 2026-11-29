@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**419 articles** · **46 series** · **45 interactive maps** + **11 series hubs** · newest post 2026-11-29
+**423 articles** · **47 series** · **46 interactive maps** + **11 series hubs** · newest post 2026-11-29
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -109,8 +109,8 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html"><img src="assets/readme/agent-companies.webp" alt="Who Makes Money From Agents" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html">Who Makes Money From Agents</a></b><br>Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.<br><sub>Data: <code>data/agent-companies.json</code></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -391,7 +391,9 @@ The data that feeds the AI factory, stage by stage: the map → crawling and sou
 #### 🎯 Inside the Evaluation Layer: How Frontier Models Are Tested Before and After They Ship
 
 Every test a model faces, stage by stage: the map → contamination and saturation → LLM judges → humans and arenas → agent and long-task evals → safety and dangerous-capability evals → from score to ship.  
-<sub>7 articles · 🧭 [Hub page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html)</sub>
+<sub>8 articles · 🧭 [Hub page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html)</sub>
+
+🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
@@ -400,8 +402,9 @@ Every test a model faces, stage by stage: the map → contamination and saturati
 | 3 | ⚖️ [Models Grading Models: LLM Judges, Reward Models and How They Get Fooled](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-llm-judges.html) | 22 min |
 | 4 | 🙋 [Humans in the Loop: Arenas, Expert Graders and What a Vote Really Measures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-human-arenas.html) | 23 min |
 | 5 | 🤖 [Grading Agents: Long Tasks, Live Environments and Why Reliability Beats a Single Score](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agents-long-tasks.html) | 24 min |
-| 6 | 🛡️ [Testing for Danger: Dangerous-Capability Evals, Safety Thresholds and Models That Know They Are Being Tested](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-safety-capability.html) | 25 min |
-| 7 | 🚦 [From Score to Ship: How Evaluation Results Become a Launch Decision](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-score-to-ship.html) | 22 min |
+| 6 | 🗣️ [When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-wrong-answers.html) | 7 min |
+| 7 | 🛡️ [Testing for Danger: Dangerous-Capability Evals, Safety Thresholds and Models That Know They Are Being Tested](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-safety-capability.html) | 25 min |
+| 8 | 🚦 [From Score to Ship: How Evaluation Results Become a Launch Decision](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-score-to-ship.html) | 22 min |
 
 #### 🤖 Inside the Agent Layer: The Infrastructure That Runs AI Agents at Scale
 
@@ -426,8 +429,6 @@ What runs between a request and the 400th tool call: the map → sandboxes → d
 
 When to use more than one agent and how to arrange them: chains, routers, parallel voting, evaluator loops, supervisors, hand-offs, debate and hierarchies; how the frameworks implement them; why multi-agent systems fail and what they cost. With two runnable simulations.  
 <sub>4 articles</sub>
-
-🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
@@ -579,6 +580,18 @@ A 12-part series, complete: sixty years of the software lifecycle, what an agent
 | 10 | ♻️ [From SDLC to ADLC, Part 10: Maintenance Becomes Continuous Improvement](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-maintenance-improvement.html) | 7 min |
 | 11 | 👥 [From SDLC to ADLC, Part 11: Teams and Roles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-teams-roles.html) | 7 min |
 | 12 | 🗺️ [From SDLC to ADLC, Part 12: The ADLC Playbook and Maturity Self-Assessment](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-playbook.html) | 7 min |
+
+#### 🚨 Agent Failures, Case by Case: Wrong Answers, Injection and Destructive Actions
+
+Fourteen public incidents with case files (what happened, root cause, fix, cost, source), the lethal trifecta, a guard-replay script, a script that scores your design against every case, and an incident playbook.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🗣️ [When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-wrong-answers.html) | 7 min |
+| 2 | 🪤 [Prompt Injection in the Wild: EchoLeak, GitHub MCP, Supabase and the $1 Tahoe](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-injection.html) | 6 min |
+| 3 | 🧨 [Agents That Delete Things: Replit, Gemini CLI, Terraform and Claude Code](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-destructive.html) | 7 min |
+| 4 | 📋 [Learning From Agent Failures: Patterns, Controls and an Incident Playbook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-playbook.html) | 5 min |
 
 #### 🧭 The Forward Deployed Engineer: The People Who Put AI to Work
 
