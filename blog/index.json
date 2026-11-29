@@ -1,6 +1,66 @@
 {
   "posts": [
     {
+      "slug": "eval-agent-testset",
+      "title": "Eval Your Own Agent, Part 1: Build a Test Set That Catches Real Failures",
+      "excerpt": "Build a 40-case test set for a refund agent in five slices with boundary and injection cases, decide how many cases you need, and store it as versioned data. Runnable, no API key.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Evaluation"
+      ],
+      "emoji": "🧪",
+      "featured": false
+    },
+    {
+      "slug": "eval-agent-graders",
+      "title": "Eval Your Own Agent, Part 2: Code Checks, Trajectory Checks and an LLM Judge",
+      "excerpt": "Three graders for an agent: an outcome check, a trajectory check on the tool calls and an LLM judge with a rubric, run on agent v1 and checked against human labels.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Evaluation"
+      ],
+      "emoji": "⚖️",
+      "featured": false
+    },
+    {
+      "slug": "eval-agent-gates",
+      "title": "Eval Your Own Agent, Part 3: Run, Compare and Gate a Release",
+      "excerpt": "Run three agent versions five times per case, read slices and Wilson intervals, list regressions and apply a release gate that stops a change that looked like an improvement.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Evaluation"
+      ],
+      "emoji": "🚦",
+      "featured": false
+    },
+    {
+      "slug": "eval-agent-production",
+      "title": "Eval Your Own Agent, Part 4: Evals in CI, in Production and After Incidents",
+      "excerpt": "Evals in CI on every change, online grading of live samples, turning incidents into test cases, keeping a test set healthy, tools teams use and a starter kit.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Evaluation"
+      ],
+      "emoji": "🔁",
+      "featured": false
+    },
+    {
       "slug": "agent-failures-wrong-answers",
       "title": "When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays",
       "excerpt": "Five public cases where chatbot answers cost real money or credibility, from fake court citations (Mata v. Avianca) to Air Canada’s invented refund policy and Cursor’s support bot, and what grounding and labelling would have changed.",

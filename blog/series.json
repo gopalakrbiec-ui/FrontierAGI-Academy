@@ -394,6 +394,18 @@
       ]
     },
     {
+      "id": "sec-evalagent",
+      "title": "Eval Your Own Agent: Test Set, Graders, Gates and Production",
+      "short": "Eval Your Own Agent",
+      "icon": "🧪",
+      "slugs": [
+        "eval-agent-testset",
+        "eval-agent-graders",
+        "eval-agent-gates",
+        "eval-agent-production"
+      ]
+    },
+    {
       "id": "sec-fde",
       "title": "The Forward Deployed Engineer: The People Who Put AI to Work",
       "short": "The Forward Deployed Engineer",

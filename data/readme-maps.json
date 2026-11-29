@@ -268,6 +268,13 @@
           "data": "data/agent-incidents.json"
         },
         {
+          "name": "The Eval Dashboard",
+          "page": "agent-eval-lab",
+          "line": "Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.",
+          "shot": "agent-eval-lab.webp",
+          "data": "data/code/eval-agent-gates/run_evals.py"
+        },
+        {
           "name": "Timeline of Harness Systems",
           "page": "harness-timeline",
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",

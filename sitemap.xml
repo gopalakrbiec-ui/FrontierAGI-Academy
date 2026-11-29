@@ -5,6 +5,7 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-architectures.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-layer.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-lifecycle.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -265,6 +266,10 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/deepseek-harness-dsh.html</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/deepseek-lineage-consolidated-comparison.html</loc><lastmod>2026-09-16</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/energy-beyond-the-grid.html</loc><lastmod>2026-10-23</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-gates.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-graders.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-production.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-testset.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agents-long-tasks.html</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-contamination-saturation.html</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-human-arenas.html</loc><lastmod>2026-10-28</lastmod></url>

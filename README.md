@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**423 articles** · **47 series** · **46 interactive maps** + **11 series hubs** · newest post 2026-11-29
+**427 articles** · **48 series** · **47 interactive maps** + **11 series hubs** · newest post 2026-11-29
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -110,7 +110,11 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -592,6 +596,18 @@ Fourteen public incidents with case files (what happened, root cause, fix, cost,
 | 2 | 🪤 [Prompt Injection in the Wild: EchoLeak, GitHub MCP, Supabase and the $1 Tahoe](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-injection.html) | 6 min |
 | 3 | 🧨 [Agents That Delete Things: Replit, Gemini CLI, Terraform and Claude Code](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-destructive.html) | 7 min |
 | 4 | 📋 [Learning From Agent Failures: Patterns, Controls and an Incident Playbook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-playbook.html) | 5 min |
+
+#### 🧪 Eval Your Own Agent: Test Set, Graders, Gates and Production
+
+A runnable walkthrough on the site’s refund agent: 40 cases in five slices, action and trajectory graders plus a checked LLM judge, five runs per case, regressions, a release gate, and the CI and production loop.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧪 [Eval Your Own Agent, Part 1: Build a Test Set That Catches Real Failures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-testset.html) | 6 min |
+| 2 | ⚖️ [Eval Your Own Agent, Part 2: Code Checks, Trajectory Checks and an LLM Judge](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-graders.html) | 5 min |
+| 3 | 🚦 [Eval Your Own Agent, Part 3: Run, Compare and Gate a Release](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-gates.html) | 5 min |
+| 4 | 🔁 [Eval Your Own Agent, Part 4: Evals in CI, in Production and After Incidents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-production.html) | 4 min |
 
 #### 🧭 The Forward Deployed Engineer: The People Who Put AI to Work
 
