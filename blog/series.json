@@ -288,6 +288,18 @@
       ]
     },
     {
+      "id": "sec-localagents",
+      "title": "On-Device and Open-Weight Agents: Running Your Own Model",
+      "short": "On-Device and Open-Weight Agents",
+      "icon": "💻",
+      "slugs": [
+        "local-agents-landscape",
+        "local-agents-running",
+        "local-agents-small",
+        "local-agents-cost"
+      ]
+    },
+    {
       "id": "sec-agentic",
       "title": "Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart",
       "short": "Agentic AI System Designs",

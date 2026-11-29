@@ -1,6 +1,66 @@
 {
   "posts": [
     {
+      "slug": "local-agents-landscape",
+      "title": "Open-Weight and On-Device Agents: Why Run Your Own Model?",
+      "excerpt": "What open-weight means, why teams run their own model (privacy, cost, control, offline, sovereignty), how fast open releases have grown in our data, and the trade-off against frontier APIs.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Open models"
+      ],
+      "emoji": "💻",
+      "featured": false
+    },
+    {
+      "slug": "local-agents-running",
+      "title": "Running a Model Yourself: Ollama, llama.cpp, vLLM, MLX and Quantisation",
+      "excerpt": "The runtimes from their READMEs (Ollama, llama.cpp, LM Studio, MLX, vLLM, SGLang), quantisation in plain terms, a runnable memory calculator for weights and KV cache, and hardware choices.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Open models"
+      ],
+      "emoji": "⚙️",
+      "featured": false
+    },
+    {
+      "slug": "local-agents-small",
+      "title": "Agents on Small Models: Tool Calls, Constrained Output and Hybrid Designs",
+      "excerpt": "What small models do well, why tool calls break, a simulation of free vs constrained output, design patterns for small-model agents, and hybrid local-plus-frontier designs.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Open models"
+      ],
+      "emoji": "🔧",
+      "featured": false
+    },
+    {
+      "slug": "local-agents-cost",
+      "title": "Local Agents in Practice: Cost, Privacy, Sovereignty and India",
+      "excerpt": "A runnable cost model for API vs open-model API vs self-hosted vs on-device, what privacy and sovereignty buy, India’s languages, compute and rupee costs, and an operations checklist.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-29",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Open models"
+      ],
+      "emoji": "🇮🇳",
+      "featured": false
+    },
+    {
       "slug": "eval-agent-testset",
       "title": "Eval Your Own Agent, Part 1: Build a Test Set That Catches Real Failures",
       "excerpt": "Build a 40-case test set for a refund agent in five slices with boundary and injection cases, decide how many cases you need, and store it as versioned data. Runnable, no API key.",

@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**427 articles** · **48 series** · **47 interactive maps** + **11 series hubs** · newest post 2026-11-29
+**431 articles** · **49 series** · **48 interactive maps** + **11 series hubs** · newest post 2026-11-29
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -106,15 +106,15 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html"><img src="assets/readme/voice-call-latency.webp" alt="A Voice Call, Millisecond by Millisecond" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html">A Voice Call, Millisecond by Millisecond</a></b><br>One turn of a support call as a latency waterfall; switch architecture, line, tools and interruptions.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/local-agent-chooser.html"><img src="assets/readme/local-agent-chooser.webp" alt="Where Should Your Agent Run?" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/local-agent-chooser.html">Where Should Your Agent Run?</a></b><br>Frontier API vs self-hosted open model vs on-device: cost, privacy, difficulty, offline and hardware fit.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html"><img src="assets/readme/agent-companies.webp" alt="Who Makes Money From Agents" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html">Who Makes Money From Agents</a></b><br>Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.<br><sub>Data: <code>data/agent-companies.json</code></sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
-<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -489,6 +489,20 @@ Why voice is harder than chat, cascade vs speech-to-speech, turn detection and i
 | 3 | 🛠️ [Building a Voice Agent: Realtime APIs, Pipecat, LiveKit and the Phone Line](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-building.html) | 6 min |
 | 4 | 📞 [Voice Agents in Production: Testing, Cost, Consent and India](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-production.html) | 6 min |
 
+#### 💻 On-Device and Open-Weight Agents: Running Your Own Model
+
+Why teams run open-weight models, the runtimes (Ollama, llama.cpp, vLLM, SGLang, MLX), quantisation and a memory calculator, small-model tool calls and constrained output, hybrid designs, and a cost model with India figures.  
+<sub>4 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💻 [Open-Weight and On-Device Agents: Why Run Your Own Model?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-landscape.html) | 5 min |
+| 2 | ⚙️ [Running a Model Yourself: Ollama, llama.cpp, vLLM, MLX and Quantisation](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-running.html) | 5 min |
+| 3 | 🔧 [Agents on Small Models: Tool Calls, Constrained Output and Hybrid Designs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-small.html) | 5 min |
+| 4 | 🇮🇳 [Local Agents in Practice: Cost, Privacy, Sovereignty and India](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-cost.html) | 5 min |
+
 #### 07.4 Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart
 
 Four kinds of agent system (frameworks, harnesses, runtimes, builders), each system dismantled layer by layer: an eight-layer architecture, one task traced through it, failure modes, security, how to build one from scratch and what it costs. Wave 1: the map, the agent loop and five harnesses. Wave 2: six frameworks, one triage agent. Wave 3: four runtimes, one production workload. Wave 4: four builders, one support agent. Series complete.  
@@ -542,8 +556,6 @@ The whole production system, not one product: users, entry point, planner and sp
 
 Who sells agents for one industry, what they have raised and earned (as reported), per-seat vs per-use vs per-outcome pricing with runnable margin models, how legal and code agents are built, moats, and the labs moving up the stack.  
 <sub>4 articles</sub>
-
-🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|

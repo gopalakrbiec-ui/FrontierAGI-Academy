@@ -254,6 +254,13 @@
           "data": "in-page"
         },
         {
+          "name": "Where Should Your Agent Run?",
+          "page": "local-agent-chooser",
+          "line": "Frontier API vs self-hosted open model vs on-device: cost, privacy, difficulty, offline and hardware fit.",
+          "shot": "local-agent-chooser.webp",
+          "data": "in-page"
+        },
+        {
           "name": "Who Makes Money From Agents",
           "page": "agent-companies",
           "line": "Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.",

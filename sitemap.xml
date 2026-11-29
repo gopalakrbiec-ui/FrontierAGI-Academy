@@ -53,6 +53,7 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/llm-api-journey.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/llm-engineering.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/llm-gateway.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/local-agent-chooser.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/maestro-journey.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/maestro.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/mit-breakthroughs.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -361,6 +362,10 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/llama-3-running-the-run.html</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/llama-3-serving.html</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/llm-harness-engineering.html</loc><lastmod>2026-09-26</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-cost.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-landscape.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-running.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-small.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-agents-products.html</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-approvals.html</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-architecture-parallelism.html</loc><lastmod>2026-10-31</lastmod></url>
