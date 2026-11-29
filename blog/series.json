@@ -290,7 +290,7 @@
       "id": "sec-agentic",
       "title": "Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart",
       "short": "Agentic AI System Designs",
-      "icon": "07.3",
+      "icon": "07.4",
       "slugs": [
         "agentic-systems-map",
         "agentic-agent-loop",
@@ -326,7 +326,7 @@
       "id": "sec-blueprints",
       "title": "Production Agent Blueprints: Reference Architectures by Cloud",
       "short": "Production Agent Blueprints",
-      "icon": "07.4",
+      "icon": "07.5",
       "slugs": [
         "agentic-blueprint-gcp",
         "agentic-blueprint-aws",

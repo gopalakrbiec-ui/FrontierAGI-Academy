@@ -482,7 +482,7 @@ Why voice is harder than chat, cascade vs speech-to-speech, turn detection and i
 | 3 | 🛠️ [Building a Voice Agent: Realtime APIs, Pipecat, LiveKit and the Phone Line](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-building.html) | 6 min |
 | 4 | 📞 [Voice Agents in Production: Testing, Cost, Consent and India](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-production.html) | 6 min |
 
-#### 07.3 Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart
+#### 07.4 Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart
 
 Four kinds of agent system (frameworks, harnesses, runtimes, builders), each system dismantled layer by layer: an eight-layer architecture, one task traced through it, failure modes, security, how to build one from scratch and what it costs. Wave 1: the map, the agent loop and five harnesses. Wave 2: six frameworks, one triage agent. Wave 3: four runtimes, one production workload. Wave 4: four builders, one support agent. Series complete.  
 <sub>28 articles</sub>
@@ -518,7 +518,7 @@ Four kinds of agent system (frameworks, harnesses, runtimes, builders), each sys
 | 27 | 🏭 [The Software Factory: The Layer Above the Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-software-factory.html) | 4 min |
 | 28 | 🚪 [The Architecture of an LLM Gateway: Routing, Caching, Guardrails and Cost Tracking](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-llm-gateway.html) | 10 min |
 
-#### 07.4 Production Agent Blueprints: Reference Architectures by Cloud
+#### 07.5 Production Agent Blueprints: Reference Architectures by Cloud
 
 The whole production system, not one product: users, entry point, planner and specialist agents, models, memory, MCP tools, guardrails, traces, evals and CI/CD, redrawn as architecture diagrams and traced with one refund ticket. One cloud per part, same task and layers so they compare side by side.  
 <sub>5 articles</sub>
