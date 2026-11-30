@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "slug": "capstone-operate",
+      "title": "Build One Agent, Part 5: Run It, Pay for It and Improve It",
+      "excerpt": "A simulated month in production: cost per ticket, an online judge, drift from a new product line, and incidents turned into tests.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-30",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Capstone"
+      ],
+      "emoji": "🔁",
+      "featured": false
+    },
+    {
+      "slug": "capstone-ship",
+      "title": "Build One Agent, Part 4: Guard It and Ship It Safely",
+      "excerpt": "Code guards that do not trust the model, an attack replay, and a canary rollout whose stop rule catches a provider update.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-30",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Capstone"
+      ],
+      "emoji": "🛡️",
+      "featured": false
+    },
+    {
+      "slug": "capstone-eval",
+      "title": "Build One Agent, Part 3: Evaluate, Fix and Pass the Gate",
+      "excerpt": "v1, v2 and v3 on 40 cases, five runs each: bugs, a regression, and the release gate that only v3 passes.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-30",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Capstone"
+      ],
+      "emoji": "🧪",
+      "featured": false
+    },
+    {
+      "slug": "capstone-build",
+      "title": "Build One Agent, Part 2: Design the Agent and Build v1",
+      "excerpt": "Seven design decisions, tool definitions, a system prompt and agent v1 running as a small loop with a fake model.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-30",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Capstone"
+      ],
+      "emoji": "🛠️",
+      "featured": false
+    },
+    {
+      "slug": "capstone-spec",
+      "title": "Build One Agent, Part 1: From a Business Problem to a Spec and a Test Set",
+      "excerpt": "From a made-up shop’s 20,000 support tickets to a business case, a task spec and a 40-case test set, before any model is chosen.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-11-30",
+      "readTime": "5 min",
+      "tags": [
+        "Agents",
+        "Capstone"
+      ],
+      "emoji": "📋",
+      "featured": false
+    },
+    {
       "slug": "ent-agents-map",
       "title": "Agents in the Enterprise: Which Work Can Agents Take On?",
       "excerpt": "Four tests for which work agents can take on, what McKinsey, Gartner and the MIT NANDA report say about adoption, claims vs evidence, and an industry × workflow readiness map.",
