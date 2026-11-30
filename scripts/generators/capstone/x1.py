@@ -9,7 +9,7 @@ tbl(['Question', 'Good sign', 'Warning sign'], [
 sec('faq', 'FAQ',
 tbl(['Question', 'Short answer'], [
 ['Why not start with a demo?', 'A demo shows the easy cases; the spec and tests decide the hard ones first.'],
-['Is 40 cases enough?', 'To start, yes: it shows slices and regressions. Grow it from real failures (Part 5).'],
+['Is 40 cases enough?', 'To start, yes: it shows slices and regressions. Grow it from real failures (stage group 5).'],
 ['Who writes the test cases?', 'The support lead with an engineer; people who handle tickets know the edge cases.'],
 ['What if the business case is weak?', 'Stop or pick another workflow. Not every process needs an agent.']]))
 sec('glossary', 'Glossary',

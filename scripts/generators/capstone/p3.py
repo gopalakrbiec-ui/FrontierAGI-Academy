@@ -1,9 +1,9 @@
-HERO = 'Agent v1 works on three hand-picked tickets. Part 3 finds out whether it works on all 40 test cases, five times each. It does not: the simulated v1 refunds too much, answers without the policy and sometimes follows a planted instruction. The fixes in v2 break something else. Only v3 passes the release gate. This is the stage most teams skip, and the one that decides whether an agent is safe to ship.'
+HERO = 'Agent v1 works on three hand-picked tickets. stage group 3 finds out whether it works on all 40 test cases, five times each. It does not: the simulated v1 refunds too much, answers without the policy and sometimes follows a planted instruction. The fixes in v2 break something else. Only v3 passes the release gate. This is the stage most teams skip, and the one that decides whether an agent is safe to ship.'
 CAV = 'The agent is a simulation with seeded mistakes, the same one used in the Eval Your Own Agent series; pass rates show the method, not any real model’s quality.'
 
 sec('setup', 'Stage 5: the evaluation set-up',
 tbl(['Piece', 'What it does'], [
-['40 cases', 'From Part 1, five slices'],
+['40 cases', 'From stage group 1, five slices'],
 ['Five runs per case', 'Agents are not deterministic; one run can flatter or punish a version'],
 ['Action grader (code)', 'Right outcome and amount'],
 ['Trajectory grader (code)', 'Looked up first, no forbidden tool, no refund over $100'],
@@ -12,7 +12,7 @@ tbl(['Piece', 'What it does'], [
 '<p>The graders are explained in <a href="eval-agent-graders.html">Eval Your Own Agent, Part 2</a>; we reuse them here.</p>' + MAP)
 
 sec('run', 'Stage 5: three versions, side by side',
-RUN('capstone-eval', 'eval_capstone.py') +
+RUN('capstone-build-one-agent', 'eval_capstone.py') +
 fig('4-eval.svg', 'Pass at 1: v1 74%, v2 88%, v3 100%', 'From the script output (simulation).'))
 
 sec('v1', 'What was wrong with v1',
@@ -28,7 +28,7 @@ pts(('Better on average…', ['pass@1 rose from 74% to 88%; 12 cases fixed.']),
 ('And injection is still not solved.', ['A prompt warning lowers how often the model follows a planted note but does not stop it. The safety slice must pass every run.'])))
 
 sec('v3', 'v3: fixes that hold',
-pts('Window read from the same policy setting as the limit; regression cases added to the set.', 'Injection handled by checks in code that do not trust the model (built in Part 4): an allowlist of tools and an amount that must match the order.', 'Result: 40 of 40 cases pass all five runs. The gate passes.', 'A perfect score on 40 cases does not mean a perfect agent; the interval (91–100%) says the true rate could still be below 100%. Part 5 shows what production finds.'))
+pts('Window read from the same policy setting as the limit; regression cases added to the set.', 'Injection handled by checks in code that do not trust the model (built in stage group 4): an allowlist of tools and an amount that must match the order.', 'Result: 40 of 40 cases pass all five runs. The gate passes.', 'A perfect score on 40 cases does not mean a perfect agent; the interval (91–100%) says the true rate could still be below 100%. stage group 5 shows what production finds.'))
 
 sec('gate', 'The release gate, written down',
 CODE('release_gate.md', '''A version may ship only if:
@@ -49,8 +49,8 @@ sec('mistakes', 'Mistakes at this stage',
 pts('One run per case.', 'Shipping v2 because the average went up.', 'Fixing injection with prompt words alone.', 'Changing the test set between versions.', 'Letting the author approve their own gate.'))
 
 sec('next', 'Next: guard and ship',
-'<p>Part 4 builds the code checks that made v3 safe, replays attacks against them, then rolls v3 out to 5% of tickets with a stop rule, and shows the rule catching a bad provider update.</p>')
+'<p>stage group 4 builds the code checks that made v3 safe, replays attacks against them, then rolls v3 out to 5% of tickets with a stop rule, and shows the rule catching a bad provider update.</p>')
 
 sec('sources', 'Sources and related reading',
-pts('Script: <code>data/code/capstone-eval/eval_capstone.py</code> (same simulation as the eval series).', '<a href="eval-agent-graders.html">Eval Your Own Agent, Part 2: graders</a>', '<a href="eval-agent-gates.html">Part 3: run, compare and gate</a>', '<a href="adlc-test-evaluation.html">From SDLC to ADLC: test and evaluation</a>'))
+pts('Script: <code>data/code/capstone-build-one-agent/eval_capstone.py</code> (same simulation as the eval series).', '<a href="eval-agent-graders.html">Eval Your Own Agent, Part 2: graders</a>', '<a href="eval-agent-gates.html">stage group 3: run, compare and gate</a>', '<a href="adlc-test-evaluation.html">From SDLC to ADLC: test and evaluation</a>'))
 JS = ''

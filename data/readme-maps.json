@@ -289,13 +289,6 @@
           "data": "data/code/eval-agent-gates/run_evals.py"
         },
         {
-          "name": "Build an Agent, Stage by Stage",
-          "page": "agent-build-tracker",
-          "line": "Nine stages of one refund agent from business case to production, with script output per stage and what breaks if you skip one.",
-          "shot": "agent-build-tracker.webp",
-          "data": "data/code/capstone-*/"
-        },
-        {
           "name": "Timeline of Harness Systems",
           "page": "harness-timeline",
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",

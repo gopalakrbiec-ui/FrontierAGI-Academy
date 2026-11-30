@@ -1,6 +1,6 @@
 # Generates assets/diagrams/capstone/*.svg for the "Build One Agent, End to End" capstone.
 #   python3 scripts/diagrams_capstone.py
-# Charts 2, 4, 5, 6 and 7 run the scripts in data/code/capstone-*/ (simulated; example inputs).
+# Charts 2, 4, 5, 6 and 7 run the scripts in data/code/capstone-build-one-agent/ (simulated; example inputs).
 import os, subprocess, sys, re
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'diagrams_adlc.py')).read().split('# 1 ' + 'timeline')[0]
 exec(_src)
@@ -20,12 +20,12 @@ for i, (t, sub) in enumerate(ST):
     if i < 8: s += arr(x + 121, 145, x + 134, 145)
 for p, (a, b) in enumerate([(0, 1), (2, 3), (4, 4), (5, 6), (7, 8)]):
     x1, x2 = 24 + a * 135, 24 + b * 135 + 120
-    s += f'<rect x="{x1}" y="210" width="{x2-x1}" height="26" rx="6" fill="#0f172a0d" stroke="#0f172a"/>' + note((x1 + x2) / 2, 228, f'Part {p+1}', '#0f172a', 12, 'middle', True)
+    s += f'<rect x="{x1}" y="210" width="{x2-x1}" height="26" rx="6" fill="#0f172a0d" stroke="#0f172a"/>' + note((x1 + x2) / 2, 228, f'Group {p+1}', '#0f172a', 12, 'middle', True)
 s += note(24, H - 16, 'Our structure for the capstone; every stage links to the series on this site that covers it in depth.', '#64748b', 11.5)
 save('1-track.svg', s)
 
 # 2 business case
-r = run('capstone-spec/spec_and_cases.py')
+r = run('capstone-build-one-agent/spec_and_cases.py')
 today = int(re.sub(r'[^\d]', '', r[0].split('/')[0])); after = int(re.sub(r'[^\d]', '', r[2].split('/')[0]))
 hbars('2-business.svg', 'The business case', 'spec_and_cases.py: 20,000 tickets a month, example inputs', [('Today (people only)', today / 1000, '#475569', f'${today:,} / month'), ('With the agent', after / 1000, '#15803d', f'${after:,} / month')], 70, unit='', W=1000,
       src=r[1] + '; ' + r[3] + '.')
@@ -42,7 +42,7 @@ s += note(24, H - 16, 'agent_v1.py replaces the LLM with a few rules so the loop
 save('3-loop.svg', s)
 
 # 4 eval
-r = run('capstone-eval/eval_capstone.py')
+r = run('capstone-build-one-agent/eval_capstone.py')
 rows = []
 for l, c in zip([x for x in r if x.startswith('v') and 'pass@1' in x], ['#be123c', '#d97706', '#15803d']):
     v = l.split(':')[0]; p = int(re.search(r'pass@1 (\d+)%', l).group(1)); rows.append((f'agent {v}', p, c, ''))
@@ -50,7 +50,7 @@ gl = [x for x in r if 'gate' in x]
 hbars('4-eval.svg', 'Evaluate: pass@1 on 40 cases, five runs each', 'eval_capstone.py (simulated agent with seeded mistakes)', rows, 100, W=1000, src='v1→v2: gate FAIL (2 regressions); v2→v3: gate PASS. Simulation, not a real model.')
 
 # 5 guards
-r = run('capstone-ship/guard_and_rollout.py')
+r = run('capstone-build-one-agent/guard_and_rollout.py')
 W, H = 1100, 120 + 5 * 52; s = head(W, H, 'Guard: replaying attacks', 'guard_and_rollout.py: each action is checked in code before it runs') + ANIM
 for i, l in enumerate(r[1:6]):
     name, res = l[:46].strip(), l[46:].strip(); y = 80 + i * 52; c = '#15803d' if res == 'allowed' else '#be123c'
@@ -65,7 +65,7 @@ for l in r[7:]:
 hbars('6-canary.svg', 'Ship: canary complaint rate', 'guard_and_rollout.py: new version on 5% of traffic; stop at 2.5× the base rate of 1.0%', rows, 5, W=1000, src='A provider model update on day 5 raises complaints; the stop rule rolls back. Simulated.')
 
 # 7 ops
-r = run('capstone-operate/ops_month.py')
+r = run('capstone-build-one-agent/ops_month.py')
 rows = []
 for l in [x for x in r if x.strip().startswith('days')]:
     a = l.split(':'); rows.append((a[0].strip(), int(a[1].split()[1]), '#b45309' if int(a[1].split()[1]) > 200 else '#0d9488', f"{int(a[1].split()[1])} flagged"))

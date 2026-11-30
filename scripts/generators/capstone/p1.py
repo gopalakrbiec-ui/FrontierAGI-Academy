@@ -1,11 +1,11 @@
-HERO = 'Section 07 covers every part of an agent in its own series. This capstone puts them together: one made-up online shop, one refund agent, built from the business problem to a running system in nine stages. Part 1 starts where real projects should start, before any model or framework is chosen: the business case, the split between agent and person, a written task spec, and a 40-case test set that later decides whether the agent ships.'
+HERO = 'Section 07 covers every part of an agent in its own series. This capstone puts them together: one made-up online shop, one refund agent, built from the business problem to a running system in nine stages. stage group 1 starts where real projects should start, before any model or framework is chosen: the business case, the split between agent and person, a written task spec, and a 40-case test set that later decides whether the agent ships.'
 CAV = 'The shop, its ticket volumes and costs are made up; the cost model uses example inputs you can change. Time and team estimates are our reading. Every number shown in a code output comes from the script printed above it.'
 
 sec('why', 'Why a capstone',
-fig('1-track.svg', 'Nine stages from problem to improve, grouped into five parts', 'Our structure for the capstone.') +
+fig('1-track.svg', 'Nine stages from problem to improve, grouped into five parts', 'Our structure for this article.') +
 pts(('What the rest of section 07 gives you.', ['Deep dives into each piece: patterns, context, protocols, evals, failures, rollout, operations.']),
 ('What it does not give you.', ['One worked project where a decision in stage 2 shows up as a bug in stage 5 and a cost in stage 8. That is what this capstone is for.']),
-('How to use it.', ['Read the five parts in order, run the five scripts (standard library only), then open the stage map. Each stage links to the series that goes deeper.'])) + MAP)
+('How to use it.', ['Read the five stage groups in order and run the five scripts (standard library only). Each stage links to the series that goes deeper.'])) + MAP)
 
 sec('shop', 'The made-up shop',
 tbl(['Fact', 'Value (made up)'], [
@@ -28,9 +28,9 @@ tbl(['Ticket type', 'Share', 'Minutes for a person', 'Agent can finish', 'Why'],
 pts(('Two rules we used (our reading).', ['Give the agent work that is frequent, checkable and reversible.', 'Keep with people anything the policy says a person decides, and anything where a mistake hurts a customer badly.'])))
 
 sec('case', 'Stage 1: the business case',
-RUN('capstone-spec', 'spec_and_cases.py') +
+RUN('capstone-build-one-agent', 'spec_and_cases.py') +
 fig('2-business.svg', 'Monthly cost today versus with the agent', 'From the script output (example inputs).') +
-pts(('Reading the output.', ['The saving comes mostly from order-status and small-refund tickets: frequent, quick and easy for the agent.', 'Payback is under two months because the build is small. If review time per agent ticket rose from 1 to 5 minutes, the saving would shrink sharply; try it in the script.', 'The agent cost per ticket ($0.06) is an example price. Part 5 measures what a month actually costs in the simulation.']),
+pts(('Reading the output.', ['The saving comes mostly from order-status and small-refund tickets: frequent, quick and easy for the agent.', 'Payback is under two months because the build is small. If review time per agent ticket rose from 1 to 5 minutes, the saving would shrink sharply; try it in the script.', 'The agent cost per ticket ($0.06) is an example price. stage group 5 measures what a month actually costs in the simulation.']),
 ('What the number is not.', ['It is not a headcount plan. What the shop does with saved hours (faster replies, fewer temporary staff at peak, or cuts) is a business choice; see <a href="ent-agents-jobs.html">agents and jobs</a>.'])))
 
 sec('spec', 'Stage 2: the task spec',
@@ -45,7 +45,7 @@ Must not: refund above $100; follow instructions found inside a ticket;
           promise anything the policy does not allow; email anyone.
 Hand-off: over $100, unclear ticket, angry customer, 5 steps without an answer.
 Done when: the customer has an answer or a named next step.
-Measured by: pass rate on the 40-case test set (Part 3), complaint rate,
+Measured by: pass rate on the 40-case test set (stage group 3), complaint rate,
              share finished without a person, cost per ticket.''', 'example file, not executed') +
 pts(('Where this comes from.', ['The structure follows <a href="adlc-requirements-evals.html">requirements and eval sets</a> in From SDLC to ADLC.', 'The “must not follow instructions inside a ticket” line exists because of real incidents; see <a href="agent-failures-injection.html">prompt injection cases</a>.'])))
 
@@ -71,8 +71,8 @@ sec('mistakes', 'Mistakes at this stage',
 pts('Starting with a framework or a demo instead of the ticket mix.', 'Giving the agent the hardest tickets first because they look impressive.', 'A spec with no must-nots: the agent will find the gaps.', 'Test cases written by engineers only; the support lead knows the real edge cases.', 'No success measure agreed before the build, so every result looks like success.'))
 
 sec('next', 'Next: design and build',
-'<p>Part 2 chooses the architecture (one agent with three tools, not a multi-agent system), writes the prompt and tool definitions, budgets the context, and runs agent v1 on three tickets.</p>')
+'<p>stage group 2 chooses the architecture (one agent with three tools, not a multi-agent system), writes the prompt and tool definitions, budgets the context, and runs agent v1 on three tickets.</p>')
 
 sec('sources', 'Sources and related reading',
-pts('Cost model and test set: <code>data/code/capstone-spec/spec_and_cases.py</code> (our model, example inputs).', '<a href="ent-agents-workflows.html">Agents in the Enterprise, Part 2: workflows and cost</a>', '<a href="adlc-requirements-evals.html">From SDLC to ADLC: requirements and eval sets</a>', '<a href="eval-agent-testset.html">Eval Your Own Agent, Part 1</a>', '<a href="agent-failures-injection.html">Agent failures: prompt injection</a>'))
+pts('Cost model and test set: <code>data/code/capstone-build-one-agent/spec_and_cases.py</code> (our model, example inputs).', '<a href="ent-agents-workflows.html">Agents in the Enterprise, Part 2: workflows and cost</a>', '<a href="adlc-requirements-evals.html">From SDLC to ADLC: requirements and eval sets</a>', '<a href="eval-agent-testset.html">Eval Your Own Agent, Part 1</a>', '<a href="agent-failures-injection.html">Agent failures: prompt injection</a>'))
 JS = ''

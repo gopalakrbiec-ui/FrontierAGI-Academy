@@ -2,14 +2,10 @@ import html, re, sys, subprocess
 R = '/home/user/Claude_Project_3_LLM/'
 S = R + 'scripts/generators/capstone/'
 E = html.escape
-PARTS = [
- ('capstone-spec', 'Build One Agent, Part 1: From a Business Problem to a Spec and a Test Set', '📋'),
- ('capstone-build', 'Build One Agent, Part 2: Design the Agent and Build v1', '🛠️'),
- ('capstone-eval', 'Build One Agent, Part 3: Evaluate, Fix and Pass the Gate', '🧪'),
- ('capstone-ship', 'Build One Agent, Part 4: Guard It and Ship It Safely', '🛡️'),
- ('capstone-operate', 'Build One Agent, Part 5: Run It, Pay for It and Improve It', '🔁'),
-]
-n = int(sys.argv[1]); slug, title, emoji = PARTS[n - 1]
+SLUG = 'capstone-build-one-agent'
+TITLE = 'Build One Agent, End to End: From a Business Problem to Production'
+PARTS = ['From problem to spec', 'Design and build v1', 'Evaluate, fix and pass the gate', 'Guard it and ship it', 'Run it and improve it']
+slug, title = SLUG, TITLE
 T = open(R + 'blog/computer-use-labs.html').read()
 head = T[:T.index('<!-- NAV:END -->') + len('<!-- NAV:END -->')]
 head = re.sub(r'<title>.*?</title>', '<title>' + E(title) + ' — FrontierAGI Academy</title>', head, 1)
@@ -43,10 +39,9 @@ def CODEX(slug_, f, start, end, label):
     return f'<div class="mo-code"><div class="h"><span>{f} ({label})</span><span>data/code/{slug_}/{f}</span></div><pre>{E(src[i:j].strip())}</pre></div>'
 SEC = []
 def sec(i, t, body): SEC.append((i, t, body))
-MAP = '<p class="sf-map"><b>🗺️ Explore it:</b> <a href="../pages/agent-build-tracker.html">Build an Agent, Stage by Stage</a> plays all nine stages, shows what you hold after each one, and lets you skip a stage to see what breaks.</p>'
-def SER(here):
-    rows = ''.join(('<li class="here">' if i + 1 == here else '<li>') + f'<span>{p[2]} Part {i+1}</span> ' + (f'<b>{E(p[1])}</b> (you are here)' if i + 1 == here else f'<a href="{p[0]}.html">{E(p[1])}</a>') + '</li>' for i, p in enumerate(PARTS))
-    return f'<div class="wr-box sf-ser"><b class="l">🏗️ Build One Agent, End to End · 5 parts</b><ol>{rows}</ol><p>Map: <a href="../pages/agent-build-tracker.html">Build an Agent, Stage by Stage</a>. The deep dives behind each stage: <a href="ent-agents-workflows.html">workflows and cost</a>, <a href="adlc-requirements-evals.html">requirements and eval sets</a>, <a href="multi-agent-map.html">multi-agent patterns</a>, <a href="context-eng-map.html">context engineering</a>, <a href="eval-agent-testset.html">Eval Your Own Agent</a>, <a href="agent-failures-playbook.html">agent failures</a>, <a href="adlc-release-rollout.html">release and rollout</a>, <a href="adlc-operations-observability.html">operations</a>.</p></div>'
+MAP = ''
+def SER(here=None):
+    return '<div class="wr-box sf-ser"><b class="l">🏗️ Go deeper on each stage</b><p><a href="ent-agents-workflows.html">workflows and cost</a> · <a href="adlc-requirements-evals.html">requirements and eval sets</a> · <a href="multi-agent-map.html">multi-agent patterns</a> · <a href="context-eng-map.html">context engineering</a> · <a href="eval-agent-testset.html">Eval Your Own Agent</a> · <a href="agent-failures-playbook.html">agent failures</a> · <a href="adlc-release-rollout.html">release and rollout</a> · <a href="adlc-operations-observability.html">operations</a> · <a href="adlc-maintenance-improvement.html">maintenance and improvement</a></p></div>'
 DISC = '<b>Disclosure:</b> Claude, made by Anthropic, helps write this site. The capstone uses a fake model so the code runs offline; where we show real SDK snippets they come from several vendors (OpenAI, Google, Anthropic and open-source projects), and the series does not recommend one. The shop, tickets and numbers are made up.'
 import json as _j
 INC = {d['id']: d for d in _j.load(open(R + 'data/agent-incidents.json'))['items']}
@@ -56,19 +51,33 @@ def CASE(i):
     return (f'<div class="wr-box"><b class="l">🗂️ Case file · {d["date"]} · {TYPE[d["type"]]} · fix at {d["layer"]}</b>'
             f'<p><b>{E(d["who"])}</b></p>' + tbl(['', ''], [['What happened', E(d['what'])], ['Root cause', E(d['cause'])], ['Fix', E(d['fix'])], ['Cost', E(d['cost'])],
             ['Source', A(d['src'], 'main source') + (' ⚠️ press or secondary' if d['sec'] else ' (primary)')]]) + '</div>')
-exec(open(S + f'p{n}.py').read())
 import os
-if os.path.exists(S + f'x{n}.py'): exec(open(S + f'x{n}.py').read())
-SEC.sort(key=lambda x: {'checklist': 1, 'next': 1, 'sources': 2}.get(x[0], 0))
+ALL, SRC, CAVS = [], [], []
+for n in range(1, 6):
+    SEC.clear()
+    exec(open(S + f'p{n}.py').read())
+    if os.path.exists(S + f'x{n}.py'): exec(open(S + f'x{n}.py').read())
+    CAVS.append(CAV)
+    first = True
+    for i, t, b in SEC:
+        if i == 'next': continue
+        if i == 'sources': SRC.append(b); continue
+        if i in ('mistakes', 'faq', 'glossary'): t = f'{t} ({PARTS[n-1].lower()})'
+        if first: b = f'<div class="wr-box" style="border-left:5px solid #0369a1"><b class="l">Stage group {n} of 5 · {PARTS[n-1]}</b></div>' + b; first = False
+        ALL.append((f'p{n}-{i}', t, b))
+ALL.append(('sources', 'Sources and related reading', ''.join(SRC)))
+SEC[:] = ALL
+HERO = 'Section 07 covers every part of an agent in its own series. This article puts them together on one project: a made-up online shop with 20,000 support tickets a month and a refund agent built from the business problem to a running system. Nine stages in five groups (spec, build, evaluate, guard and ship, operate), five runnable scripts, and a link at every stage to the series that goes deeper.'
+CAV = 'The shop, tickets and numbers are made up; the agent uses a fake model so every script runs offline, and its pass rates show the method, not any real model’s quality. Costs use example prices; time and team estimates are our reading.'
 nav = '<div class="wr-section-nav">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t, _ in SEC) + '</div>'
 body = ''.join(f'<h2 id="{i}" class="wr-sec">{k+1}. {E(t)}</h2>\n{b}\n' for k, (i, t, b) in enumerate(SEC))
 words = len(re.sub(r'<[^>]+>', ' ', re.sub(r'<script.*?</script>|<pre>.*?</pre>', '', body, flags=re.S)).split())
 main = f'''
 <main style="padding-top: 94px;">
   <div class="blog-post-wrap">
-    <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pages/blog.html">Blog</a><span>›</span><span>Build One Agent, End to End</span></div>
+    <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pages/blog.html">Blog</a><span>›</span><span>Agents in Production</span></div>
     <div class="wr-hero cs-hero as-hero sf-hero">
-      <span class="wr-badge">Build One Agent, End to End · Part {n} of 5</span>
+      <span class="wr-badge">Agents in Production · Capstone</span>
       <h1>{E(title)}</h1>
       <p>{HERO}</p>
     </div>
@@ -78,7 +87,7 @@ main = f'''
     <div class="wr-box wr-caveat"><b class="l">⚠️ How to read this (as of 30 Nov 2026)</b>{CAV} Figures marked ⚠️ come from vendors, press or secondary reports; “our reading” marks judgement; simulations and calculators are our own simple models with example inputs. {DISC}</div>
     {nav}
 {body}
-{SER(n)}
+{SER()}
 </main>{tail_css}<script src="../app.js"></script>
 {JS}
 </body>

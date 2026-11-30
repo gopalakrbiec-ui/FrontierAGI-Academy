@@ -444,19 +444,6 @@
       ]
     },
     {
-      "id": "sec-capstone",
-      "title": "Build One Agent, End to End: The Section 07 Capstone",
-      "short": "Build One Agent, End to End",
-      "icon": "🏗️",
-      "slugs": [
-        "capstone-spec",
-        "capstone-build",
-        "capstone-eval",
-        "capstone-ship",
-        "capstone-operate"
-      ]
-    },
-    {
       "id": "sec-maestro",
       "title": "The Maestro: Building a Frontier AI Factory From Zero",
       "short": "The Maestro",

@@ -4,7 +4,6 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy-stack.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-architectures.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-build-tracker.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -226,11 +225,7 @@
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/building-agi-startup-lane2-applied-agentic.html</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/building-agi-startup-lane3-narrow-research-bet.html</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/building-agi-startup-team-profiles-resumes.html</loc><lastmod>2026-09-10</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-build.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-eval.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-operate.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-ship.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-spec.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/capstone-build-one-agent.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/china-ai-factories.html</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/china-chip-stack.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/claude-1-how-it-was-built.html</loc><lastmod>2026-09-16</lastmod></url>
