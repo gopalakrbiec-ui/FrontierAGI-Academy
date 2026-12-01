@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+# local screenshots and scratch output: keep them out of the repo root
+/*.png
+/*.webp
+/*.gif
+/tmp/

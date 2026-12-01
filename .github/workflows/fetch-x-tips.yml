@@ -27,13 +27,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Selftest
-        run: python3 scripts/fetch_x_tips.py --selftest
+        run: python3 scripts/data/fetch_x_tips.py --selftest
       - name: Fetch tips
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_USER_TOKEN: ${{ secrets.X_USER_TOKEN }}
           X_USER_ID: ${{ secrets.X_USER_ID }}
-        run: python3 scripts/fetch_x_tips.py --days "${{ inputs.days || '2' }}"
+        run: python3 scripts/data/fetch_x_tips.py --days "${{ inputs.days || '2' }}"
       - name: Commit tips
         run: |
           git config user.name "github-actions[bot]"

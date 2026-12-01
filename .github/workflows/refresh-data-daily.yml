@@ -30,12 +30,12 @@ jobs:
         continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python3 scripts/import_hf_papers.py --resume --include-current
+        run: python3 scripts/data/import_hf_papers.py --resume --include-current
 
       - name: Refresh the RSI catalog
         id: rsi
         continue-on-error: true
-        run: python3 scripts/import_awesome_rsi.py
+        run: python3 scripts/data/import_awesome_rsi.py
 
       - name: Rebuild generated files and validate
         id: check

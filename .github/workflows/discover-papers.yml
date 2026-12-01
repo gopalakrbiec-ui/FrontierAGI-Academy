@@ -29,18 +29,18 @@ jobs:
 
       - name: Selftests
         run: |
-          python3 scripts/discover_rsi_candidates.py --selftest
-          python3 scripts/enrich_citations.py --selftest
+          python3 scripts/data/discover_rsi_candidates.py --selftest
+          python3 scripts/data/enrich_citations.py --selftest
 
       - name: Find candidate papers on arXiv
         id: arxiv
         continue-on-error: true
-        run: python3 scripts/discover_rsi_candidates.py --since "${{ inputs.since || '2026-06-01' }}"
+        run: python3 scripts/data/discover_rsi_candidates.py --since "${{ inputs.since || '2026-06-01' }}"
 
       - name: Refresh OpenAlex citation counts
         id: cites
         continue-on-error: true
-        run: python3 scripts/enrich_citations.py
+        run: python3 scripts/data/enrich_citations.py
 
       - name: Rebuild generated files and validate
         id: check
