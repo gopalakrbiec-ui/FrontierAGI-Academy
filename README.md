@@ -1,6 +1,6 @@
 # 🚀 FrontierAGI Academy
 
-**A free, interactive website about frontier AI: how the models are built, the AI factories that train them, and what is happening at the frontier.**
+**An interactive website about frontier AI: how the models are built, the AI factories that train them, and what is happening at the frontier.**
 
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
