@@ -2,7 +2,7 @@
   "about": "Frontier lab announcements, newest first. Curated by hand: every item links to its source. Dates are release/announcement dates; 'YYYY-MM' means only the month is confirmed. Benchmark and pricing facts are as announced by the lab.",
   "range": [
     "2021-10-01",
-    "2026-11-25"
+    "2026-12-01"
   ],
   "labs": [
     [
@@ -117,6 +117,21 @@
     ]
   ],
   "items": [
+    {
+      "id": "anthropic-20261130-pace-the-frontier-part-2",
+      "date": "2026-11-30",
+      "lab": "anthropic",
+      "type": "company",
+      "title": "Anthropic delays pretraining of its next model; Amodei proposes frontier AI law",
+      "summary": "In the essay \"We Must Pace the Frontier, Part 2\", Dario Amodei says Anthropic pushed pretraining of its next model from November to at least January to strengthen weight security and alignment work, with no incident behind the delay, and proposes principles for legislation including mandatory government testing of frontier models with power to halt releases.",
+      "facts": [
+        "Delay of at least six weeks; January is the next checkpoint",
+        "Anthropic is testing a 14-day pause before a newly trained model is used for capabilities research; asks Congress to set 60–90 days",
+        "Reported by TechCrunch, 30 Nov 2026 (the essay itself was not opened from the sandbox)"
+      ],
+      "source": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "flagship": true
+    },
     {
       "id": "google-20261119-what-comes-after-agi",
       "date": "2026-11-19",
