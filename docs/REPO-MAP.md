@@ -13,6 +13,7 @@
 ├── scripts/          build, checks, diagrams, generators, data fetchers (see scripts/README.md)
 ├── loops/            one config per automation loop + required-validators.txt
 ├── docs/             contributing guide, lessons, loop engineering, backlog, owner's notes, this map
+│   └── features/     per-feature history moved out of CLAUDE.md (agents, machine-and-stack, frontier-data, market-economy, maestro, homepage)
 └── .github/workflows site-check (CI) and scheduled data refreshes
 ```
 
@@ -20,4 +21,4 @@ Rules of thumb
 - Never hand-edit generated blocks (nav, SEO, series footers, homepage strips) or generated files; edit the source and run `python3 scripts/build.py`.
 - New series: generator in `scripts/generators/<series>/`, diagrams in `scripts/diagrams/diagrams_<series>.py`, scripts in `data/code/<slug>/`.
 - Screenshots and scratch output do not belong in the repo root (`.gitignore` blocks images there).
-- Project rules and the history of every feature live in `CLAUDE.md`.
+- Project rules live in `CLAUDE.md`; the history of every feature lives in `docs/features/`.
