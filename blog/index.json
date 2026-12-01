@@ -2,12 +2,12 @@
   "posts": [
     {
       "slug": "capstone-build-one-agent",
-      "title": "Build One Agent, End to End: From a Business Problem to Production",
-      "excerpt": "One made-up shop, one refund agent, nine stages: business case, spec and 40 test cases, design and v1, evaluation and a release gate, code guards, a canary rollout, and a simulated month in production. Five runnable scripts.",
+      "title": "Six Weeks at Hearth & Co: An FDE Builds a Refund Agent From Scratch",
+      "excerpt": "A forward deployed engineer spends six weeks inside a made-up online shop and builds a support agent from nothing: cost-benefit case, buy versus build, contracts and system access, the architecture as it grows, failed tests, a rolled-back launch and the handover, with every decision written down.",
       "author": "FrontierAGI Team",
       "authorInitials": "FL",
-      "date": "2026-11-30",
-      "readTime": "21 min",
+      "date": "2026-12-01",
+      "readTime": "23 min",
       "tags": [
         "Agents",
         "Capstone"
