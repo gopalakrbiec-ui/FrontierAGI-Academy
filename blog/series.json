@@ -444,6 +444,21 @@
       ]
     },
     {
+      "id": "sec-paperdesigns",
+      "title": "Agent Design, Paper by Paper",
+      "short": "Agent Design, Paper by Paper",
+      "icon": "📚",
+      "slugs": [
+        "design-macrs",
+        "design-eureka",
+        "design-chainbuddy",
+        "design-webvoyager",
+        "design-mulan",
+        "design-openclaw",
+        "design-exercises"
+      ]
+    },
+    {
       "id": "sec-maestro",
       "title": "The Maestro: Building a Frontier AI Factory From Zero",
       "short": "The Maestro",

@@ -1,0 +1,40 @@
+HERO = 'A recommendation chat has a goal: find the one film this person will actually watch. A single language model, left alone, tends to drift into small talk or recommend too early. MACRS, from Shandong and Leiden universities, splits the job between three agents that each propose a different move and a planner that picks one, then learns from every “no, not that”. This part takes the design apart and rebuilds it as a toy you can run.'
+CAV = 'Numbers come from the MACRS paper (arXiv 2402.01135, Feb 2024), measured with a simulated user on MovieLens data; real users may behave differently. Our toy script is a simulation, not a reproduction.'
+
+sec('problem', 'The problem: a chat with a target', P(
+ 'Most chatbots are judged on whether the conversation feels good. A conversational recommender is judged on whether it lands on the right item. That changes the design. The system has to decide, turn by turn, whether to ask a question (“classic or recent?”), make a recommendation, or chat to keep the user engaged and learn something along the way.',
+ 'The MACRS authors point out two problems with simply prompting one large model to do all of this. First, models are weak at steering a conversation towards a goal: they answer what they are asked rather than plan where the dialogue should go. Second, the user’s replies contain a lot of signal (“the director didn’t meet my expectations”) that a plain prompt throws away instead of using to adjust.') + MAP)
+
+sec('arch', 'The design: three proposers and a planner',
+ FIG('1-macrs.svg', 'Three responder agents propose candidates, a planner picks one, two kinds of reflection feed back', 'Redrawn from the paper’s description.') +
+ P('Every turn, three responder agents each write a candidate reply from their own angle: one asks a question to learn preferences, one recommends an item, one chit-chats about something relevant. A fourth agent, the planner, reads all three and chooses the reply that best moves the conversation forward. This is a “propose, then select” pattern: instead of asking one model to do everything at once, you generate options from specialists and make the decision a separate step.',
+   'The second half of the design is what the paper calls user feedback-aware reflection, at two levels. Information-level reflection turns what the user said into a running user profile (current demand plus history), which every agent sees next turn. Strategy-level reflection kicks in when a recommendation fails: it asks why it failed and writes suggestions and “experiences” back to the agents and the planner, so the next turn does not repeat the mistake.') +
+ YT('why not just give one model a better prompt with all three options?', 'You could, and the paper’s single-model baselines are roughly that. The split helps because each responder only has one job, so its candidate is better at that job, and the planner’s decision becomes explicit and inspectable. The cost is four or more model calls per turn instead of one.'))
+
+sec('results', 'What the paper found', P(
+ 'The authors built a simulated user from MovieLens: each simulated person has a browsing history of 20 films and a hidden target film they would like, described vaguely, the way real people often describe what they want. The conversation is capped at a few turns.',
+ 'With GPT-3.5 underneath, MACRS found the target in 61% of conversations, against 39% for the same model used as a single agent; Hit Ratio@5 (the target in the final top-5 list) rose from 0.44 to 0.77. With Llama-2-70B the gain was smaller (0.48 against 0.42). Knowledge-graph systems from earlier work scored close to zero on this open-ended setting.',
+ 'The ablations are the most useful part for a designer. Removing information-level reflection dropped success to 0.53, removing strategy-level reflection to 0.52, and removing both to 0.51. In a side-by-side judged by a model, responses written with strategy suggestions won 45.4% of comparisons, tied 33.0% and lost 21.6%. MACRS also took about the same number of turns as the single model (4.19 against 4.24): it asked more and recommended more carefully, rather than firing off titles.') +
+ FIG('7-results.svg', 'Headline results of four papers against their own baselines', 'MACRS row from Table 1 of the paper.'))
+
+sec('toy', 'Build it: a toy MACRS you can run',
+ P('The script below has no language model. Rules stand in for the agents so you can see how each part of the design pulls its weight. Simulated users have a hidden genre and era; almost half answer questions vaguely. We compare a single agent that recommends straight away, a planner without reflection, and the full design.') +
+ RUN('macrs_toy.py') +
+ P('The shape matches the paper: most of the gain comes from planning (asking before recommending), and reflection adds a smaller, real improvement by turning each “not that one” into facts about the user. Change the vague-answer rate and watch how much reflection matters when people are hard to read.'))
+
+sec('lessons', 'Design lessons',
+ LES('Separate proposing from deciding', 'When one step must weigh several kinds of move, let specialists propose and a planner choose. It makes the decision visible and easier to tune.') +
+ LES('Treat user replies as training signal for the session', 'A short-lived profile and a “why did that fail?” note are cheap and help immediately, with no fine-tuning.') +
+ LES('Measure with a simulator, but know its limits', 'A model-based user is great for fast iteration and ablations. It is not a real customer; test with people before you trust the numbers.') +
+ LES('Count the calls', 'Four or more calls per turn costs more and adds latency. Use it where the target matters (sales, support triage), not for idle chat.'))
+
+sec('fit', 'Where this pattern fits outside films', P(
+ 'Any assistant with a goal and an uncertain user fits: a support agent deciding whether to ask for an order number or offer a refund, a sales assistant choosing between discovery and a quote, a travel planner choosing between narrowing dates and showing options. The same three questions apply: what moves exist, who proposes them, and what does the agent learn when the user says no. Related patterns are in ' + L('multi-agent-map', 'multi-agent patterns') + '.'))
+
+sec('sources', 'Sources', P(A('https://arxiv.org/abs/2402.01135', 'Fang, Gao, Ren, Chen, Verberne, Ren: A Multi-Agent Conversational Recommender System (arXiv 2402.01135)') + '. Script: <code>data/code/design-macrs/macrs_toy.py</code>.'))
+sec('fails', 'How it fails, and what to watch', P(
+ 'The paper’s own analysis gives the first warning: the multi-agent version asks more questions before recommending. That is good when users are vague and annoying when they already know what they want, so a production version needs a way to skip straight to recommending when the first message is specific.',
+ 'The second is cost and speed. Every turn runs three responders, a planner and, after failures, a reflection step. At chat speeds that can mean several seconds per reply; caching the profile and running responders in parallel helps.',
+ 'The third is the simulator. All results come from a model playing the user, with a target film. Real people change their minds, lie about their tastes and leave. Before trusting the gain, run an A/B test with real users and measure what they actually watch.'))
+sec('real', 'Building something like it today', P(
+ 'Today you would build MACRS as a small graph in any agent framework (' + L('agentic-langgraph', 'LangGraph') + ', ' + L('agentic-openai-agents-sdk', 'OpenAI Agents SDK') + ', ' + L('agentic-google-adk', 'Google ADK') + '): three responder nodes that run in parallel, a planner node with structured output (“choose ask, recommend or chat, and why”), and a profile store updated after each user message. Give the recommending node a real catalogue search tool instead of relying on the model’s memory of films, which the paper did not do. Log the planner’s choice and reason on every turn: that log is your best debugging tool.'))

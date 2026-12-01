@@ -1,6 +1,111 @@
 {
   "posts": [
     {
+      "slug": "design-macrs",
+      "title": "Agent Design, Paper by Paper, Part 1: MACRS and the Planner That Chooses the Next Move",
+      "excerpt": "Three responder agents propose, a planner picks, and reflection learns from every “no”: a teardown of MACRS with a runnable toy.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "💬",
+      "featured": false
+    },
+    {
+      "slug": "design-eureka",
+      "title": "Agent Design, Paper by Paper, Part 2: Eureka and the Agent That Writes Its Own Reward",
+      "excerpt": "A coding model writes reward functions, training scores them, reflection improves them: Eureka’s loop and why its fitness measure stays fixed.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "🏆",
+      "featured": false
+    },
+    {
+      "slug": "design-chainbuddy",
+      "title": "Agent Design, Paper by Paper, Part 3: ChainBuddy and the Blank Page Problem",
+      "excerpt": "Ask first, then build an editable starter pipeline; and why users rated their own work the same while experts did not.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "design-webvoyager",
+      "title": "Agent Design, Paper by Paper, Part 4: WebVoyager and the Agent That Sees the Web",
+      "excerpt": "Marked screenshots, think-then-act, context clipping and a model judge: the design that computer-use agents inherited.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "🌐",
+      "featured": false
+    },
+    {
+      "slug": "design-mulan",
+      "title": "Agent Design, Paper by Paper, Part 5: MuLan and Building an Image One Object at a Time",
+      "excerpt": "Plan, generate one object, check, regenerate: progressive generation with a vision-language checker.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "🎨",
+      "featured": false
+    },
+    {
+      "slug": "design-openclaw",
+      "title": "Agent Design, Paper by Paper, Part 6: OpenClaw and the Personal Assistant on Your Own Machine",
+      "excerpt": "A local gateway in front of every chat app, untrusted inbound messages, pairing and tool policy.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "🦞",
+      "featured": false
+    },
+    {
+      "slug": "design-exercises",
+      "title": "Agent Design, Paper by Paper, Part 7: Design Exercises: Smart Parking, an AI Hospital and a Review Checklist",
+      "excerpt": "A six-question method, two worked designs and a checklist for reviewing any agent.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-01",
+      "readTime": "6 min",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "emoji": "📝",
+      "featured": false
+    },
+    {
       "slug": "capstone-build-one-agent",
       "title": "Six Weeks at Hearth & Co: An FDE Builds a Refund Agent From Scratch",
       "excerpt": "A forward deployed engineer spends six weeks inside a made-up online shop and builds a support agent from nothing: cost-benefit case, buy versus build, contracts and system access, the architecture as it grows, failed tests, a rolled-back launch and the handover, with every decision written down.",

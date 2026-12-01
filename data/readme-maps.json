@@ -289,6 +289,13 @@
           "data": "data/code/eval-agent-gates/run_evals.py"
         },
         {
+          "name": "Design Patterns Across Papers",
+          "page": "agent-design-patterns",
+          "line": "Six agent systems (MACRS, Eureka, ChainBuddy, WebVoyager, MuLan, OpenClaw) against seven design patterns; tap a cell for how each uses it.",
+          "shot": "agent-design-patterns.webp",
+          "data": "scripts/generators/paper-designs/map.py"
+        },
+        {
           "name": "Timeline of Harness Systems",
           "page": "harness-timeline",
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",

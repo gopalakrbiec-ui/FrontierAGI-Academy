@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**438 articles** · **50 series** · **49 interactive maps** + **11 series hubs** · newest post 2026-12-01
+**445 articles** · **51 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-01
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -115,8 +115,8 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html"><img src="assets/readme/agent-design-patterns.webp" alt="Design Patterns Across Papers" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html">Design Patterns Across Papers</a></b><br>Six agent systems (MACRS, Eureka, ChainBuddy, WebVoyager, MuLan, OpenClaw) against seven design patterns; tap a cell for how each uses it.<br><sub>Data: <code>scripts/generators/paper-designs/map.py</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -496,8 +496,6 @@ Why voice is harder than chat, cascade vs speech-to-speech, turn detection and i
 Why teams run open-weight models, the runtimes (Ollama, llama.cpp, vLLM, SGLang, MLX), quantisation and a memory calculator, small-model tool calls and constrained output, hybrid designs, and a cost model with India figures.  
 <sub>4 articles</sub>
 
-🆕 *Newest series.*
-
 | # | Article | Read |
 |---|---|---|
 | 1 | 💻 [Open-Weight and On-Device Agents: Why Run Your Own Model?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-landscape.html) | 5 min |
@@ -648,6 +646,23 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 | 2 | 🛠️ [Inside an FDE Engagement: From First Meeting to Handover](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-engagement.html) | 10 min |
 | 3 | 🧭 [Becoming a Forward Deployed Engineer: Skills, Interviews and Paths In](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-becoming-one.html) | 9 min |
 | 4 | 🎓 [The FDE Curriculum: A 24-Week Self-Study Path](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-curriculum.html) | 11 min |
+
+#### 📚 Agent Design, Paper by Paper
+
+What six well-known agent systems got right and wrong, read from the papers themselves: planning, reflection, search, multi-agent roles, perception, people in the loop and safety.  
+<sub>7 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💬 [Agent Design, Paper by Paper, Part 1: MACRS and the Planner That Chooses the Next Move](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-macrs.html) | 6 min |
+| 2 | 🏆 [Agent Design, Paper by Paper, Part 2: Eureka and the Agent That Writes Its Own Reward](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-eureka.html) | 6 min |
+| 3 | 🧩 [Agent Design, Paper by Paper, Part 3: ChainBuddy and the Blank Page Problem](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-chainbuddy.html) | 6 min |
+| 4 | 🌐 [Agent Design, Paper by Paper, Part 4: WebVoyager and the Agent That Sees the Web](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-webvoyager.html) | 6 min |
+| 5 | 🎨 [Agent Design, Paper by Paper, Part 5: MuLan and Building an Image One Object at a Time](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-mulan.html) | 6 min |
+| 6 | 🦞 [Agent Design, Paper by Paper, Part 6: OpenClaw and the Personal Assistant on Your Own Machine](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-openclaw.html) | 6 min |
+| 7 | 📝 [Agent Design, Paper by Paper, Part 7: Design Exercises: Smart Parking, an AI Hospital and a Review Checklist](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-exercises.html) | 6 min |
 
 
 ### 08 · Run the Machine · The Maestro
