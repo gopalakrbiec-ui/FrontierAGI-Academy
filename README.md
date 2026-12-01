@@ -10,8 +10,6 @@
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
 
-Plain HTML, CSS and JavaScript: no framework, no login, no tracking, no paywall. Every number links to its source; story events, simulations and our own models are labelled as such.
-
 **On this page:** [🗺️ Interactive maps](#maps) · [📚 Articles by series](#articles) · [🛠️ For contributors](#contributors)
 
 ---
