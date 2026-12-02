@@ -173,3 +173,6 @@ Remote: `gopalakrbiec-ui/FrontierAGI-Academy` (renamed from `gopalakrbiec-ui/Cla
 
 ## Parked ideas (do not build until the owner asks)
 - **European AI Labs map** (owner shared a "49 European AI model labs" infographic, 24 Nov 2026, and said "just remember this, don't go ahead"): interactive city-pin map in the AI Ecosystems nav next to USA/China/India, near the AI World Map block; lab cards (what it trains, company vs public, open weights, flagship model, source), filters, links to existing articles. Only labs confirmed from their own sites; the "49" count is the infographic's. Optional companion article "Europe's own models". Credit line rule applies.
+- **Weekly data-refresh routine** (proposed 2 Dec 2026, parked by owner): a weekly routine that reviews new RSI arXiv candidates, agent incidents and companies, funding rounds and decision-model releases, and opens a PR for review (config in `loops/`), like the Monday model-release review.
+- **Generator path cleanup** (parked 2 Dec 2026): eval-agent, agent-failures, voice-agents and enterprise-agents generators hard-code `R = '/home/user/Claude_Project_3_LLM/'`; switch to a path derived from `__file__` like the newer generators.
+- **AI World Map source check** (parked 2 Dec 2026): look for newer editions of the annual reports behind each layer (e.g. Stanford AI Index) and update changed figures.

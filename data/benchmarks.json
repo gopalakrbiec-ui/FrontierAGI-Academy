@@ -1,6 +1,6 @@
 {
   "about": "Hand-curated benchmark scores for frontier language models. Each score says who reported it: lab = the model's own lab; other = a competitor lab's published table; independent = a third-party evaluator. sec 1 = the figure reached us through a secondary source (⚠️). Scores run under different harnesses, effort settings or subsets are not directly comparable: read the note.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-02",
   "categories": [
     [
       "general",
@@ -76,6 +76,11 @@
       "pref",
       "Human preference",
       "#9333ea"
+    ],
+    [
+      "decision",
+      "Decision models",
+      "#0f766e"
     ]
   ],
   "benchmarks": [
@@ -357,6 +362,15 @@
       null,
       "Rating from blind side-by-side votes by users; top models sit within overlapping margins, so small gaps are noise",
       "LMArena (arena.ai)"
+    ],
+    [
+      "aa-decision-2-1",
+      "AA Decision Index v2.1",
+      "decision",
+      "score",
+      100,
+      "Artificial Analysis composite for dedicated decision models (document decisions and extraction, judgement, knowledge, reasoning, answer consistency, tool calling), scored on correctness plus calibrated confidence. Leaderboard read 2 Dec 2026 (18 decision models): d1.3-ultra 76, Bison 31B 76, Drex Max v1.1 73, SubQ Snap 1.2 73, GLiDE v1.2 73, Decider v1.3 70, d1.2 69, Microsoft-Decision-1.1 68, Elephant 9B 66, Jev 1.14 66, Gemini Decision 1 66, Decider Flash v1.3 64, Mercury Decide 62, Celeris-1.1 Decision 62, Drex 2.0 62, Clef 60, GPT-6 Luna (Decisions) 60, Clef-Omni 58. Only models already on the Model Release Map get a score row. Language models can score higher at far higher cost (v2 post: two LLMs at 76–77).",
+      "Artificial Analysis"
     ]
   ],
   "scores": [
@@ -1899,6 +1913,94 @@
       "src": "https://www.tbench.ai/leaderboard",
       "sec": 0,
       "note": "Agent: Codex, max; read 2 Dec 2026"
+    },
+    {
+      "m": "perplexity-20261112-decider-1-3",
+      "b": "aa-decision-2-1",
+      "v": 70,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “Decider v1.3” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "liquid-20261116-d1-2",
+      "b": "aa-decision-2-1",
+      "v": 69,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “d1.2” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "microsoft-20261117-decision-1-1",
+      "b": "aa-decision-2-1",
+      "v": 68,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “Microsoft-Decision-1.1” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "google-202611-gemini-decision-1",
+      "b": "aa-decision-2-1",
+      "v": 66,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “Gemini Decision 1” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "cloudflare-20261001-clef",
+      "b": "aa-decision-2-1",
+      "v": 60,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “Clef” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "openai-20261006-decisions-api",
+      "b": "aa-decision-2-1",
+      "v": 60,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “GPT-6 Luna (Decisions)” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "cloudflare-20261009-clef-omni",
+      "b": "aa-decision-2-1",
+      "v": 58,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “Clef-Omni” on the leaderboard (read 2 Dec 2026)"
+    },
+    {
+      "m": "academic-20261119-glide",
+      "b": "aa-decision-2-1",
+      "v": 73,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Artificial Analysis",
+      "src": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index",
+      "sec": 0,
+      "note": "Listed as “GLiDE v1.2” on the leaderboard (read 2 Dec 2026)"
     }
   ]
 }
