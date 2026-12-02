@@ -450,7 +450,9 @@
       "icon": "🧭",
       "slugs": [
         "ns-method",
-        "ns-banking"
+        "ns-method-lab",
+        "ns-banking",
+        "ns-banking-lab"
       ]
     },
     {

@@ -3,10 +3,8 @@ import html, re, subprocess, sys, os
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..') + '/'
 S = os.path.dirname(os.path.abspath(__file__)) + '/'
 E = html.escape
-PARTS = [  # (slug, title, emoji, short label)
- ('ns-method', 'North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent', '🧭', 'The method'),
- ('ns-banking', 'North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth', '🏦', 'Banking'),
-]
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'series.py')).read())
+PARTS = [p[:4] for p in PARTS_ALL if p[4] == 'decide']
 n = int(sys.argv[1]); SLUG, TITLE, EMO, SHORT = PARTS[n]
 T = open(R + 'blog/computer-use-labs.html').read()
 head = T[:T.index('<!-- NAV:END -->') + len('<!-- NAV:END -->')]
@@ -47,10 +45,7 @@ DISC = ('<b>Disclosure:</b> Claude, made by Anthropic, helps write this site. So
         'Amazon and Google are Anthropic investors. We name vendors only where their own pages or reliable reporting show the product exists, and we do not recommend one over another.')
 exec(open(S + f'p{n}.py').read())
 SEC.sort(key=lambda x: {'next': 1, 'sources': 2}.get(x[0], 0))
-SER = '<div class="wr-box sf-ser"><b class="l">🧭 North Star Engagements · industries and functions, one at a time</b><ol>' + ''.join(
-    ('<li class="here">' if i == n else '<li>') + f'<span>{p[2]} Part {i}</span> ' + (f'<b>{E(p[1].split(": ", 1)[1])}</b>' if i == n else f'<a href="{p[0]}.html">{E(p[1].split(": ", 1)[1])}</a>') + '</li>' for i, p in enumerate(PARTS)) + \
-    '</ol><p>Coming next, one article each: insurance, healthcare, pharma, manufacturing, retail, logistics, energy, telecom, public sector; then finance, legal, procurement, sales, customer service, IT, HR and marketing.</p>' \
-    '<p>Related: <a href="fde-engagement.html">inside an FDE engagement</a> · <a href="agentic-blueprint-compared.html">production agent blueprints</a> · <a href="eval-agent-testset.html">eval your own agent</a> · <a href="agent-failures-playbook.html">agent failures</a> · <a href="capstone-build-one-agent.html">capstone: one agent, end to end</a>.</p></div>'
+SER = series_box(SLUG, E)
 nav = '<div class="wr-section-nav">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t, _ in SEC) + '</div>'
 body = ''.join(f'<h2 id="{i}" class="wr-sec">{k+1}. {E(t)}</h2>\n{b}\n' for k, (i, t, b) in enumerate(SEC))
 words = len(re.sub(r'<[^>]+>', ' ', re.sub(r'<pre>.*?</pre>|<div class="mo-out">.*?</div>', '', body, flags=re.S)).split())
@@ -59,7 +54,7 @@ main = f'''
   <div class="blog-post-wrap st">
     <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pages/blog.html">Blog</a><span>›</span><span>North Star Engagements</span></div>
     <div class="wr-hero cs-hero as-hero sf-hero">
-      <span class="wr-badge">North Star Engagements · Part {n} · {SHORT}</span>
+      <span class="wr-badge">North Star Engagements · Part {part_no(SLUG)} · {SHORT} · Decide</span>
       <h1>{E(TITLE.split(": ", 1)[1])}</h1>
       <p>{HERO}</p>
     </div>

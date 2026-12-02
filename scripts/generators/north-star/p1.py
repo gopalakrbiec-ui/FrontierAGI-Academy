@@ -203,6 +203,7 @@ P('Harbourline operates in the US and the EU, so Amaru maps both:')
     ['Cost overrun', 'Very large accounts produce huge case files', 'Token budget per case through the gateway; truncate by rule, never silently']]))
 
 sec('architecture', 'Step 8: the architecture, mapped to the blueprints',
+LES('Build it: run this agent', 'The companion notebook, ' + L('ns-banking-lab', 'Part 1b') + ', builds this exact design in 21 cells you can run in your browser: tools behind a gateway, the fixed plan, evidence-linked case files, calibration, the fast lane, an injection test and the release gates.') + 
 FIG('4-aml-architecture.svg', 'Reference architecture for the AML alert investigation agent', 'Read-only sources on the left, the agent layer in the middle, people and control on the right. The agent never closes, files or contacts anyone.')
 + P('The design is <b>workflow-first</b>. Every alert gets the same investigation plan (pull the scenario, transactions, KYC file, prior alerts, counterparties, sanctions and media), and the model is allowed a small, bounded number of follow-up lookups when something is unusual. '
     'Two models do different jobs: a <b>decision model</b> returns a calibrated probability that the alert deserves escalation (see ' + L('decision-models-explained', 'decision models explained') + '), '

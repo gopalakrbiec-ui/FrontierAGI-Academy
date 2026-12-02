@@ -17,6 +17,7 @@ P('Most enterprise AI programmes do not fail because the model is weak. They fai
       ' builds one agent end to end. This series does the step before both, again and again: given a whole industry or function, which agent should a client build first, and why?'))
 
 sec('steps', 'The method in ten steps',
+LES('Build it: the companion lab', 'Every part of this series has a runnable companion notebook. ' + L('ns-method-lab', 'Part 0b, the lab kit') + ' walks through the sixteen build phases once on a small invoice exception agent you can run in your browser.') + 
 FIG('1-method.svg', 'Ten steps from mapping the field to a roadmap', 'Steps 1–4 are breadth: every idea, scored and re-ranked. Steps 5–10 are depth: one use case, taken all the way.')
 + P('Every industry and function article in the series has the same skeleton, so you can compare them and reuse the parts you need:')
 + TBL(['Step', 'Question it answers', 'What the client gets'], [

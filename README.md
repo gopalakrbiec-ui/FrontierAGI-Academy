@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**448 articles** · **52 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-02
+**450 articles** · **52 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-02
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -647,15 +647,17 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 
 #### 🧭 North Star Engagements
 
-Part 0 is the method; each later part maps one industry or function, ranks every agentic idea and goes deep on the winner. Banking first: 32 ideas and an AML alert investigation agent.  
-<sub>2 articles</sub>
+Each part is a pair: a Decide article (map every agentic idea, rank them, go deep on the winner) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
+<sub>4 articles</sub>
 
 🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
 | 1 | 🧭 [North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method.html) | 13 min |
-| 2 | 🏦 [North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking.html) | 32 min |
+| 2 | 🧪 [North Star Engagements, Part 0b: The Lab Kit — An Agent You Can Run, Cell by Cell](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method-lab.html) | 8 min |
+| 3 | 🏦 [North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking.html) | 32 min |
+| 4 | 🧪 [North Star Engagements, Part 1b: Banking, Build It — The AML Case-File Agent in a Runnable Notebook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking-lab.html) | 25 min |
 
 #### 📚 Agent Design, Paper by Paper
 

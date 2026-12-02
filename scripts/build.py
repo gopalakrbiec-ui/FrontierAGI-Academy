@@ -1038,22 +1038,24 @@ def main():
         if f.parent.name == "blog" and f.stem in manifest:
             s = replace_series(s, render_series(f.stem, series_owner, manifest))
         outputs[f] = s
+    outputs[ROOT / "blog/series.json"] = json.dumps(
+        {"generated_by": "scripts/build.py", "series": series}, indent=2, ensure_ascii=False) + "\n"
+    outputs[ROOT / "blog/idea-graph.json"], graph_problems = render_idea_graph()
     reg = json.loads(MAP_DATES.read_text(encoding="utf-8")) if MAP_DATES.exists() else {"about": "", "maps": {}}
     reg["about"] = "Last-updated date per interactive map (shown as the tag in its top-right corner). Maintained by scripts/build.py: the date changes only when the map's own content or its data file changes."
     for page, data in map_list():
         f = ROOT / page
         if f not in outputs:
             continue
-        fp = map_fingerprint(outputs[f], (ROOT / data).read_bytes() if data else None)
+        dp = ROOT / data if data else None
+        dbytes = (outputs[dp].encode("utf-8") if dp in outputs else dp.read_bytes()) if dp else None
+        fp = map_fingerprint(outputs[f], dbytes)
         rec = reg["maps"].get(page)
         if not rec or rec["hash"] != fp:
             rec = {"date": date.today().isoformat(), "hash": fp}
             reg["maps"][page] = rec
         outputs[f] = add_updated(outputs[f], rec["date"])
     outputs[MAP_DATES] = json.dumps(reg, indent=2, ensure_ascii=False) + "\n"
-    outputs[ROOT / "blog/series.json"] = json.dumps(
-        {"generated_by": "scripts/build.py", "series": series}, indent=2, ensure_ascii=False) + "\n"
-    outputs[ROOT / "blog/idea-graph.json"], graph_problems = render_idea_graph()
     outputs[ROOT / "sitemap.xml"] = render_sitemap(files, manifest)
     outputs[ROOT / "robots.txt"] = ROBOTS
     outputs[ROOT / "404.html"] = render_404(nav_template)

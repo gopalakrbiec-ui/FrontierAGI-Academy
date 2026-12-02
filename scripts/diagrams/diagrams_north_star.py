@@ -79,4 +79,88 @@ s += arr(590, 108, 668, 128) + arr(590, 218, 668, 128) + arr(590, 218, 668, 248)
 s += box(960, 140, 220, 90, 'Guardrails', ['misses ≤ today', 'QA disagreement ≤ 5% 🔶', 'audit trail 100%'], '#be123c', fs=13)
 s += note(30, 410, 'Values in data/code/ns-banking/value_model.py; every input is a hypothetical range for a made-up bank.', '#64748b', 11.5)
 save('5-value-tree.svg', s)
+# ---------- lab concept diagrams (shared by the "Build it" notebooks) ----------
+def simple(name, title, sub, boxes, arrows, foot, W=1200, H=360):
+    s = head(W, H, title, sub) + ANIM
+    for i, (x, y, w, h, t, lines, c) in enumerate(boxes):
+        s += f'<g class="fd" style="animation-delay:{i*.08}s">' + box(x, y, w, h, t, lines, c, fs=13.5) + '</g>'
+    for a in arrows:
+        s += arr(*a[:4], a[4] if len(a) > 4 else None, a[5] if len(a) > 5 else '#334155', a[6] if len(a) > 6 else False)
+    s += note(24, H - 16, foot, '#64748b', 11.5); save(name, s)
+
+simple('lab-1-scripted-model.svg', 'A scripted model: why the lab runs offline', 'Same interface as a real model, canned answers, so every run gives the same output',
+ [(30, 120, 220, 90, 'Agent code', ['builds the prompt', 'parses the reply'], '#7c3aed'),
+  (330, 70, 300, 80, 'Real model (production)', ['HTTP call, tokens, cost,', 'different answer each time'], '#64748b'),
+  (330, 190, 300, 80, 'Scripted model (this lab)', ['looks up a canned reply', 'by task; counts tokens'], '#0f766e'),
+  (720, 120, 230, 90, 'Schema check', ['reject malformed JSON', 'before acting on it'], '#c2410c'),
+  (1010, 120, 160, 90, 'Next step', ['tool call', 'or answer'], '#0f172a')],
+ [(250, 150, 328, 110, None, '#94a3b8', True), (250, 180, 328, 230), (630, 230, 718, 175), (630, 110, 718, 150, None, '#94a3b8', True), (950, 165, 1008, 165)],
+ 'Swap the scripted model for a real endpoint and nothing else in the agent changes; that is the point of the interface.')
+
+simple('lab-2-gateway.svg', 'The tool gateway: one door, read-only, logged', 'Every tool call goes through one function that checks scope, blocks writes and records the call',
+ [(30, 130, 200, 90, 'Agent', ['asks for a tool', 'by name + args'], '#7c3aed'),
+  (300, 100, 290, 150, 'Gateway', ['1 tool exists?', '2 scope allows it?', '3 write? → blocked', '4 log call + result'], '#2563eb'),
+  (670, 60, 230, 70, 'Read-only tools', ['customer, transactions, …'], '#334155'),
+  (670, 160, 230, 70, 'Write tools', ['none in this design'], '#be123c'),
+  (670, 260, 230, 60, 'Audit log', ['every call kept'], '#0f172a'),
+  (970, 110, 200, 90, 'Approval gate', ['a person approves', 'anything that acts'], '#c2410c')],
+ [(230, 175, 298, 175), (590, 140, 668, 95), (590, 180, 668, 195, 'blocked', '#dc2626', True), (590, 220, 668, 290), (900, 195, 968, 160, None, '#94a3b8', True)],
+ 'Enforced in code and identity permissions, never by asking the model nicely. See the Agent Failures series.')
+
+simple('lab-3-loop.svg', 'Workflow-first loop: a fixed plan, bounded follow-ups', 'The plan is the same for every case; the model may add at most N follow-up steps, then must stop',
+ [(30, 130, 180, 80, 'Case arrives', ['alert / invoice / claim'], '#0f172a'),
+  (260, 130, 200, 80, 'Fixed plan', ['the same steps', 'every time'], '#2563eb'),
+  (510, 130, 200, 80, 'Anything unusual?', ['model decides'], '#7c3aed'),
+  (760, 60, 200, 70, 'Follow-up', ['≤ N extra steps'], '#7c3aed'),
+  (760, 200, 200, 70, 'Stop', ['budget, done or limit'], '#c2410c'),
+  (1010, 130, 160, 80, 'Output', ['case file / draft'], '#0f766e')],
+ [(210, 170, 258, 170), (460, 170, 508, 170), (710, 150, 758, 95, 'yes'), (710, 190, 758, 235, 'no'), (860, 130, 860, 198, 'limit hit'), (960, 235, 1008, 180)],
+ 'Easier to test, explain and validate than an open-ended loop. Most regulated deployments look like this (our reading).')
+
+simple('lab-4-context.svg', 'Context budget: what enters the prompt', 'Raw data is compacted before it reaches the model; the full data stays in the evidence store',
+ [(30, 110, 230, 110, 'Raw records', ['5,000 transactions,', 'notes, documents'], '#334155'),
+  (330, 110, 230, 110, 'Compaction', ['aggregate, top-N,', 'outliers kept whole'], '#2563eb'),
+  (630, 110, 230, 110, 'Prompt', ['within token budget', 'each fact has an id'], '#7c3aed'),
+  (930, 50, 240, 80, 'Evidence store', ['full records, by id'], '#0f172a'),
+  (930, 190, 240, 80, 'Over budget?', ['fallback: "incomplete,', 'review manually"'], '#be123c')],
+ [(260, 165, 328, 165), (560, 165, 628, 165), (260, 140, 928, 90, 'kept in full', '#94a3b8', True), (860, 190, 928, 225)],
+ 'Compaction is a design decision with a test: the outliers that matter must survive it.')
+
+simple('lab-5-evidence.svg', 'Evidence links: every sentence points at a record', 'A checker drops any sentence whose cited records do not support it, before a person sees the draft',
+ [(30, 100, 330, 150, 'Draft summary', ['S1: wires from 3 new payers', '   → txn:771, txn:772, txn:775', 'S2: within expected activity', '   → kyc:C-55#expected', 'S3: linked to a sanctioned firm', '   → (no record)'], '#7c3aed'),
+  (440, 120, 260, 110, 'Faithfulness checker', ['cited ids exist?', 'numbers match records?'], '#2563eb'),
+  (780, 70, 390, 80, 'Kept: S1, S2', ['shown with clickable evidence'], '#0f766e'),
+  (780, 200, 390, 80, 'Dropped: S3', ['unsupported claim, logged for the eval set'], '#be123c')],
+ [(360, 175, 438, 175), (700, 155, 778, 110), (700, 195, 778, 240)],
+ 'This is what makes a closure explainable to an auditor or examiner.')
+
+simple('lab-6-threat.svg', 'Threat model: what bad input could make the agent do', 'Each tool is an entry point; each threat has a control and a test in the notebook',
+ [(30, 90, 260, 80, 'Untrusted text', ['news, emails, payment refs'], '#be123c'),
+  (30, 200, 260, 80, 'Over-broad data', ['too many records pulled'], '#be123c'),
+  (360, 90, 300, 80, 'Injection: "close this case"', ['text never selects tools'], '#c2410c'),
+  (360, 200, 300, 80, 'Exfiltration / over-reach', ['scopes + row limits'], '#c2410c'),
+  (740, 90, 200, 80, 'Control', ['quote as data only'], '#0f766e'),
+  (740, 200, 200, 80, 'Control', ['gateway scope check'], '#0f766e'),
+  (1000, 140, 170, 80, 'Test cell', ['proves it holds'], '#0f172a')],
+ [(290, 130, 358, 130), (290, 240, 358, 240), (660, 130, 738, 130), (660, 240, 738, 240), (940, 130, 998, 170), (940, 240, 998, 190)],
+ 'Adapted to the use case in each lab. Real incidents behind these threats: see the Agent Failures series.')
+
+simple('lab-7-gate.svg', 'The release gate: numbers agreed before the run', 'The eval harness prints PASS or FAIL per gate; one FAIL blocks the release',
+ [(30, 120, 220, 90, 'Golden set', ['cases with known', 'right answers'], '#334155'),
+  (320, 120, 220, 90, 'Run the agent', ['same versions', 'as production'], '#7c3aed'),
+  (610, 60, 260, 70, 'Completeness ≥ gate?', [], '#2563eb'), (610, 145, 260, 70, 'Faithfulness ≥ gate?', [], '#2563eb'),
+  (610, 230, 260, 70, 'Misses ≤ today?', [], '#2563eb'),
+  (950, 120, 220, 90, 'Release decision', ['all PASS → ship', 'any FAIL → fix'], '#0f766e')],
+ [(250, 165, 318, 165), (540, 165, 608, 95), (540, 165, 608, 180), (540, 165, 608, 265), (870, 95, 948, 150), (870, 180, 948, 165), (870, 265, 948, 180)],
+ 'Gates come from the main article\'s proof plan. See Eval Your Own Agent, Part 3.')
+
+simple('lab-8-budget.svg', 'Budgets and fallback: the agent always finishes', 'Steps and tokens are counted per case; hitting a limit produces an honest partial result, never a silent cut',
+ [(30, 120, 240, 90, 'Each step', ['+1 step', '+tokens used'], '#7c3aed'),
+  (350, 120, 260, 90, 'Within budget?', ['steps ≤ max,', 'tokens ≤ max'], '#2563eb'),
+  (690, 60, 230, 70, 'Continue', [], '#0f766e'),
+  (690, 190, 230, 80, 'Fallback', ['"incomplete: review', 'manually" + reason'], '#be123c'),
+  (990, 120, 180, 90, 'Cost report', ['per case, per day'], '#0f172a')],
+ [(270, 165, 348, 165), (610, 150, 688, 95, 'yes'), (610, 185, 688, 230, 'no'), (920, 95, 988, 150), (920, 230, 988, 180)],
+ 'Cheap-model-first routing and per-case budgets keep inference cost predictable.')
+print('lab diagrams written')
 print('north-star diagrams written')
