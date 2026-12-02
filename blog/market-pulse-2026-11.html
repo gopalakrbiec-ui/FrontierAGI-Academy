@@ -753,7 +753,7 @@ import json, os
 MONTH = &quot;2026-11&quot;
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), &quot;..&quot;, &quot;..&quot;)
 lu = json.load(open(os.path.join(D, &quot;lab-updates.json&quot;)))[&quot;items&quot;]
-mr = json.load(open(os.path.join(D, &quot;model-releases.json&quot;)))[&quot;items&quot;]
+mr = [x for x in json.load(open(os.path.join(D, &quot;model-releases.json&quot;)))[&quot;items&quot;] if &quot;decision&quot; not in x[&quot;mod&quot;]]  # decision lane added 2 Dec 2026
 iv = json.load(open(os.path.join(D, &quot;ai-investments.json&quot;)))
 pr = json.load(open(os.path.join(D, &quot;predictions-2027.json&quot;)))[&quot;items&quot;]
 CUTOFF = &quot;2026-11-17&quot;  # last data date before this issue was published (18 Nov); later items belong to the next issue

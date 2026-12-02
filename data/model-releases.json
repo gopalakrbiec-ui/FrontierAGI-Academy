@@ -1,8 +1,8 @@
 {
-  "about": "Hand-curated model releases, by modality (foundation, image, video, speech and world models). LLM-modality rows reference verified items in data/lab-updates.json (ref). open: 1 open weights, 2 research/limited access, 0 closed, null licence not recorded. st: ga available, preview limited or alpha, research announced but not released. sec: 1 means the source is secondary (press or reference site). t marks the first-at-tier milestone items. end: date the product was retired.",
+  "about": "Hand-curated model releases, by modality (foundation, image, video, speech, world and decision models). LLM-modality rows reference verified items in data/lab-updates.json (ref). open: 1 open weights, 2 research/limited access, 0 closed, null licence not recorded. st: ga available, preview limited or alpha, research announced but not released. sec: 1 means the source is secondary (press or reference site). t marks the first-at-tier milestone items. end: date the product was retired.",
   "range": [
     "2022-04",
-    "2026-11"
+    "2026-12"
   ],
   "modalities": [
     [
@@ -29,6 +29,11 @@
       "world",
       "World models",
       "🌍"
+    ],
+    [
+      "decision",
+      "Decision models",
+      "⚖️"
     ]
   ],
   "labs": [
@@ -211,6 +216,24 @@
       "Thinking Machines",
       "TM",
       "#0f766e"
+    ],
+    [
+      "liquid",
+      "Liquid AI",
+      "Lq",
+      "#5b4bdb"
+    ],
+    [
+      "vllm",
+      "vLLM Semantic Router",
+      "vS",
+      "#e0631b"
+    ],
+    [
+      "academic",
+      "Research papers",
+      "R",
+      "#6b7280"
     ]
   ],
   "families": [
@@ -525,6 +548,30 @@
     [
       "inkling",
       "Inkling"
+    ],
+    [
+      "d1",
+      "Liquid d1"
+    ],
+    [
+      "vllmsr",
+      "vLLM-SR Decision"
+    ],
+    [
+      "glide",
+      "GLiDE"
+    ],
+    [
+      "gdecision",
+      "Gemini Decision"
+    ],
+    [
+      "msdecision",
+      "Microsoft-Decision"
+    ],
+    [
+      "oadecisions",
+      "OpenAI Decisions"
     ]
   ],
   "tiers": [
@@ -585,6 +632,22 @@
   ],
   "items": [
     {
+      "id": "academic-20261119-glide",
+      "date": "2026-11-19",
+      "lab": "academic",
+      "mod": [
+        "decision"
+      ],
+      "fam": "glide",
+      "name": "GLiDE",
+      "full": "GLiDE: open decision models from 0.4B to 27B (arXiv 2611.26509)",
+      "src": "https://arxiv.org/abs/2611.26509",
+      "flag": 0,
+      "open": 1,
+      "st": "research",
+      "sec": 0
+    },
+    {
       "id": "google-20261118-gemini-4-neon",
       "ref": "google-20261118-gemini-4-neon",
       "date": "2026-11-18",
@@ -614,6 +677,38 @@
       "full": "GPT-6.2 Astra and GPT-6.2 Sol: ChatGPT Work, Codex and API",
       "src": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
       "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "microsoft-20261117-decision-1-1",
+      "date": "2026-11-17",
+      "lab": "microsoft",
+      "mod": [
+        "decision"
+      ],
+      "fam": "msdecision",
+      "name": "Microsoft-Decision-1.1",
+      "full": "Microsoft-Decision-1.1 generally available: Gemma 4 26B A4B base, image input, over twice as fast (Microsoft claim)",
+      "src": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "liquid-20261116-d1-2",
+      "date": "2026-11-16",
+      "lab": "liquid",
+      "mod": [
+        "decision"
+      ],
+      "fam": "d1",
+      "name": "d1.2 / d1.2-ultra",
+      "full": "d1.2 and d1.2-ultra: audio input and five new tasks",
+      "src": "https://www.liquid.ai/blog/d1-2",
+      "flag": 0,
       "open": 0,
       "st": "ga",
       "sec": 0
@@ -784,6 +879,38 @@
       "sec": 1
     },
     {
+      "id": "google-202611-gemini-decision-1",
+      "date": "2026-11",
+      "lab": "google",
+      "mod": [
+        "decision"
+      ],
+      "fam": "gdecision",
+      "name": "Gemini Decision 1",
+      "full": "Gemini Decisions API on Gemini Decision 1: up to 1,000 yes/no, choice and rubric questions per pass over text, images, audio, video and PDFs",
+      "src": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "flag": 1,
+      "open": 0,
+      "st": "preview",
+      "sec": 0
+    },
+    {
+      "id": "liquid-20261015-d1-ultra",
+      "date": "2026-10-15",
+      "lab": "liquid",
+      "mod": [
+        "decision"
+      ],
+      "fam": "d1",
+      "name": "d1-ultra",
+      "full": "d1-ultra: multimodal decision model, $0.042 per 1M input tokens",
+      "src": "https://www.liquid.ai/blog/d1-ultra",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
       "id": "meta-20261012-muse-wonder-1-0",
       "date": "2026-10-12",
       "lab": "meta",
@@ -834,6 +961,22 @@
       "ref": "anthropic-20261007-claude-haiku-5-5"
     },
     {
+      "id": "liquid-20261007-d1-open",
+      "date": "2026-10-07",
+      "lab": "liquid",
+      "mod": [
+        "decision"
+      ],
+      "fam": "d1",
+      "name": "Open d1",
+      "full": "Open d1: edge decision models for text, vision and audio (d1-3B, d1-omni-600M)",
+      "src": "https://www.liquid.ai/blog/d1-open",
+      "flag": 0,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
+    },
+    {
       "id": "mistral-20261006-mistral-large-4-preview",
       "date": "2026-10-06",
       "lab": "mistral",
@@ -868,6 +1011,38 @@
       "ref": "google-20261006-nano-banana-2-1"
     },
     {
+      "id": "openai-20261006-decisions-api",
+      "date": "2026-10-06",
+      "lab": "openai",
+      "mod": [
+        "decision"
+      ],
+      "fam": "oadecisions",
+      "name": "Decisions API (GPT-6 Luna)",
+      "full": "OpenAI Decisions API public beta on GPT-6 Luna: picks one answer from developer-defined options, $0.10 per 1M input tokens (reported)",
+      "src": "https://thenewstack.io/openai-decision-api-luna/",
+      "flag": 1,
+      "open": 0,
+      "st": "preview",
+      "sec": 1
+    },
+    {
+      "id": "liquid-20261005-d1",
+      "date": "2026-10-05",
+      "lab": "liquid",
+      "mod": [
+        "decision"
+      ],
+      "fam": "d1",
+      "name": "d1",
+      "full": "Liquid d1: decision model with vision input",
+      "src": "https://www.liquid.ai/blog/d1-decision-model",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
       "id": "microsoft-20261001-mai-voice-2-1",
       "date": "2026-10-01",
       "lab": "microsoft",
@@ -899,6 +1074,22 @@
       "open": 0,
       "st": "ga",
       "sec": 1
+    },
+    {
+      "id": "microsoft-202610-decision-1",
+      "date": "2026-10",
+      "lab": "microsoft",
+      "mod": [
+        "decision"
+      ],
+      "fam": "msdecision",
+      "name": "Microsoft-Decision-1",
+      "full": "Microsoft-Decision-1 in Foundry: calibrated per-option scores, post-trained from Qwen3.5-9B",
+      "src": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-in-microsoft-foundry-for-decision-and-classific/4562742",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
     },
     {
       "id": "google-20260930-gemini-4-argon",
@@ -1014,6 +1205,22 @@
       "src": "https://www.anthropic.com/claude-opus-5-5",
       "flag": 1,
       "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "vllm-20260922-decision-1",
+      "date": "2026-09-22",
+      "lab": "vllm",
+      "mod": [
+        "decision"
+      ],
+      "fam": "vllmsr",
+      "name": "Decision 1.0",
+      "full": "vLLM Semantic Router Decision 1.0: six open decision foundation models (Kai-0.6B to Lux-9B)",
+      "src": "https://vllm-sr.ai/blog/decision-models/",
+      "flag": 1,
+      "open": 1,
       "st": "ga",
       "sec": 0
     },

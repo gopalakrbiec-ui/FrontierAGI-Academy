@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "decision-models-explained",
+      "title": "Decision Models: AI That Picks an Answer Instead of Writing One",
+      "excerpt": "A new kind of model scores a fixed list of answers in one pass and returns calibrated probabilities. What decision models are, who ships them and where they fit.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-02",
+      "readTime": "6 min",
+      "tags": [
+        "Models",
+        "Decision Models"
+      ],
+      "emoji": "⚖️",
+      "featured": false
+    },
+    {
       "slug": "design-macrs",
       "title": "Agent Design, Paper by Paper, Part 1: MACRS and the Planner That Chooses the Next Move",
       "excerpt": "Three responder agents propose, a planner picks, and reflection learns from every “no”: a teardown of MACRS with a runnable toy.",
