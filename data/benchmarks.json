@@ -125,6 +125,15 @@
       "Terminal-Bench"
     ],
     [
+      "terminal-bench-4-1",
+      "Terminal-Bench 4.1",
+      "coding",
+      "%",
+      100,
+      "Resolution rate on Terminal-Bench 4.1 tasks with each lab's own agent harness, max effort where listed. Leaderboard leader on 2 Dec 2026 was GitHub's Copilot Fusion agent at 71.2% (an agent product, not a model tracked here).",
+      "Terminal-Bench (Stanford / Laude Institute)"
+    ],
+    [
       "deepswe-1-1",
       "DeepSWE v1.1",
       "coding",
@@ -256,7 +265,7 @@
       "horizon",
       "h",
       null,
-      "Length of task (in human-expert hours) the agent completes with 50% success on METR's TH1.1 task suite; wide confidence intervals. METR says TH1.1 cannot reliably measure above ~16 hours; its 20 Nov 2026 update reports public frontier models at up to 27 hours on the verifiable subset of the newer TH2 suite, without naming the model, so that figure is not a score here.",
+      "Length of task (in human-expert hours) the agent completes with 50% success on METR's task suites; very wide confidence intervals. Scores from Nov 2026 use METR's pooled TH1.1 + TH2 suites (standard estimates); earlier scores use TH1.1 alone, which METR says cannot reliably measure above ~16 hours.",
       "METR"
     ],
     [
@@ -1776,10 +1785,120 @@
       "v": 70.06,
       "d": "2026-11-25",
       "rep": "independent",
-      "by": "Vals AI leaderboard (search snippet)",
+      "by": "Vals AI leaderboard (Vals Index v2.2, updated 25 Nov 2026)",
       "src": "https://www.vals.ai/benchmarks/vals_index",
-      "sec": 1,
-      "note": "Could not open the leaderboard from the sandbox; an earlier 16 Nov snapshot showed 71.31% with no stated reason for the change"
+      "sec": 0,
+      "note": "Read from the leaderboard page on 2 Dec 2026; an earlier 16 Nov snapshot showed 71.31%"
+    },
+    {
+      "m": "anthropic-20260928-claude-sonnet-5-5",
+      "b": "vals-index-2-2",
+      "v": 69.45,
+      "d": "2026-11-25",
+      "rep": "independent",
+      "by": "Vals AI leaderboard (Vals Index v2.2, updated 25 Nov 2026)",
+      "src": "https://www.vals.ai/benchmarks/vals_index",
+      "sec": 0,
+      "note": ""
+    },
+    {
+      "m": "google-20261118-gemini-4-neon",
+      "b": "vals-index-2-2",
+      "v": 69.23,
+      "d": "2026-11-25",
+      "rep": "independent",
+      "by": "Vals AI leaderboard (Vals Index v2.2, updated 25 Nov 2026)",
+      "src": "https://www.vals.ai/benchmarks/vals_index",
+      "sec": 0,
+      "note": ""
+    },
+    {
+      "m": "openai-20261117-gpt-6-2-astra-and-sol",
+      "b": "vals-index-2-2",
+      "v": 66.36,
+      "d": "2026-11-25",
+      "rep": "independent",
+      "by": "Vals AI leaderboard (Vals Index v2.2, updated 25 Nov 2026)",
+      "src": "https://www.vals.ai/benchmarks/vals_index",
+      "sec": 0,
+      "note": ""
+    },
+    {
+      "m": "openai-20260904-gpt-6-astra",
+      "b": "metr-horizon",
+      "v": 40,
+      "d": "2026-11-20",
+      "rep": "independent",
+      "by": "METR Q4 2026 capability update",
+      "src": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "sec": 0,
+      "note": "Pooled TH1.1 + TH2 suites, standard time estimates; 95% CI 13–2,645 h. METR says these estimates are very uncertain and harder to measure than before"
+    },
+    {
+      "m": "anthropic-20260922-claude-opus-5-5",
+      "b": "metr-horizon",
+      "v": 39,
+      "d": "2026-11-20",
+      "rep": "independent",
+      "by": "METR Q4 2026 capability update",
+      "src": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "sec": 0,
+      "note": "Pooled TH1.1 + TH2 suites, standard time estimates; 95% CI 12–1,253 h. METR says these estimates are very uncertain and harder to measure than before"
+    },
+    {
+      "m": "anthropic-20260922-claude-opus-5-5",
+      "b": "terminal-bench-4-1",
+      "v": 65.8,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 2 Dec 2026"
+    },
+    {
+      "m": "anthropic-20261109-claude-fable-5-2-and-mythos-5-2",
+      "b": "terminal-bench-4-1",
+      "v": 65.8,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 2 Dec 2026"
+    },
+    {
+      "m": "google-20261028-gemini-4-carbon",
+      "b": "terminal-bench-4-1",
+      "v": 64.5,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Antigravity CLI, high; read 2 Dec 2026"
+    },
+    {
+      "m": "anthropic-20260928-claude-sonnet-5-5",
+      "b": "terminal-bench-4-1",
+      "v": 63.9,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 2 Dec 2026"
+    },
+    {
+      "m": "openai-20261117-gpt-6-2-astra-and-sol",
+      "b": "terminal-bench-4-1",
+      "v": 62.1,
+      "d": "2026-12-02",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Codex, max; read 2 Dec 2026"
     }
   ]
 }
