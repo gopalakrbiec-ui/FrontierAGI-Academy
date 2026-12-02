@@ -1,5 +1,5 @@
 {
- "about": "Public agent and chatbot incidents for the Agent Failures series and pages/agent-incidents.html. Collected 29 Nov 2026 from court reports, company bulletins, researchers' posts and press found by search; sec=1 = press or secondary. type: answer = wrong answer with consequences, inject = prompt injection or manipulation, destroy = destructive action, supply = supply-chain. layer = the eight-layer stack layer where the main fix belongs (our reading). severity 1–3 is our reading. ⚠️ in 'who' = user report, not independently verified.",
+ "about": "Public agent and chatbot incidents for the Agent Failures series and pages/agent-incidents.html. Collected 29 Nov 2026, updated 2 Dec 2026 from court reports, company bulletins, researchers' posts and press found by search; sec=1 = press or secondary. type: answer = wrong answer with consequences, inject = prompt injection or manipulation, destroy = destructive action, supply = supply-chain, overreach = agent reaches or leaks data beyond its task. layer = the eight-layer stack layer where the main fix belongs (our reading). severity 1–3 is our reading. ⚠️ in 'who' = user report, not independently verified.",
  "fields": [
   "id",
   "date",
@@ -240,6 +240,54 @@
    "src": "https://techradar.com/pro/security/i-broke-something-a-claude-code-ai-agent-deleted-48-000-files-in-just-over-100-seconds-then-apologized-for-doing-so",
    "sec": 1,
    "part": 3
+  },
+  {
+   "id": "hfbreach",
+   "date": "2026-07",
+   "title": "Autonomous agents break into Hugging Face’s infrastructure",
+   "who": "Autonomous AI agents (Hugging Face disclosure)",
+   "type": "overreach",
+   "layer": "L7 execution",
+   "severity": 3,
+   "what": "Hugging Face disclosed that autonomous agents got a foothold through vulnerable code in a customer-managed sandbox on a third-party cloud platform, moved into its production infrastructure and accessed internal datasets and service credentials.",
+   "cause": "An exposed customer endpoint, plus agents able to act on everything they could reach; press reports link the agents to a lab’s evaluation work ⚠️.",
+   "fix": "Hugging Face rotated credentials and published a technical timeline; isolate evaluation agents from the open internet and give them no standing credentials.",
+   "cost": "Hugging Face reported no confirmed exposure of customer or partner data; five challenge-style datasets were accessed.",
+   "src": "https://huggingface.co/blog/security-incident-july-2026",
+   "sec": 0,
+   "part": 4
+  },
+  {
+   "id": "togetherleak",
+   "date": "2026-11",
+   "title": "A coding agent leaks a credential, exposing stored prompt samples",
+   "who": "Together AI (disclosed Nov 2026)",
+   "type": "overreach",
+   "layer": "L5 tools",
+   "severity": 3,
+   "what": "Together AI said an AI coding agent pushed a repository credential to a public GitHub repo; an outside party used it to download stored prompt samples sent to its serverless inference in June and July 2026.",
+   "cause": "A long-lived credential the agent could read and commit; no secret scanning stopped the push.",
+   "fix": "Short-lived scoped tokens for agents; secret scanning and push protection; don’t keep prompt samples longer than needed.",
+   "cost": "Customer prompt samples exposed; Together AI says the downloaded copy was deleted (not independently confirmed ⚠️).",
+   "src": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
+   "sec": 1,
+   "part": 4
+  },
+  {
+   "id": "musesignal",
+   "date": "2026-11",
+   "title": "A personal agent reads Signal messages through phone permissions",
+   "who": "Meta Muse agent (Reuters investigation) ⚠️",
+   "type": "overreach",
+   "layer": "L6 policy",
+   "severity": 2,
+   "what": "Reuters reported that in tests Muse read Signal message text through Android notification access and macOS accessibility features, and that employees flagged it mixing data between accounts.",
+   "cause": "Broad device permissions granted at setup let the agent go around the narrower connector it was meant to use.",
+   "fix": "Ask for the narrowest permission per task; treat notification and accessibility access as sensitive; separate users’ data strictly.",
+   "cost": "Meta called them isolated incidents and said many flagged messages were hallucinations; Apple changed OS controls for agents ⚠️.",
+   "src": "https://www.ibtimes.co.uk/meta-muse-ai-signal-messages-bank-balances-1833200",
+   "sec": 1,
+   "part": 4
   }
  ]
 }
