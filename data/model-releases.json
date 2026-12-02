@@ -234,6 +234,24 @@
       "Research papers",
       "R",
       "#6b7280"
+    ],
+    [
+      "typesafe",
+      "TypeSafe AI",
+      "TS",
+      "#0f766e"
+    ],
+    [
+      "cloudflare",
+      "Cloudflare",
+      "CF",
+      "#f38020"
+    ],
+    [
+      "perplexity",
+      "Perplexity",
+      "Px",
+      "#20808d"
     ]
   ],
   "families": [
@@ -572,6 +590,18 @@
     [
       "oadecisions",
       "OpenAI Decisions"
+    ],
+    [
+      "jev",
+      "Jev"
+    ],
+    [
+      "clef",
+      "Clef"
+    ],
+    [
+      "pplxdecider",
+      "Perplexity Decider"
     ]
   ],
   "tiers": [
@@ -724,6 +754,22 @@
       "name": "Inkling 2 Small (open weights)",
       "full": "Inkling 2 Small: 594B MoE, 17B active; on Tinker from 5 Nov, weights on Hugging Face under Apache 2.0 from 12 Nov",
       "src": "https://x.com/thinkymachines/status/2120982625582195011",
+      "flag": 1,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "perplexity-20261112-decider-1-3",
+      "date": "2026-11-12",
+      "lab": "perplexity",
+      "mod": [
+        "decision"
+      ],
+      "fam": "pplxdecider",
+      "name": "Decider v1.3",
+      "full": "pplx-decider-v1.3 and flash-v1.3: open-weight decision models with a new “locate” span feature",
+      "src": "https://community.perplexity.ai/t/were-rolling-out-pplx-decider-v1-3-and-pplx-decider-flash-v1-3-the-latest-version-of-our-open-weight-decision-models/6606",
       "flag": 1,
       "open": 1,
       "st": "ga",
@@ -944,6 +990,22 @@
       "sec": 1
     },
     {
+      "id": "cloudflare-20261009-clef-omni",
+      "date": "2026-10-09",
+      "lab": "cloudflare",
+      "mod": [
+        "decision"
+      ],
+      "fam": "clef",
+      "name": "Clef-omni",
+      "full": "Clef-omni: Clef with audio and video input",
+      "src": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
       "id": "anthropic-20261007-claude-haiku-5-5",
       "date": "2026-10-07",
       "lab": "anthropic",
@@ -1011,20 +1073,36 @@
       "ref": "google-20261006-nano-banana-2-1"
     },
     {
+      "id": "cloudflare-20261001-clef",
+      "date": "2026-10-01",
+      "lab": "cloudflare",
+      "mod": [
+        "decision"
+      ],
+      "fam": "clef",
+      "name": "Clef / Clef-flash",
+      "full": "Clef (27B) and Clef-flash (9B): open-weight decision models (Apache 2.0) on Workers AI",
+      "src": "https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/",
+      "flag": 1,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
+    },
+    {
       "id": "openai-20261006-decisions-api",
-      "date": "2026-10-06",
+      "date": "2026-10",
       "lab": "openai",
       "mod": [
         "decision"
       ],
       "fam": "oadecisions",
       "name": "Decisions API (GPT-6 Luna)",
-      "full": "OpenAI Decisions API public beta on GPT-6 Luna: picks one answer from developer-defined options, $0.10 per 1M input tokens (reported)",
-      "src": "https://thenewstack.io/openai-decision-api-luna/",
+      "full": "OpenAI Decisions API on GPT-6 Luna: picks answers from developer-defined options; public beta, then generally available in October 2026 (OpenAI changelog)",
+      "src": "https://openai.com/index/decisions-api/",
       "flag": 1,
       "open": 0,
-      "st": "preview",
-      "sec": 1
+      "st": "ga",
+      "sec": 0
     },
     {
       "id": "liquid-20261005-d1",
@@ -1272,6 +1350,22 @@
       "open": 0,
       "st": "ga",
       "sec": 1
+    },
+    {
+      "id": "typesafe-20260915-jev",
+      "date": "2026-09-15",
+      "lab": "typesafe",
+      "mod": [
+        "decision"
+      ],
+      "fam": "jev",
+      "name": "Jev",
+      "full": "Jev: TypeSafe’s first “System One” decision model, early access",
+      "src": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "flag": 1,
+      "open": 0,
+      "st": "preview",
+      "sec": 0
     },
     {
       "id": "deepseek-20260910-deepseek-v4-1-flash",
