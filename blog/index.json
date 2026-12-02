@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "slug": "ns-banking",
+      "title": "North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth",
+      "excerpt": "Every agentic idea across a bank's value chain, scored and re-ranked under three buyer profiles, then the winner, an AML alert investigation agent, taken from today's queue to a business case, an architecture on the bank's cloud and a 90-day plan, with every made-up decision flagged.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-02",
+      "readTime": "32 min",
+      "tags": [
+        "Agents",
+        "Banking",
+        "FDE"
+      ],
+      "emoji": "🏦",
+      "featured": false
+    },
+    {
+      "slug": "ns-method",
+      "title": "North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent",
+      "excerpt": "The ten-step method an FDE or AI solution architect uses to map every agentic idea in an industry, rank them in the open, and take one to a baseline, a North Star metric, a ranged business case, a blueprint-mapped architecture and a reversible roadmap.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-02",
+      "readTime": "13 min",
+      "tags": [
+        "Agents",
+        "FDE",
+        "Method"
+      ],
+      "emoji": "🧭",
+      "featured": false
+    },
+    {
       "slug": "decision-models-explained",
       "title": "Decision Models: AI That Picks an Answer Instead of Writing One",
       "excerpt": "A new kind of model scores a fixed list of answers in one pass and returns calibrated probabilities. What decision models are, who ships them and where they fit.",

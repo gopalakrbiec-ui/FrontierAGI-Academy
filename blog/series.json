@@ -444,6 +444,16 @@
       ]
     },
     {
+      "id": "sec-northstar",
+      "title": "North Star Engagements",
+      "short": "North Star Engagements",
+      "icon": "🧭",
+      "slugs": [
+        "ns-method",
+        "ns-banking"
+      ]
+    },
+    {
       "id": "sec-paperdesigns",
       "title": "Agent Design, Paper by Paper",
       "short": "Agent Design, Paper by Paper",

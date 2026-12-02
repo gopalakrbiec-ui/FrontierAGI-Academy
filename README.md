@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**446 articles** · **51 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-02
+**448 articles** · **52 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-02
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -399,8 +399,6 @@ The data that feeds the AI factory, stage by stage: the map → crawling and sou
 Every test a model faces, stage by stage: the map → contamination and saturation → LLM judges → humans and arenas → agent and long-task evals → safety and dangerous-capability evals → from score to ship.  
 <sub>8 articles · 🧭 [Hub page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html)</sub>
 
-🆕 *Newest series.*
-
 | # | Article | Read |
 |---|---|---|
 | 1 | 🎯 [The Evaluation Layer, Mapped: Who Tests a Frontier Model, When, and What It Costs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-layer-map.html) | 21 min |
@@ -646,6 +644,18 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 | 2 | 🛠️ [Inside an FDE Engagement: From First Meeting to Handover](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-engagement.html) | 10 min |
 | 3 | 🧭 [Becoming a Forward Deployed Engineer: Skills, Interviews and Paths In](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-becoming-one.html) | 9 min |
 | 4 | 🎓 [The FDE Curriculum: A 24-Week Self-Study Path](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-curriculum.html) | 11 min |
+
+#### 🧭 North Star Engagements
+
+Part 0 is the method; each later part maps one industry or function, ranks every agentic idea and goes deep on the winner. Banking first: 32 ideas and an AML alert investigation agent.  
+<sub>2 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧭 [North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method.html) | 13 min |
+| 2 | 🏦 [North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking.html) | 32 min |
 
 #### 📚 Agent Design, Paper by Paper
 
