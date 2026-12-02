@@ -36,3 +36,4 @@ Owner's request: every main homepage section (`div.home-section` or `div.pipelin
 
 ## Newest-article dates on sections and sub-sections (2 Dec 2026)
 - Owner's request: each main section shows when its latest article was published. `sync_latest_dates()` in build.py writes a `.sec-latest` pill after every numbered eyebrow (15 sections; 12 "Learn How LLMs Work" has no posts) and a `.sp-latest` " · latest D Mon" on all 62 spotlight tags (series and `tp-` groupings). app.js moves the pill into the band (click opens the post, doesn't toggle) and marks posts under 7 days `.is-fresh`.
+- Pill moved to the top-right corner of each section band from 769px up (CSS only; on phones it stays under the title so it never covers the section name).

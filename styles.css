@@ -7063,3 +7063,7 @@ html.is-embed .map-updated { top: 6px; right: 8px; font-size: .68rem; padding: 3
 .sec-latest.is-fresh a { background: #ecfdf5; border-color: #10b981; color: #065f46; }
 .sp-latest { opacity: .8; font-weight: 600; }
 .sp-latest.is-fresh { opacity: 1; color: #047857; }
+/* Latest-article pill in the band's top-right corner on wider screens (owner's request 2 Dec 2026) */
+@media (min-width: 769px) {
+  .sec-band .sec-latest { position: absolute; top: 12px; right: 0; margin: 0; z-index: 2; }
+}
