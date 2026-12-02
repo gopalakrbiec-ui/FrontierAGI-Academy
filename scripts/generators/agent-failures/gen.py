@@ -33,14 +33,14 @@ def RUN(slug_, f):
     return f'<div class="mo-code"><div class="h"><span>$ python3 {f}</span><span>data/code/{slug_}/{f}</span></div><pre>{E(src)}</pre></div><div class="mo-out">$ python3 {f}\n{E(out)}</div>'
 SEC = []
 def sec(i, t, body): SEC.append((i, t, body))
-MAP = '<p class="sf-map"><b>🗺️ Explore it:</b> <a href="../pages/agent-incidents.html">The Agent Incident Timeline</a> lists all 14 incidents by date, type and the stack layer where the fix belongs; filter them and tap one for what happened, the cause, the fix and the source.</p>'
+MAP = '<p class="sf-map"><b>🗺️ Explore it:</b> <a href="../pages/agent-incidents.html">The Agent Incident Timeline</a> lists all 17 incidents (the 14 in this series plus 3 added on 2 Dec 2026) by date, type and the stack layer where the fix belongs; filter them and tap one for what happened, the cause, the fix and the source.</p>'
 def SER(here):
     rows = ''.join(('<li class="here">' if i + 1 == here else '<li>') + f'<span>{p[2]} Part {i+1}</span> ' + (f'<b>{E(p[1])}</b> (you are here)' if i + 1 == here else f'<a href="{p[0]}.html">{E(p[1])}</a>') + '</li>' for i, p in enumerate(PARTS))
     return f'<div class="wr-box sf-ser"><b class="l">🚨 Agent Failures, Case by Case · 4 parts</b><ol>{rows}</ol><p>Map: <a href="../pages/agent-incidents.html">The Agent Incident Timeline</a>. Related on this site: <a href="adlc-security-guardrails.html">security and guardrails</a>, <a href="agent-protocols-mcp.html">MCP in depth</a>, <a href="computer-use-safety.html">computer-use safety</a>, <a href="agent-sandboxes.html">sandboxes</a>, <a href="adlc-operations-observability.html">operations and observability</a>.</p></div>'
 DISC = '<b>Disclosure:</b> Claude, made by Anthropic, helps write this site, and several incidents here involve Claude models or Claude Code; we include them on the same terms as the others. Other incidents involve products from OpenAI (an Anthropic competitor), Microsoft, Amazon and Google (Anthropic investors and competitors).'
 import json as _j
 INC = {d['id']: d for d in _j.load(open(R + 'data/agent-incidents.json'))['items']}
-TYPE = {'answer': 'Wrong answer', 'inject': 'Prompt injection', 'destroy': 'Destructive action', 'supply': 'Supply chain'}
+TYPE = {'answer': 'Wrong answer', 'inject': 'Prompt injection', 'destroy': 'Destructive action', 'supply': 'Supply chain', 'overreach': 'Overreach or data leak'}
 def CASE(i):
     d = INC[i]
     return (f'<div class="wr-box"><b class="l">🗂️ Case file · {d["date"]} · {TYPE[d["type"]]} · fix at {d["layer"]}</b>'
