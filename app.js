@@ -1116,3 +1116,10 @@ function initBackToTop() {
   setTimeout(function () { collect(); frame(); }, 400);
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
 })();
+
+// Map "Updated" tag: move it to the corner when the page is embedded (iframe or ?embed)
+(function () {
+  var emb = false;
+  try { emb = window.self !== window.top; } catch (e) { emb = true; }
+  if (emb || /[?&]embed(=|&|$)/.test(location.search)) document.documentElement.classList.add('is-embed');
+})();

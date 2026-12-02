@@ -1,0 +1,205 @@
+{
+  "about": "Last-updated date per interactive map (shown as the tag in its top-right corner). Maintained by scripts/build.py: the date changes only when the map's own content or its data file changes.",
+  "maps": {
+    "pages/lab-updates.html": {
+      "date": "2026-12-01",
+      "hash": "3db657860b09"
+    },
+    "pages/model-releases.html": {
+      "date": "2026-12-02",
+      "hash": "5f9512ed233a"
+    },
+    "pages/benchmarks.html": {
+      "date": "2026-12-02",
+      "hash": "8c850103dbea"
+    },
+    "pages/agi-waves.html": {
+      "date": "2026-11-27",
+      "hash": "a8a611c2adf7"
+    },
+    "pages/hf-paper-themes.html": {
+      "date": "2026-12-01",
+      "hash": "2037a0277643"
+    },
+    "pages/rsi-evolution.html": {
+      "date": "2026-12-02",
+      "hash": "4cffe7852ad4"
+    },
+    "pages/idea-flow.html": {
+      "date": "2026-10-28",
+      "hash": "5c7c0c03b768"
+    },
+    "pages/idea-map.html": {
+      "date": "2026-10-28",
+      "hash": "8829e37382e8"
+    },
+    "pages/threads.html": {
+      "date": "2026-12-01",
+      "hash": "b72b5ccde349"
+    },
+    "pages/mit-breakthroughs.html": {
+      "date": "2026-11-27",
+      "hash": "b9764dda2917"
+    },
+    "pages/ai-factory-map.html": {
+      "date": "2026-10-27",
+      "hash": "7b55cdfb3d3b"
+    },
+    "pages/ai-factory-plan.html": {
+      "date": "2026-10-29",
+      "hash": "99362525a8fd"
+    },
+    "pages/ai-factory-3d.html": {
+      "date": "2026-10-30",
+      "hash": "efd3d1ad0a84"
+    },
+    "pages/software-stack-live.html": {
+      "date": "2026-11-03",
+      "hash": "5b6eef364e64"
+    },
+    "pages/stack-innovations.html": {
+      "date": "2026-11-25",
+      "hash": "1e247754dd5e"
+    },
+    "pages/llm-api-journey.html": {
+      "date": "2026-12-02",
+      "hash": "e213578d777b"
+    },
+    "pages/agentic-framework.html": {
+      "date": "2026-11-27",
+      "hash": "810e0737475f"
+    },
+    "pages/agent-anatomy-stack.html": {
+      "date": "2026-11-21",
+      "hash": "d8f0a6cd90e1"
+    },
+    "pages/claude-code-kit.html": {
+      "date": "2026-11-21",
+      "hash": "cda964ccdad2"
+    },
+    "pages/ai-coding-layers.html": {
+      "date": "2026-11-21",
+      "hash": "2a6438ecf505"
+    },
+    "pages/software-factory-floor.html": {
+      "date": "2026-11-27",
+      "hash": "be0aece81714"
+    },
+    "pages/fde-market.html": {
+      "date": "2026-11-27",
+      "hash": "ca594b03c15e"
+    },
+    "pages/agent-memory.html": {
+      "date": "2026-11-27",
+      "hash": "9c0a8b1ad792"
+    },
+    "pages/agent-lifecycle.html": {
+      "date": "2026-11-22",
+      "hash": "916e8f47dcb8"
+    },
+    "pages/sdlc-adlc-map.html": {
+      "date": "2026-11-23",
+      "hash": "4ac1411d1f8a"
+    },
+    "pages/agent-architectures.html": {
+      "date": "2026-11-24",
+      "hash": "29a54abc9965"
+    },
+    "pages/rag-compare.html": {
+      "date": "2026-11-24",
+      "hash": "4676b77aab12"
+    },
+    "pages/llm-gateway.html": {
+      "date": "2026-11-24",
+      "hash": "443bfa794de5"
+    },
+    "pages/agent-protocols.html": {
+      "date": "2026-11-28",
+      "hash": "f422b7166bce"
+    },
+    "pages/computer-use-loop.html": {
+      "date": "2026-11-28",
+      "hash": "7218ada02805"
+    },
+    "pages/context-window-live.html": {
+      "date": "2026-11-28",
+      "hash": "70893e3e517e"
+    },
+    "pages/multi-agent-patterns.html": {
+      "date": "2026-11-28",
+      "hash": "5764b19e1219"
+    },
+    "pages/voice-call-latency.html": {
+      "date": "2026-11-28",
+      "hash": "5d05d03d8070"
+    },
+    "pages/local-agent-chooser.html": {
+      "date": "2026-11-29",
+      "hash": "b85f31120619"
+    },
+    "pages/agent-companies.html": {
+      "date": "2026-12-02",
+      "hash": "fe27ec95dc2e"
+    },
+    "pages/agent-opportunity-map.html": {
+      "date": "2026-11-29",
+      "hash": "fea54f9acdf2"
+    },
+    "pages/agent-incidents.html": {
+      "date": "2026-12-02",
+      "hash": "7991e053dc73"
+    },
+    "pages/agent-eval-lab.html": {
+      "date": "2026-11-29",
+      "hash": "ceb4814652bc"
+    },
+    "pages/agent-design-patterns.html": {
+      "date": "2026-12-01",
+      "hash": "0e602132db8e"
+    },
+    "pages/harness-timeline.html": {
+      "date": "2026-11-25",
+      "hash": "ada1670f9445"
+    },
+    "pages/maestro-journey.html": {
+      "date": "2026-11-18",
+      "hash": "12af2e8c9d89"
+    },
+    "pages/maestro.html": {
+      "date": "2026-11-18",
+      "hash": "8aba60776e17"
+    },
+    "pages/ai-market-map.html": {
+      "date": "2026-11-25",
+      "hash": "e30decd684c3"
+    },
+    "pages/ai-investment-history.html": {
+      "date": "2026-11-18",
+      "hash": "b55e7b950c9a"
+    },
+    "pages/ai-world-map.html": {
+      "date": "2026-11-21",
+      "hash": "98e44b637e88"
+    },
+    "pages/tech-jobs-history.html": {
+      "date": "2026-11-22",
+      "hash": "c53065ce05f4"
+    },
+    "pages/claude-platform-rings.html": {
+      "date": "2026-12-01",
+      "hash": "c87d4394a43a"
+    },
+    "pages/claude-evolution.html": {
+      "date": "2026-12-01",
+      "hash": "2a5a127e0bf6"
+    },
+    "pages/openai-platform-rings.html": {
+      "date": "2026-12-01",
+      "hash": "78f995412fb7"
+    },
+    "pages/openai-evolution.html": {
+      "date": "2026-12-01",
+      "hash": "6665ce2083c8"
+    }
+  }
+}
