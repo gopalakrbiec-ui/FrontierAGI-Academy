@@ -256,7 +256,7 @@
       "horizon",
       "h",
       null,
-      "Length of task (in human-expert hours) the agent completes with 50% success on METR's task suite; wide confidence intervals",
+      "Length of task (in human-expert hours) the agent completes with 50% success on METR's TH1.1 task suite; wide confidence intervals. METR says TH1.1 cannot reliably measure above ~16 hours; its 20 Nov 2026 update reports public frontier models at up to 27 hours on the verifiable subset of the newer TH2 suite, without naming the model, so that figure is not a score here.",
       "METR"
     ],
     [
@@ -1769,6 +1769,17 @@
       "src": "https://dev.to/uulab/gemini-4-neon-the-balance-point-between-carbon-and-hydrogen-benchmarks-api-pricing-and-4pa6",
       "sec": 1,
       "note": "HLE-Diamond subset, not the full exam; not comparable with full-set rows"
+    },
+    {
+      "m": "anthropic-20261109-claude-fable-5-2-and-mythos-5-2",
+      "b": "vals-index-2-2",
+      "v": 70.06,
+      "d": "2026-11-25",
+      "rep": "independent",
+      "by": "Vals AI leaderboard (search snippet)",
+      "src": "https://www.vals.ai/benchmarks/vals_index",
+      "sec": 1,
+      "note": "Could not open the leaderboard from the sandbox; an earlier 16 Nov snapshot showed 71.31% with no stated reason for the change"
     }
   ]
 }
