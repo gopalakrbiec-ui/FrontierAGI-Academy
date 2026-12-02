@@ -1,6 +1,6 @@
 {
  "about": "Site-added papers that are NOT part of the Awesome-RSI catalog. The catalog's systematic screening thins after June 2026. Entries were found by keyword matching Hugging Face Daily Papers (basis: title) or by the weekly arXiv candidate search (basis: abstract) and classified provisionally by this site; papers were not read in full. Levels L1-L5 and families follow the catalog's taxonomy but are this site's judgement and may be wrong. Remove an entry once the catalog covers it.",
- "retrieved": "2026-10-27",
+ "retrieved": "2026-12-02",
  "papers": [
   {
    "id": "2607.28568",
@@ -2515,7 +2515,981 @@
    ],
    "why": "Google Cloud AI / DeepMind (with Penn State): a memory attached to the harness optimizer that records each edit's rationale, predicted and observed outcome and context, so the improvement process keeps getting better as benchmarks and policy models change (\"continual recursive self-improvement\").",
    "basis": "abstract"
+  },
+  {
+   "id": "2610.39352",
+   "t": "Try Before You Evolve: Ranking-Scored Trials for Recursive Self-Improvement of Recommender Systems",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6"
+   ],
+   "why": "An agent rewrites recommender training recipes and keeps only changes that win ranking-scored trials.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2610.41216",
+   "t": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "5"
+   ],
+   "why": "Harness improvements evolved for a large robot planner are carried over to a small agent.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.00463",
+   "t": "Exo: An Architecture for Self-Improving Systems at Runtime",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "An agent runtime that improves its own harness policies while it runs.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.01415",
+   "t": "Latent Harness: Compiling Agent Behaviors into Post-Block Activation Shifts",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "5"
+   ],
+   "why": "Compiles harness behaviour learned by self-evolving agents into activation shifts inside the model.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.01581",
+   "t": "Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6",
+    "7"
+   ],
+   "why": "Exoskeleton assistance policies generated and evolved from human feedback.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.01736",
+   "t": "RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8",
+    "10"
+   ],
+   "why": "An open-ended environment where agents improve their own models and harnesses with open objectives.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.01747",
+   "t": "Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2"
+   ],
+   "why": "Online meta-control learns when and how to use accumulated experience at test time.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.02102",
+   "t": "NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2",
+    "5"
+   ],
+   "why": "Computer-use agents improved from experience collected at scale.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.02839",
+   "t": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
+   "l": 4,
+   "f": "5",
+   "o": [
+    "5",
+    "2"
+   ],
+   "why": "Production customer-service agents turn accumulated experience into model updates as policies change.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.04035",
+   "t": "Recursa: Toward Recursively Self-Improving Foundation Model Systems",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8",
+    "5"
+   ],
+   "why": "Foundation-model systems that build their own training signal for unfamiliar domains.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.04439",
+   "t": "DualEvolve: Dual-Level Self-Evolution of Mechanism and Orchestration for Recommendation",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6",
+    "3"
+   ],
+   "why": "Agents evolve both the recommender mechanism and the orchestration that improves it.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.05313",
+   "t": "MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution",
+   "l": 4,
+   "f": "4",
+   "o": [
+    "4",
+    "5"
+   ],
+   "why": "Distils self-evolving agents' skill memory into the model.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.06321",
+   "t": "EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design",
+   "l": 5,
+   "f": "10",
+   "o": [
+    "10",
+    "3"
+   ],
+   "why": "Dual-loop enzyme design system that can change its own method and workflow, not only candidates.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.06654",
+   "t": "Compounding Physical RSI: Turning Execution Failure into Inherited Capability",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8",
+    "5"
+   ],
+   "why": "Robot execution failures become new training data that later policies inherit.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.06768",
+   "t": "PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World",
+   "l": 4,
+   "f": "4",
+   "o": [
+    "4",
+    "9"
+   ],
+   "why": "Coding agents turn physical robot interaction into lasting robot skills.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.07469",
+   "t": "Recursive Self-Improvement for Long-Horizon Role-Playing Dialogue",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2"
+   ],
+   "why": "Bounded loop that revises a role-play character's memory and behaviour.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.09318",
+   "t": "Recursively Self-Improving Electromagnetic Spectrum Agents: Architecture and Operation",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "4"
+   ],
+   "why": "Spectrum agents that revise their own capabilities as operating conditions change.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.10463",
+   "t": "LongCapHarness: Capability-Guided Auto-Harnessing for Long-Context Reasoning",
+   "l": 2,
+   "f": "3",
+   "o": [
+    "3",
+    "8"
+   ],
+   "why": "Auto-generates harnesses for long-context reasoning guided by capability probes.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.10748",
+   "t": "REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "A self-evolving agent harness for real-time trajectory planning.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.10787",
+   "t": "Trustworthy Recursive Self-Improvement with Statistical Guarantees",
+   "l": 5,
+   "f": "7",
+   "o": [
+    "7",
+    "3"
+   ],
+   "why": "Statistical acceptance rules for harness self-improvement, so the improver's accept step is trustworthy.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.11499",
+   "t": "JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning",
+   "l": 4,
+   "f": "10",
+   "o": [
+    "10",
+    "5",
+    "3"
+   ],
+   "why": "Joint reinforcement-learning optimisation of model weights and harness.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.11509",
+   "t": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2"
+   ],
+   "why": "Embodied agents review episodes and refine stored lessons.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.11558",
+   "t": "InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure",
+   "l": 2,
+   "f": "9",
+   "o": [
+    "9",
+    "6"
+   ],
+   "why": "Agents improve distributed training infrastructure settings and kernels together.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.12109",
+   "t": "SkillDuet: Co-Evolving Models and Skills through Response Feedback",
+   "l": 4,
+   "f": "10",
+   "o": [
+    "10",
+    "4",
+    "5"
+   ],
+   "why": "Models and reusable skills co-evolve during reinforcement learning.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.12288",
+   "t": "ForgeSystem: An Architecture for Demand-Specific Artefact Production with AI Agents",
+   "l": 2,
+   "f": "9",
+   "o": [
+    "9"
+   ],
+   "why": "Agents build and refine demand-specific software artefacts.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.12552",
+   "t": "SciMARS: Multi-Agent Recursive Self-Improvement for Closed-Loop Scientific Discovery",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Multi-agent harnesses adapt recursively within a closed-loop discovery task.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.13236",
+   "t": "NCP: Verifier-Guided Optimization of Weight-Space Control Policies",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5",
+    "7"
+   ],
+   "why": "Closed loop that synthesises, tests and admits weight-space intervention rules for a model.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.13336",
+   "t": "Veritas: A Verifier Generation Harness for Agent Tasks",
+   "l": 5,
+   "f": "7",
+   "o": [
+    "7"
+   ],
+   "why": "Generates the verifiers that judge each round of a self-improving system.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.15700",
+   "t": "AskALCF: A Self-Improving Agentic System for Intelligent HPC User Support",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "7"
+   ],
+   "why": "HPC user-support assistant that improves from deployment evaluation.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.15766",
+   "t": "Prior-as-Skill: Remember Outside and Read Inside with On-Policy Self-Distillation for Self-Evolving VLM Agents",
+   "l": 4,
+   "f": "4",
+   "o": [
+    "4",
+    "5"
+   ],
+   "why": "Visual agents' skills distilled into the model with on-policy self-distillation.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.15885",
+   "t": "Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "Reward-driven physics challenges for agents to improve through reinforcement learning.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.16409",
+   "t": "Experience-Handoff Reinforcement Learning for Recursive Self-Improvement",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6",
+    "2"
+   ],
+   "why": "RL that hands environment experience forward instead of keeping only scalar reward.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.16748",
+   "t": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8",
+    "5",
+    "7"
+   ],
+   "why": "LLM physics judgements supervise a video model trained on its own generations.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.17790",
+   "t": "AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6"
+   ],
+   "why": "Multi-agent system that runs the reinforcement-learning pipeline to improve models.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.18006",
+   "t": "RecurIR: Learning When and How to Revise Restoration Policies via Recursive Self-Improvement",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Restoration agent learns when and how to revise its own policies.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.19230",
+   "t": "CompoundingKernel: Self-Improving from Zero to First",
+   "l": 2,
+   "f": "9",
+   "o": [
+    "9"
+   ],
+   "why": "Self-improving search agent that writes GPU kernels (claims #1 on SOL-ExecBench boards).",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.19933",
+   "t": "SAGE-VQA: A Training-Free, Self-Evolving Agentic Framework with Grounded Evidence for Knowledge-Based Visual Question Answering",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2",
+    "3"
+   ],
+   "why": "Training-free self-evolving framework for knowledge-based VQA.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.20430",
+   "t": "TrainExplorer: Autonomous LLM Post-Training via Plan-and-Decouple Exploration",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6"
+   ],
+   "why": "Agent that plans and runs LLM post-training exploration autonomously.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.20655",
+   "t": "MetaAct: Self-Evolving Executable Action Constraints for Embodied Language Agents",
+   "l": 4,
+   "f": "4",
+   "o": [
+    "4"
+   ],
+   "why": "Agents evolve executable action constraints rather than text.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.21152",
+   "t": "From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "An environment-evolution loop that grows training environments for coding agents.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.21373",
+   "t": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "4"
+   ],
+   "why": "Self-evolving agent for AI-generated video detection.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.21688",
+   "t": "DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Harnesses that evolve to resource conditions at runtime.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.21847",
+   "t": "Inventa: Decentralized Self-Improving Agents for Autonomous Scientific Discovery",
+   "l": 5,
+   "f": "10",
+   "o": [
+    "10"
+   ],
+   "why": "Decentralised self-improving research agents.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.21885",
+   "t": "Language Models Can Rewrite Their Own Weights",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5"
+   ],
+   "why": "A language model edits its own weights directly, without a training run.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.22164",
+   "t": "HandRSI: Recursive Self-Improvement for Hand Pose Estimation",
+   "l": 2,
+   "f": "10",
+   "o": [
+    "10",
+    "5"
+   ],
+   "why": "Agent loop improves both inference refinements and fine-tuning for hand pose estimation.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.22432",
+   "t": "Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "5"
+   ],
+   "why": "System-2 LLM improves the harness of a fast decision model at low cost.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.23138",
+   "t": "RSI-Prime: Training Models to Train Models",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6"
+   ],
+   "why": "Trains LLMs to conduct training runs that improve target models.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.23476",
+   "t": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+   "l": 5,
+   "f": "3",
+   "o": [
+    "3",
+    "7"
+   ],
+   "why": "Regret guidance that stabilises harness self-editing.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.23890",
+   "t": "EVA-RSI: Recursive Self-Improvement of Video Evaluators for Judging Temporal Quality",
+   "l": 3,
+   "f": "7",
+   "o": [
+    "7",
+    "8"
+   ],
+   "why": "Video evaluators improve recursively at judging temporal quality.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.24077",
+   "t": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "5"
+   ],
+   "why": "Aerial navigation agents learn repairs from closed-loop failures.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.24578",
+   "t": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "l": 4,
+   "f": "5",
+   "o": [
+    "5",
+    "3"
+   ],
+   "why": "Internalises harness gains into a base vision-language model without training.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.24651",
+   "t": "Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement",
+   "l": 3,
+   "f": "10",
+   "o": [
+    "10",
+    "8",
+    "5"
+   ],
+   "why": "Decision models (0.8B–27B) co-evolve with their training data through agentic data engineering.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.25380",
+   "t": "Beyond Weight Updates: Evolving Agent Harnesses for Domain Specialization",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Evolves agent harnesses for domain specialisation instead of weights.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.25619",
+   "t": "Cyber-Physical RSI for AI-RAN: A Case Study",
+   "l": 4,
+   "f": "5",
+   "o": [
+    "5",
+    "8"
+   ],
+   "why": "Case study of a cyber-physical loop that adapts RAN models to real conditions.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.26007",
+   "t": "System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice",
+   "l": 4,
+   "f": "5",
+   "o": [
+    "5",
+    "3"
+   ],
+   "why": "Reasoning model's guided practice trains fast models for sub-second control.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.26132",
+   "t": "Sage-Evolve-Preview:Adaptive Observation for Post-Training Self-Improvement",
+   "l": 5,
+   "f": "7",
+   "o": [
+    "7",
+    "6"
+   ],
+   "why": "Adaptive observation that changes how a post-training loop reads its benchmark.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.26806",
+   "t": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+   "l": 4,
+   "f": "10",
+   "o": [
+    "10",
+    "3",
+    "5"
+   ],
+   "why": "Medical agents co-evolve model and harness from clinical experience.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.26912",
+   "t": "Self-Evolving Beyond Human-Crafted Experience for EDA Scripting",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2",
+    "4"
+   ],
+   "why": "EDA scripting agents build experience beyond human-written guides.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.27006",
+   "t": "Physics-Guided Recursive Self-Improvement of Amortized Bayesian Inference Across Physics",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5",
+    "8"
+   ],
+   "why": "Physics-guided loop improves amortised Bayesian inference models.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.27285",
+   "t": "SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement",
+   "l": 4,
+   "f": "4",
+   "o": [
+    "4"
+   ],
+   "why": "Image-restoration agent improves through accumulated skills.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.27499",
+   "t": "NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Recursive harness self-improvement for vision-and-language navigation.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.27689",
+   "t": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "2"
+   ],
+   "why": "Robot manipulation harness improves memory, failure attribution and experience reuse.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.27780",
+   "t": "Search-RSI: Expanding Search Worlds Along Multimodal Agents' Capability Frontier",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "Search tasks grow along multimodal agents' capability frontier.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.28239",
+   "t": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Recursive self-improvement loop for long-horizon financial modelling.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.28420",
+   "t": "Diversity over Scale: Recursive Self-Improvement with Ensembles of Small Open-Weight Models",
+   "l": 2,
+   "f": "9",
+   "o": [
+    "9"
+   ],
+   "why": "Ensembles of small open models run program-rewriting RSI loops.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.28680",
+   "t": "Improving the Improver: Semantic PID Control for Medical Agent Self-Improvement",
+   "l": 5,
+   "f": "3",
+   "o": [
+    "3",
+    "7"
+   ],
+   "why": "Semantic PID control that improves how a medical agent improves.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.28833",
+   "t": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5"
+   ],
+   "why": "A language model improves itself through weight-space programming.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.29254",
+   "t": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "Closes the data side of RSI in multimodal post-training.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.29513",
+   "t": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5"
+   ],
+   "why": "LLMs program their own weight edits.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.30011",
+   "t": "MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research",
+   "l": 2,
+   "f": "9",
+   "o": [
+    "9"
+   ],
+   "why": "Open-world auto-research optimises streaming-video memory designs.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.30287",
+   "t": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2"
+   ],
+   "why": "Agents consolidate multimodal experience into lasting memory.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.30424",
+   "t": "Spatial-Zero: Self-Evolving Spatial Reasoning in Vision-Language Models from Zero Data",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8",
+    "5"
+   ],
+   "why": "VLM evolves spatial reasoning from zero curated data.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.30671",
+   "t": "DriveDreamer-RSI: Recursive Self-Improvement of Driving Perception and Agentic Data Generation",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "Data generation adapts to what the driving perception model needs next.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.30965",
+   "t": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time",
+   "l": 3,
+   "f": "5",
+   "o": [
+    "5"
+   ],
+   "why": "Test-time self-improvement on unlabelled questions beyond self-consistency.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.31098",
+   "t": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+   "l": 3,
+   "f": "8",
+   "o": [
+    "8"
+   ],
+   "why": "Self-improving agentic Real2Sim2Real pipeline for robot data.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.32185",
+   "t": "OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Recursive self-improving agentic framework for robot state estimation from video.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.32325",
+   "t": "A recursive self-improvement framework for electron microscopy analysis",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3",
+    "7"
+   ],
+   "why": "Physics-informed RSI framework for electron-microscopy analysis.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.32390",
+   "t": "Evolve to Learn: Gradient-aligned experience evolution for model self-improvement",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5",
+    "2"
+   ],
+   "why": "Turns evolved experience into model updates with gradient-aligned selection.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.32951",
+   "t": "OmniHarness-RSI: Modality-Aware Harness Evolution for Omnimodal Understanding",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Modality-aware harness evolution for omnimodal understanding.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.33915",
+   "t": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+   "l": 4,
+   "f": "2",
+   "o": [
+    "2"
+   ],
+   "why": "Robots retain execution knowledge across deployment.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.35680",
+   "t": "A-Train: Agentic End-to-End Optimization for Efficient ML Training",
+   "l": 2,
+   "f": "6",
+   "o": [
+    "6",
+    "9"
+   ],
+   "why": "Agents specialise ML training code end to end for speed.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.36378",
+   "t": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+   "l": 4,
+   "f": "7",
+   "o": [
+    "7",
+    "9"
+   ],
+   "why": "Game generation with evolving visually grounded rubrics.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.36868",
+   "t": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+   "l": 2,
+   "f": "5",
+   "o": [
+    "5"
+   ],
+   "why": "Gated rounds of robot self-practice with program adaptation.",
+   "basis": "abstract"
+  },
+  {
+   "id": "2611.37495",
+   "t": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+   "l": 4,
+   "f": "3",
+   "o": [
+    "3"
+   ],
+   "why": "Autonomous biology research system with within-task RSI under fixed weights.",
+   "basis": "abstract"
   }
  ],
- "reviewed": "All arXiv candidates found up to 2026-10-26 reviewed on 2026-10-27 from title and abstract opening. Methods that implement a self-improvement loop were added; benchmarks, surveys, audits, attack and safety studies, empirical studies and pure theory or position pieces were left out."
+ "reviewed": "All arXiv candidates found up to 2026-11-30 reviewed on 2026-12-02 from title and abstract opening. Methods that implement a self-improvement loop were added; benchmarks, testbeds, surveys, position papers, audits, safety analyses and off-topic keyword hits were not."
 }

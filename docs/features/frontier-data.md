@@ -24,3 +24,7 @@ Moved verbatim from CLAUDE.md on 1 Dec 2026 (owner's request: keep CLAUDE.md to 
 ## Decision models on the Model Release Map (2 Dec 2026)
 - New modality `decision` (⚖️) in `data/model-releases.json` with labs `liquid`, `vllm`, `academic` and 10 items: vLLM-SR Decision 1.0, Liquid d1 / open d1 / d1-ultra / d1.2, Microsoft-Decision-1 and 1.1, Gemini Decision 1, GLiDE (arXiv), OpenAI Decisions API (press source, `sec: 1`).
 - Explainer `blog/decision-models-explained.html`, built by `scripts/generators/decision-models/gen.py`; linked from the homepage map embed and the map's notes. No decision benchmark yet (owner chose to wait until the Decision Index settles).
+
+## RSI supplement review (2 Dec 2026)
+- Reviewed the 140 arXiv candidates published 27 Oct–30 Nov in `data/rsi-candidates.json` (title + abstract opening). Added 84 loop-implementing methods to `data/rsi-supplement.json` (now 299, `basis: abstract`, provisional levels/families); left out benchmarks, testbeds, surveys, position papers, safety analyses and off-topic hits. `pages/rsi-evolution.html` now loads it with `?v=2`.
+- Same day: no new confirmed rounds for `data/ai-investments.json` (Thinking Machines ~$5B and Cognition $70–80B were still reported as talks); no new confirmed stack innovations.
