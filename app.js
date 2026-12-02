@@ -950,6 +950,7 @@ function initBackToTop() {
       var t = document.createElement('div'); t.className = 'sec-title'; t.textContent = title;
       var dsc = document.createElement('div'); dsc.className = 'sec-desc'; dsc.textContent = ps ? ps.textContent.trim() : (th[2] || '');
       if (k.textContent) left.appendChild(k); left.appendChild(t); if (dsc.textContent) left.appendChild(dsc);
+      var lat = hd.querySelector('.sec-latest'); if (lat) { lat.addEventListener('click', function (e) { e.stopPropagation(); }); lat.addEventListener('keydown', function (e) { e.stopPropagation(); }); left.appendChild(lat); }
       var right = document.createElement('div'); right.className = 'sec-band-r';
       var cnt = document.createElement('div'); cnt.className = 'sec-count'; right.appendChild(cnt);
       var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sec-toggle'; btn.tabIndex = -1; right.appendChild(btn);
@@ -1122,4 +1123,13 @@ function initBackToTop() {
   var emb = false;
   try { emb = window.self !== window.top; } catch (e) { emb = true; }
   if (emb || /[?&]embed(=|&|$)/.test(location.search)) document.documentElement.classList.add('is-embed');
+})();
+
+// Newest-article dates on homepage sections and sub-sections: highlight ones from the last 7 days
+(function () {
+  var now = Date.now();
+  document.querySelectorAll('.sec-latest[data-date], .sp-latest[data-date]').forEach(function (el) {
+    var t = Date.parse(el.getAttribute('data-date') + 'T00:00:00');
+    if (!isNaN(t) && now - t < 7 * 864e5) el.classList.add('is-fresh');
+  });
 })();

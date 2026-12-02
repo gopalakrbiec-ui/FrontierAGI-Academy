@@ -33,3 +33,6 @@ Owner's request: every main homepage section (`div.home-section` or `div.pipelin
 
 ## Map "Updated" tags (2 Dec 2026)
 - Owner's request: every interactive map shows when its data or content was last refreshed. `scripts/build.py` (`map_list`, `map_fingerprint`, `add_updated`) adds a 🕒 tag after the nav of each map in `data/readme-maps.json`; dates in `data/map-updated.json`. Seeded from git history (full history fetched): the last commit whose page content (generated nav/SEO/series/asset-hash blocks ignored) or data file changed.
+
+## Newest-article dates on sections and sub-sections (2 Dec 2026)
+- Owner's request: each main section shows when its latest article was published. `sync_latest_dates()` in build.py writes a `.sec-latest` pill after every numbered eyebrow (15 sections; 12 "Learn How LLMs Work" has no posts) and a `.sp-latest` " · latest D Mon" on all 62 spotlight tags (series and `tp-` groupings). app.js moves the pill into the band (click opens the post, doesn't toggle) and marks posts under 7 days `.is-fresh`.

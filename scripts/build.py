@@ -235,6 +235,50 @@ def load_series(index_html):
     return series, owner
 
 
+def short_date(d, year=True):
+    return date.fromisoformat(d).strftime("%-d %b %Y" if year else "%-d %b")
+
+
+def sync_latest_dates(index_html, manifest):
+    """Newest article date on each numbered homepage section header and each spotlight tag
+    (owner's request 2 Dec 2026). Freshness highlighting is done client-side in app.js."""
+    def newest(block):
+        best = None
+        for slug in set(re.findall(r'href="blog/([^"#]+)\.html"', block)):
+            post = manifest.get(slug)
+            if post and (best is None or (post["date"], slug) > (best["date"], best["slug"])):
+                best = post
+        return best
+    s = re.sub(r'\s*<div class="sec-latest"[^>]*>.*?</div><!-- /sec-latest -->', "", index_html, flags=re.S)
+    s = re.sub(r'<span class="sp-latest">[^<]*</span>', "", s)
+    # 1) main section headers (eyebrow starts with a two-digit number)
+    out, last = [], 0
+    for m in re.finditer(r'<div class="home-section[ "]', s):
+        if m.start() < last:
+            continue
+        a, b = m.start(), div_block_end(s, m.start())
+        block = s[a:b]
+        eb = re.search(r'(<div class="eyebrow">\s*\d\d[^<]*</div>)', block)
+        post = newest(block) if eb else None
+        if post:
+            pill = (f'\n      <div class="sec-latest" data-date="{post["date"]}"><a href="blog/{post["slug"]}.html" '
+                    f'title="{html.escape(post["title"])}">🆕 Latest article: {short_date(post["date"])}</a></div><!-- /sec-latest -->')
+            block = block[:eb.end()] + pill + block[eb.end():]
+        out.append(s[last:a] + block)
+        last = b
+    s = "".join(out) + s[last:]
+    # 2) sub-section tags on spotlights
+    def tag_sub(m):
+        start = max(s.rfind('<div class="home-series-spotlight', 0, m.start()), s.rfind('<div class="home-rsi-spotlight', 0, m.start()), s.rfind('<div class="home-lineage-spotlight', 0, m.start()))
+        if start < 0:
+            return m.group(0)
+        post = newest(s[start:div_block_end(s, start)])
+        if not post:
+            return m.group(0)
+        return m.group(1) + f'<span class="sp-latest" data-date="{post["date"]}"> · latest {short_date(post["date"], False)}</span></span>'
+    return re.sub(r'(<span class="home-(?:series|rsi)-tag">[^<]*)</span>', tag_sub, s)
+
+
 def sync_series_counts(index_html):
     """Keep the hand-written "· N Articles" labels on homepage spotlights equal to the real card count."""
     out, last = [], 0
@@ -983,6 +1027,7 @@ def main():
         s = bust_assets(s)
         if f.name == "index.html" and f.parent == ROOT:
             s = sync_series_counts(s)
+            s = sync_latest_dates(s, manifest)
             s = replace_block(s, LABSTRIP_START, LABSTRIP_END, lab_strip)
             s = replace_block(s, PULSE_START, PULSE_END, render_capability_pulse())
             s = replace_block(s, WHATSNEW_START, WHATSNEW_END, render_whats_new(manifest, lab_data))
