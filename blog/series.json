@@ -452,7 +452,9 @@
         "ns-method",
         "ns-method-lab",
         "ns-banking",
-        "ns-banking-lab"
+        "ns-banking-lab",
+        "ns-insurance",
+        "ns-insurance-build"
       ]
     },
     {

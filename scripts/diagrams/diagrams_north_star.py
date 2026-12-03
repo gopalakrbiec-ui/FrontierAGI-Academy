@@ -163,4 +163,56 @@ simple('lab-8-budget.svg', 'Budgets and fallback: the agent always finishes', 'S
  [(270, 165, 348, 165), (610, 150, 688, 95, 'yes'), (610, 185, 688, 230, 'no'), (920, 95, 988, 150), (920, 230, 988, 180)],
  'Cheap-model-first routing and per-case budgets keep inference cost predictable.')
 print('lab diagrams written')
+# ---------- insurance (Part 2) ----------
+rows = [('U1 Submission intake + triage', 84.8, '#7c3aed', '84.8'), ('D1 Broker inbox triage', 77.6, '#0d9488', '77.6'),
+        ('O1 Guideline Q&A', 77.2, '#94a3b8', '77.2 (not agentic enough)'), ('P2 Certificates of insurance', 77.2, '#0d9488', '77.2'),
+        ('U3 Loss-run extraction', 75.2, '#2563eb', '75.2'), ('C2 Claims triage', 73.6, '#2563eb', '73.6'), ('C6 Subrogation finder', 73.2, '#2563eb', '73.2'),
+        ('U2 Risk summary memo', 73.2, '#2563eb', '73.2'), ('U4 Property risk enrichment', 71.6, '#2563eb', '71.6'), ('U6 Renewal re-underwriting', 71.6, '#2563eb', '71.6')]
+hbars('ins-1-ranking.svg', 'Insurance: the top 10 of 32 agentic ideas', 'Balanced weights, score 0–100. Scores are our judgement; weights are a hypothetical decision', rows, 100, '',
+      src='From data/code/ns-insurance/rank_usecases.py.')
+
+W, H = 1200, 420
+s = head(W, H, 'How a commercial submission is handled today (typical flow)', 'Corvane Insurance volumes are hypothetical; the shape of the flow is how industry sources describe it') + ANIM
+B = [(20, 140, 180, 90, 'Broker email', ['ACORD forms, SOV,', 'loss runs, emails'], '#334155'), (240, 140, 190, 90, 'Shared inbox', ['~3,400 a month 🔶', 'read in order'], '#c2410c'),
+     (470, 140, 210, 90, 'Assistant keys data', ['~55 min each 🔶', 'into the system'], '#7c3aed'), (720, 70, 200, 70, 'Underwriter review', ['appetite, pricing'], '#2563eb'),
+     (720, 210, 200, 70, 'Never reviewed in time', ['broker goes elsewhere'], '#be123c'), (960, 70, 220, 70, 'Quote → maybe bound', [], '#0f766e')]
+for i, b in enumerate(B): s += f'<g class="fd" style="animation-delay:{i*.1}s">' + box(*b[:4], b[4], b[5], b[6], fs=13.5) + '</g>'
+s += arr(200, 185, 238, 185) + arr(430, 185, 468, 185) + arr(680, 170, 718, 110) + arr(680, 200, 718, 245) + arr(920, 105, 958, 105)
+s += note(20, 330, 'Industry figures, all ⚠️ secondary: about 8 days average from submission to quote (vendor research); ~13% of underwriter time on data entry (consultancy survey);', '#0f172a', 12)
+s += note(20, 350, 'and a widely repeated, unsourced claim that most commercial submissions are never quoted. See the article for the sources and their limits.', '#0f172a', 12)
+s += note(20, 400, 'Our drawing. The bottleneck is reading and keying documents before anyone with authority looks at the risk.', '#64748b', 11.5)
+save('ins-2-today.svg', s)
+
+W, H = 1200, 600
+s = head(W, H, 'The submission intake and triage agent: reference architecture', 'Our design for the made-up insurer. The agent extracts, enriches and ranks; underwriters decide every quote and every decline') + ANIM
+s += band(20, 80, 250, 470, 'INPUTS (read-only)', '#334155') + band(300, 80, 560, 470, 'AGENT LAYER', '#7c3aed') + band(890, 80, 290, 470, 'PEOPLE & CONTROL', '#c2410c')
+src = ['Broker email + attachments', 'ACORD / application forms', 'Schedule of values (SOV)', 'Loss runs (PDF)', 'Appetite guide + rules', 'Third-party data (hazard, firmo.)', 'Policy & claims history']
+for i, t in enumerate(src): s += box(36, 112 + i * 60, 218, 46, t, None, '#334155', fs=12.5)
+s += box(320, 112, 250, 70, 'Document reader', ['classify, extract, normalise'], '#2563eb', fs=13)
+s += box(590, 112, 250, 70, 'Enrichment tools (MCP)', ['hazard, firmographics, history'], '#2563eb', fs=13)
+s += box(320, 212, 250, 90, 'Orchestrator', ['fixed intake plan', '+ bounded follow-ups'], '#7c3aed', fs=13)
+s += box(590, 212, 250, 90, 'Appetite + win score', ['calibrated, explained', 'per guideline'], '#0d9488', fs=13)
+s += box(320, 330, 520, 70, 'Submission record + evidence', ['every field links to the page and line it came from; versions kept'], '#0f172a', fs=13)
+s += box(320, 425, 520, 90, 'Evals & monitoring', ['golden set of past submissions with keyed data · extraction accuracy', 'ranking vs bound outcomes · drift · cost'], '#be123c', fs=13)
+s += box(910, 112, 250, 90, 'Underwriter workbench', ['ranked queue, prefilled', 'record, missing-info list'], '#c2410c', fs=13)
+s += box(910, 232, 250, 70, 'Broker follow-up', ['drafted, a person sends'], '#c2410c', fs=13)
+s += box(910, 330, 250, 70, 'Decline / refer', ['always a person'], '#c2410c', fs=13)
+s += box(910, 425, 250, 90, 'Model governance', ['inventory, testing, NAIC', 'bulletin-style program'], '#c2410c', fs=13)
+s += arr(254, 300, 318, 147) + arr(570, 147, 588, 147) + arr(445, 182, 445, 210) + arr(570, 257, 588, 257) + arr(840, 257, 908, 157) + arr(580, 302, 580, 328)
+s += arr(1035, 202, 1035, 230) + arr(1035, 302, 1035, 328)
+s += note(20, 585, 'Our design. Blocks follow the Production Agent Blueprints series, so each maps to a Google Cloud, AWS, Azure or open-source component (table in Part 2b).', '#64748b', 11.5)
+save('ins-3-architecture.svg', s)
+
+W, H = 1200, 420
+s = head(W, H, 'Value tree: from the North Star to money', 'North Star = in-appetite submissions quoted within 48 hours, with no rise in wrongly declined risks') + ANIM
+s += box(30, 170, 240, 90, 'North Star', ['in-appetite submissions', 'quoted within 48 h'], '#7c3aed', fs=14)
+D = [('Intake time', ['reading + keying by the agent'], 90), ('Queue order', ['best risks reviewed first'], 200), ('Broker follow-ups', ['missing info asked on day 1'], 310)]
+for t, sub, y in D: s += box(340, y - 20, 260, 76, t, sub, '#2563eb', fs=13) + arr(270, 215, 338, y + 18)
+M = [('Underwriter hours freed', ['× loaded cost = $'], 110), ('More quotes, sooner', ['higher hit and bind ratio'], 230), ('Margin on extra premium', ['contribution margin 🔶'], 330)]
+for t, sub, y in M: s += box(680, y - 20, 250, 76, t, sub, '#0d9488', fs=13)
+s += arr(600, 108, 678, 128) + arr(600, 218, 678, 248) + arr(600, 328, 678, 248) + arr(805, 286, 805, 310)
+s += box(960, 140, 220, 100, 'Guardrails', ['wrong declines ≤ today', 'extraction errors ≤ 2% 🔶', 'every decline by a person'], '#be123c', fs=13)
+s += note(30, 405, 'Values in data/code/ns-insurance/value_model.py; every input is a hypothetical range for a made-up insurer.', '#64748b', 11.5)
+save('ins-4-value-tree.svg', s)
+print('insurance diagrams written')
 print('north-star diagrams written')

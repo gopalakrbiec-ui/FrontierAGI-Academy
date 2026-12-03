@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**460 articles** · **53 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-03
+**462 articles** · **53 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-03
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -648,7 +648,7 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 #### 07.13 North Star Engagements: Industry by Industry
 
 How an FDE, AI solution architect or consultant finds and solves agentic use cases for a client. Each part is a pair: a Decide article (every agentic idea in an industry or function, ranked in the open, then the winner taken to a business case, an architecture and a 90-day plan, with every made-up decision flagged) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
-<sub>4 articles</sub>
+<sub>6 articles</sub>
 
 🆕 *Newest series.*
 
@@ -658,6 +658,8 @@ How an FDE, AI solution architect or consultant finds and solves agentic use cas
 | 2 | 🧪 [North Star Engagements, Part 0b: The Lab Kit — An Agent You Can Run, Cell by Cell](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method-lab.html) | 8 min |
 | 3 | 🏦 [North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking.html) | 32 min |
 | 4 | 🧪 [North Star Engagements, Part 1b: Banking, Build It — The AML Case-File Agent in a Runnable Notebook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking-lab.html) | 25 min |
+| 5 | 🛡️ [North Star Engagements, Part 2: Insurance — 32 Agentic Ideas, Ranked, and a Submission Triage Agent in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-insurance.html) | 24 min |
+| 6 | 🛠️ [North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-insurance-build.html) | 14 min |
 
 #### 📚 Agent Design, Paper by Paper
 

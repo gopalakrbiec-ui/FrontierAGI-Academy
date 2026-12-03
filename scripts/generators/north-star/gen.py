@@ -4,15 +4,16 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..') +
 S = os.path.dirname(os.path.abspath(__file__)) + '/'
 E = html.escape
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'series.py')).read())
-PARTS = [p[:4] for p in PARTS_ALL if p[4] == 'decide']
-n = int(sys.argv[1]); SLUG, TITLE, EMO, SHORT = PARTS[n]
+PARTS = [p for p in PARTS_ALL if p[4] in ('decide', 'howbuilt')]
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'decks.py')).read())
+n = int(sys.argv[1]); SLUG, TITLE, EMO, SHORT, KIND = PARTS[n]
 T = open(R + 'blog/computer-use-labs.html').read()
 head = T[:T.index('<!-- NAV:END -->') + len('<!-- NAV:END -->')]
 head = re.sub(r'<title>.*?</title>', '<title>' + E(TITLE) + ' — FrontierAGI Academy</title>', head, 1)
 head = re.sub(r'<!-- SEO:START -->.*?<!-- SEO:END -->\n?', '', head, 1, flags=re.S)
 tail_css = T[T.index('</main>') + 7:T.index('<script src="../app.js')].replace('linear-gradient(135deg,#0f172a,#7c3aed 50%,#d97706)', 'linear-gradient(135deg,#0f172a,#1d4ed8 45%,#ca8a04)')
 CSS = open(R + 'scripts/generators/capstone/story.py').read().split("CSS = '''")[1].split("'''")[0]
-CSS += open(S + 'light_code.css').read() + '''<style>
+CSS += DECK_CSS + open(S + 'light_code.css').read() + '''<style>
 .hyp{border:1.5px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:12px 16px;margin:16px 0}
 .hyp b.t{display:block;color:#92400e;font-size:.86rem;letter-spacing:.3px;margin-bottom:6px}
 .hyp dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0;font-size:.95rem}.hyp dt{font-weight:700;color:#78350f}.hyp dd{margin:0}
@@ -54,7 +55,7 @@ main = f'''
   <div class="blog-post-wrap st">
     <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pages/blog.html">Blog</a><span>›</span><span>North Star Engagements</span></div>
     <div class="wr-hero cs-hero as-hero sf-hero">
-      <span class="wr-badge">North Star Engagements · Part {part_no(SLUG)} · {SHORT} · Decide</span>
+      <span class="wr-badge">North Star Engagements · Part {part_no(SLUG)} · {SHORT} · {'Decide' if KIND == 'decide' else 'How it is built'}</span>
       <h1>{E(TITLE.split(": ", 1)[1])}</h1>
       <p>{HERO}</p>
     </div>
@@ -63,7 +64,7 @@ main = f'''
     {nav}
 {body}
 {SER}
-</main>{tail_css}<script src="../app.js"></script>
+</main>{tail_css}{DECK_JS if 'class="dk"' in body else ''}<script src="../app.js"></script>
 </body>
 </html>
 '''

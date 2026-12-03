@@ -62,3 +62,9 @@ Moved verbatim from CLAUDE.md on 1 Dec 2026 (owner's request: keep CLAUDE.md to 
 - Homepage 07.17 is the `sec-g4patterns` series block itself (numbered tag, no wrapper), jump-nav link `#grp-g4patterns`.
 - 07.13 is now the `sec-northstar` series block itself (numbered tag, no `tp-northstar` wrapper), 3 Dec 2026.
 - Code theme (3 Dec 2026, owner chose option "A · Jupyter light" from four mock-ups): `scripts/generators/north-star/light_code.css` is injected into both the Decide pages (gen.py) and the labs (lab.py): light grey code, white output with a teal left strip (green when live, red on error), light toolbar. Scoped to these pages; the site-wide dark `.mo-code`/`.mo-out` style is unchanged elsewhere.
+
+### North Star Engagements, Part 2 / 2b: Insurance (3 Dec 2026)
+- `blog/ns-insurance.html` (Decide, `p2.py`): 32 insurance ideas ranked (`data/code/ns-insurance/rank_usecases.py`, U1 submission intake and triage wins all three profiles), value model and queue simulation, made-up client Corvane Insurance. **Five embedded slide decks** at each decision meeting (discovery readout, pick + North Star, business case, risk and controls, go/no-go).
+- `blog/ns-insurance-build.html` (How it is built, `p3.py`, kind `howbuilt`): no code apart from one short "not executed" prompt summary; animated hop-by-hop trace (`TRACE` in p3.py), data contracts, tools and permissions, model choices, guardrails, evaluation, ops; decks for the architecture review and the ops handover; questions + 6-question checkpoint; link to the scripts.
+- Deck component: `scripts/generators/north-star/decks.py` (`DECK()`, `DECK_CSS`, `DECK_JS`; 16:9 HTML slides with arrows, swipe, keys, notes, full screen; below 600px the slides flow at a readable size). gen.py adds the JS only to pages with a deck.
+- Banking will be retrofitted with decks and a 1b "how it is built" later (owner's request).

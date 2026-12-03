@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "slug": "ns-insurance-build",
+      "title": "North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component",
+      "excerpt": "The submission intake and triage agent explained without code: one submission followed hop by hop, data contracts, tools and permissions, model choices, guardrails, evaluation and operations, with the architecture review and the ops handover as embedded decks.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "14 min",
+      "tags": [
+        "Agents",
+        "Insurance",
+        "Architecture"
+      ],
+      "emoji": "🛠️",
+      "featured": false
+    },
+    {
+      "slug": "ns-insurance",
+      "title": "North Star Engagements, Part 2: Insurance — 32 Agentic Ideas, Ranked, and a Submission Triage Agent in Depth",
+      "excerpt": "Every agentic idea across an insurer's value chain, ranked under three buyer profiles; the winner, a commercial submission intake and triage agent, taken to a funded pilot, with every decision meeting shown as the slide deck its presenter would use.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "24 min",
+      "tags": [
+        "Agents",
+        "Insurance",
+        "FDE"
+      ],
+      "emoji": "🛡️",
+      "featured": false
+    },
+    {
       "slug": "g4-pattern-01-single-agent",
       "title": "Agent Patterns on Gemini 4, 01/10: Single agent — Start with one agent and a loop.",
       "excerpt": "One model, a set of tools and a full system prompt handle the request on their own. The model plans the steps and picks the tools. Google's advice: start here, and add agents only when one prompt can no longer carry the job.",

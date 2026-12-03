@@ -4,11 +4,13 @@ PARTS_ALL = [  # (slug, title, emoji, short label, kind)
  ('ns-method-lab', 'North Star Engagements, Part 0b: The Lab Kit — An Agent You Can Run, Cell by Cell', '🧪', 'Lab kit', 'build'),
  ('ns-banking', 'North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth', '🏦', 'Banking', 'decide'),
  ('ns-banking-lab', 'North Star Engagements, Part 1b: Banking, Build It — The AML Case-File Agent in a Runnable Notebook', '🧪', 'Banking · build it', 'build'),
+ ('ns-insurance', 'North Star Engagements, Part 2: Insurance — 32 Agentic Ideas, Ranked, and a Submission Triage Agent in Depth', '🛡️', 'Insurance', 'decide'),
+ ('ns-insurance-build', 'North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component', '🛠️', 'Insurance · how it is built', 'howbuilt'),
 ]
 def part_no(slug):
-    return {'ns-method': '0', 'ns-method-lab': '0b', 'ns-banking': '1', 'ns-banking-lab': '1b'}[slug]
+    return {'ns-method': '0', 'ns-method-lab': '0b', 'ns-banking': '1', 'ns-banking-lab': '1b', 'ns-insurance': '2', 'ns-insurance-build': '2b'}[slug]
 def series_box(here, E):
-    rows = ''.join(('<li class="here">' if p[0] == here else '<li>') + f'<span>{p[2]} Part {part_no(p[0])}{" · Build" if p[4] == "build" else ""}</span> '
+    rows = ''.join(('<li class="here">' if p[0] == here else '<li>') + f'<span>{p[2]} Part {part_no(p[0])}{" · Build" if p[4] in ("build", "howbuilt") else ""}</span> '
                    + (f'<b>{E(p[1].split(": ", 1)[1])}</b>' if p[0] == here else f'<a href="{p[0]}.html">{E(p[1].split(": ", 1)[1])}</a>') + '</li>' for p in PARTS_ALL)
     return ('<div class="wr-box sf-ser"><b class="l">🧭 North Star Engagements · each part has a Decide article and a Build-it lab</b><ol>' + rows +
             '</ol><p>Coming next, one pair each: insurance, healthcare, pharma, manufacturing, retail, logistics, energy, telecom, public sector; then finance, legal, procurement, sales, customer service, IT, HR and marketing.</p>'
