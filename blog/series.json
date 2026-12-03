@@ -445,9 +445,9 @@
     },
     {
       "id": "sec-northstar",
-      "title": "North Star Engagements",
+      "title": "North Star Engagements: Industry by Industry",
       "short": "North Star Engagements",
-      "icon": "🧭",
+      "icon": "07.13",
       "slugs": [
         "ns-method",
         "ns-method-lab",

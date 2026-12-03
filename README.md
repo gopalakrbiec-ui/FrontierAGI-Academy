@@ -645,9 +645,9 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 | 3 | 🧭 [Becoming a Forward Deployed Engineer: Skills, Interviews and Paths In](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-becoming-one.html) | 9 min |
 | 4 | 🎓 [The FDE Curriculum: A 24-Week Self-Study Path](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-curriculum.html) | 11 min |
 
-#### 🧭 North Star Engagements
+#### 07.13 North Star Engagements: Industry by Industry
 
-Each part is a pair: a Decide article (map every agentic idea, rank them, go deep on the winner) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
+How an FDE, AI solution architect or consultant finds and solves agentic use cases for a client. Each part is a pair: a Decide article (every agentic idea in an industry or function, ranked in the open, then the winner taken to a business case, an architecture and a 90-day plan, with every made-up decision flagged) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
 <sub>4 articles</sub>
 
 🆕 *Newest series.*
