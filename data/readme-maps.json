@@ -301,6 +301,13 @@
           "line": "Milestones in agent harnesses, 2022 to 2026, in seven parts.",
           "shot": "harness-timeline.webp",
           "data": "in-page"
+        },
+        {
+          "name": "Agent Patterns on Gemini 4",
+          "page": "gemini4-agent-patterns",
+          "line": "Ten agent patterns, from a single agent to swarms and human checkpoints, each with its Gemini 4 model team, animated diagrams and a pattern chooser.",
+          "data": "data/gemini4-patterns.json",
+          "shot": "gemini4-agent-patterns.webp"
         }
       ]
     ],
@@ -397,20 +404,20 @@
       "page": "compute-stack",
       "shot": "hub-compute-stack.webp"
     },
-        {
-          "name": "Google DeepMind Platform in Rings",
-          "page": "google-platform-rings",
-          "line": "Models, developer platform, tools, agent stack and products as five turning rings.",
-          "shot": "google-platform-rings.webp",
-          "data": "in-page"
-        },
-        {
-          "name": "How Google DeepMind Evolved",
-          "page": "google-evolution",
-          "line": "52 announcements, 2021 to 2026, in seven lanes.",
-          "shot": "google-evolution.webp",
-          "data": "in-page"
-        },
+    {
+      "name": "Google DeepMind Platform in Rings",
+      "page": "google-platform-rings",
+      "line": "Models, developer platform, tools, agent stack and products as five turning rings.",
+      "shot": "google-platform-rings.webp",
+      "data": "in-page"
+    },
+    {
+      "name": "How Google DeepMind Evolved",
+      "page": "google-evolution",
+      "line": "52 announcements, 2021 to 2026, in seven lanes.",
+      "shot": "google-evolution.webp",
+      "data": "in-page"
+    },
     {
       "name": "Producing Intelligence",
       "page": "producing-intelligence",

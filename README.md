@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**450 articles** · **52 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-02
+**460 articles** · **53 series** · **51 interactive maps** + **11 series hubs** · newest post 2026-12-03
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -117,6 +117,10 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html"><img src="assets/readme/agent-design-patterns.webp" alt="Design Patterns Across Papers" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html">Design Patterns Across Papers</a></b><br>Six agent systems (MACRS, Eureka, ChainBuddy, WebVoyager, MuLan, OpenClaw) against seven design patterns; tap a cell for how each uses it.<br><sub>Data: <code>scripts/generators/paper-designs/map.py</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/gemini4-agent-patterns.html"><img src="assets/readme/gemini4-agent-patterns.webp" alt="Agent Patterns on Gemini 4" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/gemini4-agent-patterns.html">Agent Patterns on Gemini 4</a></b><br>Ten agent patterns, from a single agent to swarms and human checkpoints, each with its Gemini 4 model team, animated diagrams and a pattern chooser.<br><sub>Data: <code>data/gemini4-patterns.json</code></sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -664,8 +668,6 @@ Each part is a pair: a Decide article (map every agentic idea, rank them, go dee
 What six well-known agent systems got right and wrong, read from the papers themselves: planning, reflection, search, multi-agent roles, perception, people in the loop and safety.  
 <sub>7 articles</sub>
 
-🆕 *Newest series.*
-
 | # | Article | Read |
 |---|---|---|
 | 1 | 💬 [Agent Design, Paper by Paper, Part 1: MACRS and the Planner That Chooses the Next Move](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-macrs.html) | 6 min |
@@ -675,6 +677,26 @@ What six well-known agent systems got right and wrong, read from the papers them
 | 5 | 🎨 [Agent Design, Paper by Paper, Part 5: MuLan and Building an Image One Object at a Time](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-mulan.html) | 6 min |
 | 6 | 🦞 [Agent Design, Paper by Paper, Part 6: OpenClaw and the Personal Assistant on Your Own Machine](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-openclaw.html) | 6 min |
 | 7 | 📝 [Agent Design, Paper by Paper, Part 7: Design Exercises: Smart Parking, an AI Hospital and a Review Checklist](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-exercises.html) | 6 min |
+
+#### 🧩 Agent Patterns on Gemini 4, One Card at a Time
+
+Single agent, sequential, parallel, loop, review and critique, iterative refinement, coordinator, hierarchical decomposition, swarm and human in the loop.  
+<sub>10 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧩 [Agent Patterns on Gemini 4, 01/10: Single agent — Start with one agent and a loop.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-01-single-agent.html) | 4 min |
+| 2 | 🧩 [Agent Patterns on Gemini 4, 02/10: Sequential — A fixed pipeline, one agent per stage.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-02-sequential.html) | 4 min |
+| 3 | 🧩 [Agent Patterns on Gemini 4, 03/10: Parallel — Fan out, then gather once.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-03-parallel.html) | 4 min |
+| 4 | 🧩 [Agent Patterns on Gemini 4, 04/10: Loop — Repeat the sequence until the goal is met.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-04-loop.html) | 4 min |
+| 5 | 🧩 [Agent Patterns on Gemini 4, 05/10: Review and critique — A second model checks it first.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-05-review-critique.html) | 4 min |
+| 6 | 🧩 [Agent Patterns on Gemini 4, 06/10: Iterative refinement — Improve one draft, pass by pass.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-06-iterative-refinement.html) | 4 min |
+| 7 | 🧩 [Agent Patterns on Gemini 4, 07/10: Coordinator — One model routes, specialists do the work.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-07-coordinator.html) | 4 min |
+| 8 | 🧩 [Agent Patterns on Gemini 4, 08/10: Hierarchical decomposition — Break a big goal into layers.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-08-hierarchical.html) | 4 min |
+| 9 | 🧩 [Agent Patterns on Gemini 4, 09/10: Swarm — Experts debate until they converge.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-09-swarm.html) | 4 min |
+| 10 | 🧩 [Agent Patterns on Gemini 4, 10/10: Human in the loop — Pause for a person before it counts.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-10-human-in-the-loop.html) | 4 min |
 
 
 ### 08 · Run the Machine · The Maestro

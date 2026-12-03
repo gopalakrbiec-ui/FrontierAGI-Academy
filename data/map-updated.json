@@ -34,8 +34,8 @@
       "hash": "8829e37382e8"
     },
     "pages/threads.html": {
-      "date": "2026-12-02",
-      "hash": "a45ec6c37be8"
+      "date": "2026-12-03",
+      "hash": "ae03c3eddfea"
     },
     "pages/mit-breakthroughs.html": {
       "date": "2026-11-27",
@@ -200,6 +200,10 @@
     "pages/openai-evolution.html": {
       "date": "2026-12-01",
       "hash": "6665ce2083c8"
+    },
+    "pages/gemini4-agent-patterns.html": {
+      "date": "2026-12-03",
+      "hash": "69981aad99c9"
     }
   }
 }

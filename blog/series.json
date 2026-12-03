@@ -471,6 +471,24 @@
       ]
     },
     {
+      "id": "sec-g4patterns",
+      "title": "Agent Patterns on Gemini 4, One Card at a Time",
+      "short": "Agent Patterns on Gemini 4, One Card at a Time",
+      "icon": "🧩",
+      "slugs": [
+        "g4-pattern-01-single-agent",
+        "g4-pattern-02-sequential",
+        "g4-pattern-03-parallel",
+        "g4-pattern-04-loop",
+        "g4-pattern-05-review-critique",
+        "g4-pattern-06-iterative-refinement",
+        "g4-pattern-07-coordinator",
+        "g4-pattern-08-hierarchical",
+        "g4-pattern-09-swarm",
+        "g4-pattern-10-human-in-the-loop"
+      ]
+    },
+    {
       "id": "sec-maestro",
       "title": "The Maestro: Building a Frontier AI Factory From Zero",
       "short": "The Maestro",

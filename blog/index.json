@@ -1,6 +1,166 @@
 {
   "posts": [
     {
+      "slug": "g4-pattern-01-single-agent",
+      "title": "Agent Patterns on Gemini 4, 01/10: Single agent — Start with one agent and a loop.",
+      "excerpt": "One model, a set of tools and a full system prompt handle the request on their own. The model plans the steps and picks the tools. Google's advice: start here, and add agents only when one prompt can no longer carry the job.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-02-sequential",
+      "title": "Agent Patterns on Gemini 4, 02/10: Sequential — A fixed pipeline, one agent per stage.",
+      "excerpt": "Specialised agents run in a set, linear order, and each agent's output is the next agent's input. No model decides the order: the workflow does.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-03-parallel",
+      "title": "Agent Patterns on Gemini 4, 03/10: Parallel — Fan out, then gather once.",
+      "excerpt": "Several sub-agents work on the same input at the same time. Code, not a model, starts them. A final step merges their outputs into one answer.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-04-loop",
+      "title": "Agent Patterns on Gemini 4, 04/10: Loop — Repeat the sequence until the goal is met.",
+      "excerpt": "A fixed sequence of sub-agents runs again and again until an exit condition holds: a maximum number of iterations or a custom state.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-05-review-critique",
+      "title": "Agent Patterns on Gemini 4, 05/10: Review and critique — A second model checks it first.",
+      "excerpt": "A generator writes an output. A critic checks it against set criteria and approves it, rejects it, or sends it back with notes. Google files it under the loop pattern.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-06-iterative-refinement",
+      "title": "Agent Patterns on Gemini 4, 06/10: Iterative refinement — Improve one draft, pass by pass.",
+      "excerpt": "One or more agents improve a result kept in session state over several cycles, until it meets a quality bar or reaches a maximum number of passes.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-07-coordinator",
+      "title": "Agent Patterns on Gemini 4, 07/10: Coordinator — One model routes, specialists do the work.",
+      "excerpt": "A central coordinator agent breaks the request down and sends each sub-task to a specialist. Unlike the parallel pattern, a model does the routing, at runtime.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-08-hierarchical",
+      "title": "Agent Patterns on Gemini 4, 08/10: Hierarchical decomposition — Break a big goal into layers.",
+      "excerpt": "A root agent splits a complex task into sub-tasks and delegates them to lower-level agents, which split again until a worker can just do it. Google files it under the coordinator pattern.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-09-swarm",
+      "title": "Agent Patterns on Gemini 4, 09/10: Swarm — Experts debate until they converge.",
+      "excerpt": "Specialists talk all-to-all, critique each other and hand off work. A dispatcher picks who starts and relays to the user, but does not orchestrate. You must set an explicit exit condition.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
+      "slug": "g4-pattern-10-human-in-the-loop",
+      "title": "Agent Patterns on Gemini 4, 10/10: Human in the loop — Pause for a person before it counts.",
+      "excerpt": "The agent stops at a set checkpoint and waits for a person to approve, correct or add input before it continues.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-03",
+      "readTime": "4 min",
+      "tags": [
+        "Agents",
+        "Patterns",
+        "Gemini"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
       "slug": "ns-banking-lab",
       "title": "North Star Engagements, Part 1b: Banking, Build It — The AML Case-File Agent in a Runnable Notebook",
       "excerpt": "The AML alert investigation agent from Part 1, built cell by cell in a notebook you can run in your browser: read-only tools behind a gateway, a workflow-first loop, evidence-linked case files, a faithfulness checker, calibration, the fast lane, an injection test and release gates.",
