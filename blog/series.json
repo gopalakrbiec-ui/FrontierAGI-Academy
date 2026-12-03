@@ -472,9 +472,9 @@
     },
     {
       "id": "sec-g4patterns",
-      "title": "Agent Patterns on Gemini 4, One Card at a Time",
-      "short": "Agent Patterns on Gemini 4, One Card at a Time",
-      "icon": "🧩",
+      "title": "Ten Agent Patterns on Gemini 4",
+      "short": "Ten Agent Patterns on Gemini 4",
+      "icon": "07.17",
       "slugs": [
         "g4-pattern-01-single-agent",
         "g4-pattern-02-sequential",

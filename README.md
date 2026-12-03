@@ -674,9 +674,9 @@ What six well-known agent systems got right and wrong, read from the papers them
 | 6 | 🦞 [Agent Design, Paper by Paper, Part 6: OpenClaw and the Personal Assistant on Your Own Machine](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-openclaw.html) | 6 min |
 | 7 | 📝 [Agent Design, Paper by Paper, Part 7: Design Exercises: Smart Parking, an AI Hospital and a Review Checklist](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-exercises.html) | 6 min |
 
-#### 🧩 Agent Patterns on Gemini 4, One Card at a Time
+#### 07.17 Ten Agent Patterns on Gemini 4
 
-Single agent, sequential, parallel, loop, review and critique, iterative refinement, coordinator, hierarchical decomposition, swarm and human in the loop.  
+From one agent in a loop to swarms and human checkpoints: single agent, sequential, parallel, loop, review and critique, iterative refinement, coordinator, hierarchical decomposition, swarm and human in the loop. Each card has its Gemini 4 model team, when to pick it, a rule from Google's docs, a prompt to try and an animated diagram.  
 <sub>10 articles</sub>
 
 🆕 *Newest series.*
