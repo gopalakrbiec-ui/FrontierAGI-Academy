@@ -200,10 +200,6 @@
     "pages/openai-evolution.html": {
       "date": "2026-12-01",
       "hash": "6665ce2083c8"
-    },
-    "pages/gemini4-agent-patterns.html": {
-      "date": "2026-12-03",
-      "hash": "69981aad99c9"
     }
   }
 }

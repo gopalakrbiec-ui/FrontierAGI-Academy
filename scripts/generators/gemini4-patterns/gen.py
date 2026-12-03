@@ -121,7 +121,7 @@ def page(i, p):
     body = f'''
 <main style="padding-top: 94px;">
 <div class="g4" style="--pc:{p['color']}">
-  <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pages/gemini4-agent-patterns.html">Agent Patterns on Gemini 4</a><span>›</span><span>{p['n']:02d} {E(p['title'])}</span></div>
+  <div class="blog-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#grp-g4patterns">Agent Patterns on Gemini 4</a><span>›</span><span>{p['n']:02d} {E(p['title'])}</span></div>
   <div class="g4-top"><span>GEMINI 4 · AGENT PATTERNS · {p['n']:02d} / 10</span><span>Neon · Hydrogen · Carbon · Antigravity</span></div>
   <div class="g4-hero"><div class="g4-num">{p['n']:02d}</div><div class="g4-chips">{chips}</div></div>
   <h1>{E(p['title'])}</h1>
@@ -140,7 +140,7 @@ def page(i, p):
   <div class="g4-rule"><h4>GEMINI 4 RULE{" ⚠️" if p['flag'] else ""}</h4>{E(p['rule'])}{cite(p['rule_src'])}{flag}</div>
   <div class="g4-try"><h4>TRY THIS PROMPT</h4><button type="button">Copy</button><pre>{E(p['prompt'])}</pre></div>
   <div class="g4-dots">{dots}</div>
-  <div class="g4-pager">{f'<a href="{prev_["slug"]}.html">← {prev_["n"]:02d} {E(prev_["title"])}</a>' if prev_ else '<a href="../pages/gemini4-agent-patterns.html">← All ten patterns</a>'}{f'<a href="{next_["slug"]}.html">{next_["n"]:02d} {E(next_["title"])} →</a>' if next_ else '<a href="../pages/gemini4-agent-patterns.html">All ten patterns →</a>'}</div>
+  <div class="g4-pager">{f'<a href="{prev_["slug"]}.html">← {prev_["n"]:02d} {E(prev_["title"])}</a>' if prev_ else '<a href="../index.html#grp-g4patterns">← All ten patterns</a>'}{f'<a href="{next_["slug"]}.html">{next_["n"]:02d} {E(next_["title"])} →</a>' if next_ else '<a href="../index.html#grp-g4patterns">All ten patterns →</a>'}</div>
   <ol class="g4-src">{''.join(f'<li value="{list(SRC).index(k) + 1}">{A(SRC[k])}</li>' for k in srcs)}
   <li style="list-style:none">Card text as published, checked against Google's documentation on 3 Dec 2026; ⚠️ marks claims we could not confirm there. {CREDIT} See also <a href="../pages/multi-agent-patterns.html">Multi-agent patterns, side by side</a>. {DISC}</li></ol>
 </div>
@@ -155,63 +155,4 @@ def A(s): return f'<a href="{s[1]}" target="_blank" rel="noopener">{E(s[0])}</a>
 for i, p in enumerate(P):
     page(i, p)
 
-# ---------- overview map ----------
-CHOOSER = [('Does one agent with a few tools do the job?', 1), ('Do the steps always run in the same order?', 2), ('Are there independent sub-tasks to run at once?', 3),
-           ('Is success a checkable state you can loop to?', 4), ('Must a second model check the output first?', 5), ('Does one long output improve pass by pass?', 6),
-           ('Do requests vary and need routing to specialists?', 7), ('Is the goal open-ended and splits into branches?', 8), ('Do experts need to debate trade-offs?', 9),
-           ('Is any step risky or irreversible?', 10)]
-FLT = {1: 'code', 2: 'code', 3: 'code', 4: 'code', 5: 'code', 6: 'code', 7: 'model', 8: 'model', 9: 'model', 10: 'human'}
-tiles = ''
-for p in P:
-    d, _ = build(p['n'])
-    tiles += (f'<a class="mp-t" href="../blog/{p["slug"]}.html" target="_top" data-k="{FLT[p["n"]]}" style="--pc:{p["color"]}"><div class="mp-h"><b>{p["n"]:02d}</b><span>{E(p["title"])}</span></div>'
-              f'<div class="mp-svg">{d.svg("mp" + str(p["n"]))}</div><p>{E(p["tagline"])}</p><small>Cost grows with: {E(p["cost"])} · {E(", ".join(m.replace("Gemini 4 ", "") for m in p["models"] if m.startswith("Gemini")))}</small></a>')
-MAPCSS = '''<style>
-.mp{max-width:1200px;margin:0 auto;padding:12px 16px 40px}.mp h1{font:800 2.2rem/1.1 Inter,system-ui,sans-serif;margin:10px 0 4px}.mp .lead{color:#475569;max-width:860px}
-.mp-bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.mp-bar button{border:1.5px solid #cbd5e1;background:#fff;border-radius:999px;padding:6px 14px;font:600 .85rem system-ui;cursor:pointer}.mp-bar button.on{background:#0f172a;color:#fff;border-color:#0f172a}
-.mp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.mp-t{display:block;border:1.5px solid #e2e8f0;border-radius:14px;padding:10px 12px;text-decoration:none;color:#0f172a;background:#fff;transition:transform .15s,box-shadow .15s,opacity .2s}
-.mp-t:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(15,23,42,.1);border-color:var(--pc)}.mp-t.dim{opacity:.25}.mp-t.pick{outline:3px solid var(--pc)}
-.mp-h{display:flex;gap:8px;align-items:baseline}.mp-h b{font:800 1.6rem Inter,system-ui;color:var(--pc)}.mp-h span{font-weight:700}
-.mp-svg svg{width:100%;height:auto;display:block}.mp-t p{margin:6px 0 2px;color:var(--pc);font-weight:700;font-size:.95rem}.mp-t small{color:#64748b}
-.mp-ch{border:1.5px solid #cbd5e1;border-radius:14px;padding:12px 16px;margin:18px 0;background:#f8fafc}.mp-ch b{display:block;margin-bottom:6px}
-.mp-ch label{display:flex;gap:8px;align-items:flex-start;margin:4px 0;cursor:pointer;font-size:.95rem}.mp-res{margin-top:8px;font-weight:700}
-.mp-note{font-size:.85rem;color:#475569;margin-top:18px}
-body.mp-embed .navbar,body.mp-embed .nav-panel-wrap,body.mp-embed .nav-backdrop,body.mp-embed .mp-intro,body.mp-embed .mp-note{display:none!important}body.mp-embed main{padding-top:0!important}
-</style>'''
-MAPJS = '''<script>
-(function(){
-  if (/[?&]embed/.test(location.search)) document.body.classList.add('mp-embed');
-  document.querySelectorAll('.mp-bar button').forEach(function(b){ b.addEventListener('click', function(){
-    document.querySelectorAll('.mp-bar button').forEach(function(x){ x.classList.toggle('on', x === b); });
-    var k = b.getAttribute('data-k'); document.querySelectorAll('.mp-t').forEach(function(t){ t.classList.toggle('dim', k !== 'all' && t.getAttribute('data-k') !== k); });
-  }); });
-  var res = document.getElementById('mpRes');
-  document.querySelectorAll('.mp-ch input').forEach(function(c){ c.addEventListener('change', function(){
-    var on = [].map.call(document.querySelectorAll('.mp-ch input:checked'), function(x){ return +x.value; });
-    document.querySelectorAll('.mp-t').forEach(function(t, i){ t.classList.toggle('pick', on.indexOf(i + 1) >= 0); });
-    res.textContent = on.length ? 'Start with: ' + on.map(function(n){ return ('0' + n).slice(-2); }).join(', ') + (on.length > 1 ? ' (combine them; most real systems mix two or three)' : '') : 'Tick what is true for your task.';
-  }); });
-  document.querySelectorAll('svg.g4d').forEach(function(s){ if (matchMedia('(prefers-reduced-motion: reduce)').matches && s.pauseAnimations){ s.pauseAnimations(); s.setCurrentTime(1.2); } });
-  function post(){ try { parent.postMessage({g4Height: document.documentElement.scrollHeight}, '*'); } catch(e){} }
-  addEventListener('load', post); addEventListener('resize', post); setTimeout(post, 600);
-})();
-</script>'''
-mp_head = re.sub(r'<title>.*?</title>', '<title>Agent Patterns on Gemini 4 — FrontierAGI Academy</title>', HEAD.replace('../', '../'), 1)
-mp_body = f'''
-<main style="padding-top: 94px;">
-<div class="mp">
-  <div class="mp-intro"><div class="g4-top" style="display:flex;justify-content:space-between;font:600 .78rem ui-monospace,monospace;color:#64748b;border-bottom:1px solid #e2e8f0;padding:8px 0">GEMINI 4 · AGENT PATTERNS · 10 CARDS</div>
-  <h1>Ten Agent Patterns on Gemini 4</h1>
-  <p class="lead">From one agent in a loop to swarms and human checkpoints: each pattern with the Gemini 4 model team that runs it (Neon, Hydrogen, Carbon), when to pick it and when to skip it, a rule from Google's docs and a prompt to try. Every diagram is animated; open a tile for the full card.</p></div>
-  <div class="mp-bar"><button type="button" class="on" data-k="all">All ten</button><button type="button" data-k="code">Code or a loop decides the flow</button><button type="button" data-k="model">A model decides the flow</button><button type="button" data-k="human">A person decides</button></div>
-  <div class="mp-ch"><b>Which pattern? Tick what is true for your task.</b>{''.join(f'<label><input type="checkbox" value="{n}"> {E(q)}</label>' for q, n in CHOOSER)}<div class="mp-res" id="mpRes">Tick what is true for your task.</div></div>
-  <div class="mp-g">{tiles}</div>
-  <p class="mp-note">Card text checked against Google's documentation on 3 Dec 2026; claims we could not confirm are marked ⚠️ on each pattern page. Sources: {", ".join(A(s) for s in SRC.values())}. {CREDIT} Related: <a href="multi-agent-patterns.html">Multi-agent patterns, side by side</a> · <a href="agent-design-patterns.html">Design patterns across papers</a>. {DISC}</p>
-</div>
-</main>{TAIL_CSS}{MAPJS}<script src="../app.js"></script>
-</body>
-</html>
-'''
-open(R + 'pages/gemini4-agent-patterns.html', 'w', encoding='utf-8').write(mp_head.replace('</head>', CSS + MAPCSS + '</head>', 1) + mp_body)
-print('gemini4 patterns: 10 pages + map')
+print('gemini4 patterns: 10 pages')

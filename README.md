@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**460 articles** · **53 series** · **51 interactive maps** + **11 series hubs** · newest post 2026-12-03
+**460 articles** · **53 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-03
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -117,10 +117,6 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html"><img src="assets/readme/agent-design-patterns.webp" alt="Design Patterns Across Papers" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html">Design Patterns Across Papers</a></b><br>Six agent systems (MACRS, Eureka, ChainBuddy, WebVoyager, MuLan, OpenClaw) against seven design patterns; tap a cell for how each uses it.<br><sub>Data: <code>scripts/generators/paper-designs/map.py</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/gemini4-agent-patterns.html"><img src="assets/readme/gemini4-agent-patterns.webp" alt="Agent Patterns on Gemini 4" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/gemini4-agent-patterns.html">Agent Patterns on Gemini 4</a></b><br>Ten agent patterns, from a single agent to swarms and human checkpoints, each with its Gemini 4 model team, animated diagrams and a pattern chooser.<br><sub>Data: <code>data/gemini4-patterns.json</code></sub></td>
-<td width="50%"></td>
 </tr>
 </table>
 
