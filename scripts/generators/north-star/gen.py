@@ -12,7 +12,7 @@ head = re.sub(r'<title>.*?</title>', '<title>' + E(TITLE) + ' — FrontierAGI Ac
 head = re.sub(r'<!-- SEO:START -->.*?<!-- SEO:END -->\n?', '', head, 1, flags=re.S)
 tail_css = T[T.index('</main>') + 7:T.index('<script src="../app.js')].replace('linear-gradient(135deg,#0f172a,#7c3aed 50%,#d97706)', 'linear-gradient(135deg,#0f172a,#1d4ed8 45%,#ca8a04)')
 CSS = open(R + 'scripts/generators/capstone/story.py').read().split("CSS = '''")[1].split("'''")[0]
-CSS += '''<style>
+CSS += open(S + 'light_code.css').read() + '''<style>
 .hyp{border:1.5px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:12px 16px;margin:16px 0}
 .hyp b.t{display:block;color:#92400e;font-size:.86rem;letter-spacing:.3px;margin-bottom:6px}
 .hyp dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0;font-size:.95rem}.hyp dt{font-weight:700;color:#78350f}.hyp dd{margin:0}
