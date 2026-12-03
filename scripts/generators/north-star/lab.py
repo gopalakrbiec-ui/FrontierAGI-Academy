@@ -18,7 +18,7 @@ META = {p[0]: p for p in PARTS_ALL}[SLUG]
 TITLE, EMO, SHORT = META[1], META[2], META[3]
 SRC = R + f'data/code/{SLUG}/lab.py'
 PYODIDE = 'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/'
-COLAB = f'https://colab.research.google.com/github/gopalakrbiec-ui/FrontierAGI-Academy/blob/main/data/code/{SLUG}/lab.ipynb'
+COLAB = f'https://colab.research.google.com/github/gopalakrbiec-ui/FrontierAGI-Academy/blob/claude/trusting-mendel-u9s1oh/data/code/{SLUG}/lab.ipynb'
 
 # ---------- parse ----------
 blocks, cur = [], None
