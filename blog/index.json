@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "slug": "srv-04-kv-cache",
+      "title": "Serving One Model, Part 4: The KV Cache: How Many Users Fit on One GPU",
+      "excerpt": "Sizing the KV cache from the model config, how many requests really fit on each GPU, a memory planner, and the first cost-per-token estimate.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-04",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🧮",
+      "featured": false
+    },
+    {
+      "slug": "srv-03-gpu-roofline",
+      "title": "Serving One Model, Part 3: GPU Physics: Memory, Bandwidth and the Roofline",
+      "excerpt": "The roofline model with an interactive chart: why a GPU decoding for one user is under 1% busy, and why batching is where serving gets cheap.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-04",
+      "readTime": "5 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "📈",
+      "featured": false
+    },
+    {
+      "slug": "srv-02-decode-loop",
+      "title": "Serving One Model, Part 2: Tokens and the Decode Loop: Why Answers Take Seconds",
+      "excerpt": "Why a model writes one token per pass, why every pass re-reads all the weights, and why memory bandwidth, not compute, sets how fast one user sees words.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-04",
+      "readTime": "5 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🔁",
+      "featured": false
+    },
+    {
+      "slug": "srv-01-model-files",
+      "title": "Serving One Model, Part 1: The Model on Disk: Files, Parameters and Bytes",
+      "excerpt": "What is inside a model download, how to count all 8,190,735,360 parameters of Qwen3-8B from config.json, and which GPUs its weights fit in each number format.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-04",
+      "readTime": "5 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "📦",
+      "featured": false
+    },
+    {
+      "slug": "srv-00-one-request",
+      "title": "Serving One Model, Part 0: One Request, End to End",
+      "excerpt": "One request to an open 8B model followed from the underwriter's screen to the GPU and back, every step timed from first principles, and the targets for a series on serving one model.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-04",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🛰️",
+      "featured": false
+    },
+    {
       "slug": "ns-insurance-build",
       "title": "North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component",
       "excerpt": "The submission intake and triage agent explained without code: one submission followed hop by hop, data contracts, tools and permissions, model choices, guardrails, evaluation and operations, with the architecture review and the ops handover as embedded decks.",

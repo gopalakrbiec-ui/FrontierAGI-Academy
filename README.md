@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**462 articles** · **53 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-03
+**467 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-04
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -378,6 +378,21 @@ The AI factory's machine-learning software, component by component: the map → 
 | 7 | ⚡ [Serving the Model: vLLM, SGLang, TensorRT-LLM and the Engines That Turn GPUs into Tokens](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ml-inference-engines.html) | 29 min |
 | 8 | 🤖 [The Top of the Stack: Agent Runtimes, Tool Protocols and the Software That Lets Models Act](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ml-agent-runtimes.html) | 28 min |
 
+#### 🛰️ Serving One Model, Step by Step: Inference Engineering on One Example
+
+One made-up insurer serves one open model (Qwen3-8B) on its own GPUs, from a single request to a production cluster. Every part adds one problem and one fix, with a runnable script, an interactive calculator, a "predict first" check and a running scoreboard of speed and cost. Parts 0–4 (the physics) are out; engines, batching, PagedAttention, quantisation, many GPUs, clusters and production follow.  
+<sub>5 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🛰️ [Serving One Model, Part 0: One Request, End to End](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-00-one-request.html) | 6 min |
+| 2 | 📦 [Serving One Model, Part 1: The Model on Disk: Files, Parameters and Bytes](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-01-model-files.html) | 5 min |
+| 3 | 🔁 [Serving One Model, Part 2: Tokens and the Decode Loop: Why Answers Take Seconds](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-02-decode-loop.html) | 5 min |
+| 4 | 📈 [Serving One Model, Part 3: GPU Physics: Memory, Bandwidth and the Roofline](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-03-gpu-roofline.html) | 5 min |
+| 5 | 🧮 [Serving One Model, Part 4: The KV Cache: How Many Users Fit on One GPU](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-04-kv-cache.html) | 6 min |
+
 #### 🗃️ Inside the Data Layer: How AI Factories Collect, Clean and Feed Data
 
 The data that feeds the AI factory, stage by stage: the map → crawling and sourcing → filtering and deduplication → synthetic data → human data → mixtures → data infrastructure → law and the data wall.  
@@ -680,8 +695,6 @@ What six well-known agent systems got right and wrong, read from the papers them
 
 From one agent in a loop to swarms and human checkpoints: single agent, sequential, parallel, loop, review and critique, iterative refinement, coordinator, hierarchical decomposition, swarm and human in the loop. Each card has its Gemini 4 model team, when to pick it, a rule from Google's docs, a prompt to try and an animated diagram.  
 <sub>10 articles</sub>
-
-🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|

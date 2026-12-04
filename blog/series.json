@@ -180,6 +180,19 @@
       ]
     },
     {
+      "id": "sec-serving",
+      "title": "Serving One Model, Step by Step: Inference Engineering on One Example",
+      "short": "Serving One Model, Step by Step",
+      "icon": "🛰️",
+      "slugs": [
+        "srv-00-one-request",
+        "srv-01-model-files",
+        "srv-02-decode-loop",
+        "srv-03-gpu-roofline",
+        "srv-04-kv-cache"
+      ]
+    },
+    {
       "id": "sec-datalayer",
       "title": "Inside the Data Layer: How AI Factories Collect, Clean and Feed Data",
       "short": "Inside the Data Layer",

@@ -1,0 +1,38 @@
+<style>
+.fact{border-left:4px solid #0d9488;background:#f0fdfa;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:.95rem}.fact b.t{color:#115e59}
+.wr-hero p{color:#e2e8f0}
+.pr{border:1.5px solid #6366f1;background:#eef2ff;border-radius:12px;padding:12px 16px;margin:18px 0}
+.pr-t{color:#3730a3;font-size:.86rem;letter-spacing:.3px}.pr-q{margin:6px 0 10px;font-weight:600}
+.pr-o{display:flex;flex-wrap:wrap;gap:8px}.pr-o button{border:1px solid #a5b4fc;background:#fff;border-radius:999px;padding:6px 14px;font:600 .9rem system-ui;cursor:pointer}
+.pr-o button:hover{background:#e0e7ff}.pr-o button.ok{background:#dcfce7;border-color:#16a34a}.pr-o button.no{background:#fee2e2;border-color:#dc2626}
+.pr-o button:disabled{cursor:default}.pr-r{margin-top:10px;background:#fff;border-radius:8px;padding:8px 12px;font-size:.95rem}
+.pr-prog{font:600 .8rem ui-monospace,monospace;color:#4338ca;margin:-6px 0 14px}
+.sb{border:1px solid #cbd5e1;border-radius:12px;background:#f8fafc;padding:10px 14px;margin:20px 0}
+.sb-t{font-size:.9rem;color:#0f172a}.sb-g{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:8px 0 4px}
+.sb-g div{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:6px 8px}.sb-g span{display:block;font-size:.72rem;color:#64748b}.sb-g b{font-size:1rem;color:#4f46e5}
+.sb p{margin:4px 0 0;font-size:.88rem;color:#475569}
+@media (max-width:700px){.sb-g{grid-template-columns:1fr 1fr}}
+details.real{border:1px dashed #94a3b8;border-radius:10px;padding:8px 12px;margin:16px 0;background:#fff}details.real summary{cursor:pointer;font-weight:700;color:#334155}
+.calc{border:1px solid #d0d7de;border-radius:14px;background:#f8fafc;padding:12px 14px;margin:18px 0}
+.calc h4{margin:0 0 8px;font-size:1rem}.calc label{display:inline-flex;flex-direction:column;font-size:.8rem;color:#475569;margin:0 12px 8px 0}
+.calc select,.calc input{font:600 .9rem system-ui;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px;margin-top:2px}
+.calc input[type=range]{padding:0;width:180px}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:6px}
+.calc-out div{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:6px 10px}.calc-out span{display:block;font-size:.75rem;color:#64748b}.calc-out b{font-size:1.1rem;color:#0f172a}
+.mbar{display:flex;height:26px;border-radius:6px;overflow:hidden;border:1px solid #cbd5e1;margin:10px 0 4px;background:#fff}.mbar i{display:block;height:100%}
+.mleg{display:flex;flex-wrap:wrap;gap:10px;font-size:.78rem;color:#475569}.mleg s{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;text-decoration:none;vertical-align:-1px}
+.calc small{color:#64748b}
+.tr{border:1px solid #d0d7de;border-radius:14px;background:#f8fafc;padding:10px 12px;margin:18px 0}
+.tr-ctl{display:flex;gap:8px;align-items:center;margin-bottom:8px}.tr-ctl button{border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:5px 12px;font:700 .85rem system-ui;cursor:pointer}
+.tr-n{font:600 .82rem ui-monospace,monospace;color:#475569}
+.tr-l{list-style:none;margin:0;padding:0;position:relative}.tr-l:before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:#cbd5e1}
+.tr-l li{position:relative;padding:6px 8px 6px 44px;border-radius:10px;transition:background .3s,opacity .3s;opacity:.55;cursor:pointer}
+.tr-l li .tr-i{position:absolute;left:4px;top:6px;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.tr-l li b{font-size:.95rem}.tr-t{margin-left:8px;font:600 .75rem ui-monospace,monospace;color:#64748b}.tr-l li p{margin:2px 0 0;font-size:.9rem;display:none}
+.tr-l li.done{opacity:.85}.tr-l li.done .tr-i{border-color:#16a34a}
+.tr-l li.on{opacity:1;background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.08)}.tr-l li.on .tr-i{border-color:#4f46e5;background:#eef2ff}.tr-l li.on p{display:block}
+.tokrow{font:600 .95rem ui-monospace,monospace;background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;min-height:2.6em;line-height:1.7}
+.tokrow span{display:inline-block;background:#e0e7ff;border-radius:4px;padding:0 4px;margin:1px 2px;animation:tk .3s ease-out}.tokrow span.p{background:#f1f5f9;color:#64748b}
+@keyframes tk{from{background:#fde68a}}
+@media (prefers-reduced-motion:reduce){.tr-l li{transition:none}.tokrow span{animation:none}}
+</style>
