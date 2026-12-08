@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**467 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-04
+**468 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-08
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -665,8 +665,6 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 How an FDE, AI solution architect or consultant finds and solves agentic use cases for a client. Each part is a pair: a Decide article (every agentic idea in an industry or function, ranked in the open, then the winner taken to a business case, an architecture and a 90-day plan, with every made-up decision flagged) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
 <sub>6 articles</sub>
 
-🆕 *Newest series.*
-
 | # | Article | Read |
 |---|---|---|
 | 1 | 🧭 [North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method.html) | 13 min |
@@ -937,7 +935,9 @@ The latest in how frontier models are designed and how they reason, as of Septem
 #### 🧰 Latest in Harness Engineering (Agentic Scaffoldings) — 4-Lens Review
 
 The latest in the systems built around models to turn them into working agents — context and memory, tools, planning loops, verification, guardrails and evaluation — reviewed through four lenses: the research advancing agent scaffolding, the engineering to run it reliably in production, the market of agent frameworks, platforms and protocols, and case studies of real agent harnesses.  
-<sub>10 articles</sub>
+<sub>11 articles</sub>
+
+🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
@@ -951,6 +951,7 @@ The latest in the systems built around models to turn them into working agents �
 | 8 | 🏛️ [Harness Product Architecture Comparison: Foundry, ADK, LangChain, CrewAI, Temporal, E2B, Browserbase and AgentCore](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/harness-architecture-comparison.html) | 35 min |
 | 9 | 🛠️ [Agentic Developer Workbenches: Cursor, GitHub Copilot, Google Antigravity 2.0 and Devin Desktop Compared](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-developer-workbenches.html) | 35 min |
 | 10 | 🌐 [Harness Engineering Across Real-World Contexts: One Pattern, Nine Domains](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/harness-across-real-world-contexts.html) | 35 min |
+| 11 | 🔀 [The AgentCore Harness, Step by Step: One Request Through the Managed Agent Loop](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentcore-harness-flow.html) | 8 min |
 
 #### ♻️ Practical RSI — How Agents Are Starting to Improve Themselves
 

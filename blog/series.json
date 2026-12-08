@@ -731,7 +731,8 @@
         "deepseek-harness-dsh",
         "harness-architecture-comparison",
         "agentic-developer-workbenches",
-        "harness-across-real-world-contexts"
+        "harness-across-real-world-contexts",
+        "agentcore-harness-flow"
       ]
     },
     {

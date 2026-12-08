@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "slug": "agentcore-harness-flow",
+      "title": "The AgentCore Harness, Step by Step: One Request Through the Managed Agent Loop",
+      "excerpt": "Amazon Bedrock AgentCore's managed harness as an interactive 13-step flow: play six scenarios and see exactly what each of its four lifecycle hooks can and cannot do, checked against AWS's documentation.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-08",
+      "readTime": "8 min",
+      "tags": [
+        "Agents",
+        "Harness",
+        "AWS"
+      ],
+      "emoji": "🔀",
+      "featured": false
+    },
+    {
       "slug": "srv-04-kv-cache",
       "title": "Serving One Model, Part 4: The KV Cache: How Many Users Fit on One GPU",
       "excerpt": "Sizing the KV cache from the model config, how many requests really fit on each GPU, a memory planner, and the first cost-per-token estimate.",

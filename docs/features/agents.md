@@ -68,3 +68,7 @@ Moved verbatim from CLAUDE.md on 1 Dec 2026 (owner's request: keep CLAUDE.md to 
 - `blog/ns-insurance-build.html` (How it is built, `p3.py`, kind `howbuilt`): no code apart from one short "not executed" prompt summary; animated hop-by-hop trace (`TRACE` in p3.py), data contracts, tools and permissions, model choices, guardrails, evaluation, ops; decks for the architecture review and the ops handover; questions + 6-question checkpoint; link to the scripts.
 - Deck component: `scripts/generators/north-star/decks.py` (`DECK()`, `DECK_CSS`, `DECK_JS`; 16:9 HTML slides with arrows, swipe, keys, notes, full screen; below 600px the slides flow at a readable size). gen.py adds the JS only to pages with a deck.
 - Banking will be retrofitted with decks and a 1b "how it is built" later (owner's request).
+
+### The AgentCore Harness, Step by Step (8 Dec 2026)
+- `blog/agentcore-harness-flow.html`, 11th card in the Harness Engineering spotlight (`grid-18`). Built by `scripts/generators/agentcore-flow/gen.py`: an SVG redraw of a public 13-step infographic (credit line in Sources only) with a scenario player (one tool call, no tool, request denied, tool skipped, stopped after a tool, human approval via inline function) and tap-for-detail boxes.
+- Every product fact checked against the AgentCore developer guide harness pages (8 Dec 2026); docs.aws.amazon.com and aws.amazon.com were added to the environment's allowed hosts for this.
