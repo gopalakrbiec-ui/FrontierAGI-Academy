@@ -72,3 +72,8 @@ Moved verbatim from CLAUDE.md on 1 Dec 2026 (owner's request: keep CLAUDE.md to 
 ### The AgentCore Harness, Step by Step (8 Dec 2026)
 - `blog/agentcore-harness-flow.html`, 11th card in the Harness Engineering spotlight (`grid-18`). Built by `scripts/generators/agentcore-flow/gen.py`: an SVG redraw of a public 13-step infographic (credit line in Sources only) with a scenario player (one tool call, no tool, request denied, tool skipped, stopped after a tool, human approval via inline function) and tap-for-detail boxes.
 - Every product fact checked against the AgentCore developer guide harness pages (8 Dec 2026); docs.aws.amazon.com and aws.amazon.com were added to the environment's allowed hosts for this.
+
+### AI Coding / Agent Stack layer map, second view (8 Dec 2026)
+- `pages/ai-coding-layers.html` now has a view switch: "💻 Coding agent: five layers" (unchanged, default) and "🤖 General agent: six rings around the model" (model → prompt → context → harness → loop → graph, from a second public infographic; credit line in the footnote). `?view=agent` opens the second view (also with `embed=1`).
+- Each ring: what it does, why it exists (what the inner ring could not do), the infographic's tool examples, how it fails, an "our reading" correction (prompt is part of context; "harness" used narrowly; loop overlaps the harness; graph nodes need not be agents) and links to our articles. Cross-cutting band (evaluation, observability, security, cost, people) is marked as our addition. "Run a refund request" animates an illustrative request through every ring, including an approval gate.
+- Gap noted: no dedicated prompt-engineering article on the site.
