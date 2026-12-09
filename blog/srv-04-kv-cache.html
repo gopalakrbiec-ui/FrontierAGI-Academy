@@ -751,8 +751,46 @@ details.real{border:1px dashed #94a3b8;border-radius:10px;padding:8px 12px;margi
 .tokrow span{display:inline-block;background:#e0e7ff;border-radius:4px;padding:0 4px;margin:1px 2px;animation:tk .3s ease-out}.tokrow span.p{background:#f1f5f9;color:#64748b}
 @keyframes tk{from{background:#fde68a}}
 @media (prefers-reduced-motion:reduce){.tr-l li{transition:none}.tokrow span{animation:none}}
+.hyp{border:1.5px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:12px 16px;margin:16px 0}
+.hyp b.t{display:block;color:#92400e;font-size:.86rem;letter-spacing:.3px;margin-bottom:6px}
+.hyp dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0;font-size:.95rem}.hyp dt{font-weight:700;color:#78350f}.hyp dd{margin:0}
+@media (max-width:600px){.hyp dl{grid-template-columns:1fr}.hyp dd{margin-bottom:6px}}
+.blk{display:grid;grid-template-columns:repeat(32,1fr);gap:2px;margin:8px 0}.blk i{aspect-ratio:1;border-radius:2px;background:#e2e8f0}
 </style>
-</head>
+<style>
+.dk{margin:22px 0 26px;border:1px solid #d0d7de;border-radius:14px;background:#f8fafc;padding:10px 10px 8px}
+.dk-cap{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;padding:2px 6px 8px;font-size:.88rem;color:#475569}
+.dk-cap b{color:#0f172a;font-size:.98rem}.dk-cap .who{font-family:ui-monospace,monospace;font-size:.78rem;background:#eef2ff;color:#3730a3;border-radius:6px;padding:2px 8px}
+.dk-stage{position:relative;aspect-ratio:16/9;background:#fff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;box-shadow:0 6px 20px rgba(15,23,42,.08)}
+.dk-s{position:absolute;inset:0;display:none;flex-direction:column;padding:4.2% 5% 7%;box-sizing:border-box;font-size:clamp(9px,1.55vw,17px);color:#0f172a}
+.dk-s.on{display:flex;animation:dkin .35s ease-out}
+@keyframes dkin{from{opacity:0;transform:translateX(12px)}}
+.dk-s h4{margin:0 0 .7em;font:800 1.55em/1.15 Inter,system-ui,sans-serif;color:#0f172a;border-left:.25em solid var(--dc,#1d4ed8);padding-left:.5em}
+.dk-s.title{justify-content:center;background:linear-gradient(135deg,#eff6ff,#fff 60%)}.dk-s.title h4{font-size:2.3em;border:0;padding:0}
+.dk-s.title p{font-size:1.15em;color:#475569;margin:.3em 0 0}
+.dk-s ul{margin:0;padding-left:1.2em;line-height:1.45}.dk-s li{margin:.25em 0}
+.dk-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:.8em;margin-top:.4em}
+.dk-kpi div{background:#f1f5f9;border-radius:.6em;padding:.7em .8em}.dk-kpi b{display:block;font:800 1.9em/1.05 Inter,system-ui;color:var(--dc,#1d4ed8)}.dk-kpi span{font-size:.85em;color:#334155}
+.dk-s table{border-collapse:collapse;width:100%;font-size:.86em}.dk-s th{background:#f1f5f9;text-align:left}.dk-s th,.dk-s td{border-bottom:1px solid #e2e8f0;padding:.32em .5em;vertical-align:top}
+.dk-bar{display:grid;grid-template-columns:34% 1fr;gap:.25em .7em;align-items:center;font-size:.9em}.dk-bar i{display:block;height:1.1em;border-radius:.3em;background:var(--dc,#1d4ed8)}
+.dk-bar em{font-style:normal;font-size:.85em;color:#475569;margin-left:.4em}
+.dk-two{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}.dk-two h5{margin:0 0 .3em;font-size:1em}
+.dk-q{font:600 1.35em/1.35 Inter,system-ui;color:#1e293b;margin:auto 0}.dk-q small{display:block;font-size:.65em;color:#64748b;margin-top:.6em}
+.dk-tag{position:absolute;right:4%;top:3.5%;font-size:.72em;background:#fffbeb;color:#92400e;border:1px solid #fcd34d;border-radius:.4em;padding:.15em .5em;max-width:40%}
+.dk-foot{position:absolute;left:5%;right:5%;bottom:2.6%;display:flex;justify-content:space-between;font-size:.62em;color:#94a3b8;border-top:1px solid #e2e8f0;padding-top:.4em}
+.dk-ctl{display:flex;align-items:center;gap:8px;padding:8px 4px 2px;flex-wrap:wrap}
+.dk-ctl button{border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:5px 12px;font:700 .85rem system-ui;cursor:pointer}
+.dk-ctl button:hover{background:#e2e8f0}.dk-n{font:600 .82rem ui-monospace,monospace;color:#475569;min-width:52px;text-align:center}
+.dk-dots{display:flex;gap:4px;margin-left:4px}.dk-dots i{width:7px;height:7px;border-radius:50%;background:#cbd5e1}.dk-dots i.on{background:#1d4ed8}
+.dk-sp{margin-left:auto}
+.dk-notes{display:none;margin:8px 4px 2px;background:#fff;border:1px dashed #cbd5e1;border-radius:8px;padding:8px 12px;font-size:.92rem;color:#334155}
+.dk.notes .dk-notes{display:block}
+.dk:fullscreen{background:#0f172a;display:flex;flex-direction:column;justify-content:center;padding:2vh 3vw}.dk:fullscreen .dk-cap,.dk:fullscreen .dk-notes{color:#e2e8f0}
+.dk:fullscreen .dk-stage{max-height:86vh;margin:0 auto;width:min(100%,153vh)}.dk:fullscreen .dk-s{font-size:min(2.1vw,3.6vh)}
+@media (max-width:600px){.dk-two{grid-template-columns:1fr}.dk-sp{margin-left:0}.dk-stage{aspect-ratio:auto;min-height:240px}.dk-s{position:relative;inset:auto;font-size:13px;padding:16px 14px 40px}.dk-s.title{min-height:240px}.dk-kpi{grid-template-columns:1fr 1fr}.dk-bar{grid-template-columns:30% 1fr}}
+.dk-bar em{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.dk-s.on{animation:none}}
+</style></head>
 <body>
 
 <!-- NAV:START (generated by scripts/build.py) -->
@@ -958,7 +996,7 @@ H100 SXM      80G         53.6       55     20.6             48        2667
 H100 at full batch: 9.6M output tokens/hour -&gt; $0.26 per million (ideal, at $2.5/h)
 </div><p>Two things change from Part 3. First, the batch is capped by memory long before the roofline ridge: 55 requests, not 295. Second, every request's cache is <b>read on every pass</b>, so at a full batch the GPU reads 53 GB of cache on top of 16 GB of weights each step. Speed per user drops from ~200 to <b>~48 tokens/s</b> on an H100, still above Corvane's target of 30.</p><p>The cheaper cards tell a sharper story. The RTX 4090 fits the weights but only <b>3</b> requests. The L40S fits 25 but, with its lower bandwidth, gives each user ~21 tokens/s, under the target.</p>
 <h2 id="planner" class="wr-sec">3. Plan it yourself</h2>
-<p>Set Corvane's peak of 28 requests and try each GPU. Then try the levers Parts 7 and 8 will examine properly: an 8-bit KV cache halves its size, 4-bit weights free about 12 GB, and shorter prompts help everything.</p><div class="calc" id="kv"><h4>🧮 GPU memory planner</h4>
+<p>Try 28 requests (Corvane's peak at single-user speed) and then 80 (the same peak at full-batch speed) on each GPU. Then try the levers Parts 7 and 8 will examine properly: an 8-bit KV cache halves its size, 4-bit weights free about 12 GB, and shorter prompts help everything.</p><div class="calc" id="kv"><h4>🧮 GPU memory planner</h4>
 <label>GPU<select id="kvg"></select></label>
 <label>Tokens per request<input type="number" id="kvc" value="6500" step="500" min="500" max="131072"></label>
 <label>Requests in flight<input type="number" id="kvn" value="28" min="1" max="2000"></label>
@@ -979,7 +1017,7 @@ document.getElementById('kvo').innerHTML='<div><span>Fits?</span><b>'+(ok?'✅ y
 <h2 id="waste" class="wr-sec">4. The catch: reserving memory you never use</h2>
 <p>All of the above assumes each request uses exactly the memory it needs. Early serving systems did not work that way: they reserved a contiguous block for the <b>maximum</b> possible length of every request, because they could not know in advance how long an answer would run. The vLLM authors measured that existing systems wasted 60% to 80% of KV cache memory this way (<a href="https://arxiv.org/abs/2309.06180" target="_blank" rel="noopener">Kwon et al., 2023</a>). Their fix, PagedAttention, stores the cache in small fixed-size blocks allocated as the request grows, like pages in an operating system. That is Part 7; for now it explains why the engine choice in Part 5 matters so much.</p>
 <h2 id="score" class="wr-sec">5. The scoreboard</h2>
-<div class="sb"><b class="sb-t">📊 Corvane scoreboard after Part 4</b><div class="sb-g"><div><span>GPU</span><b>H100 (assumed)</b></div><div><span>Requests at once</span><b>55 fit; 28 needed</b></div><div><span>First token</span><b>~0.2 s ideal + queue</b></div><div><span>Tokens/s per user</span><b>~48 at full batch</b></div><div><span>$ per M tokens</span><b>~$0.26 ideal 🔶</b></div></div><p>On paper one H100 carries Corvane's whole peak with room to spare, at about $0.26 per million output tokens if fully busy at an assumed $2.50 an hour. Paper is the problem: Part 5 starts a real engine and replaces ideal numbers with published measurements.</p></div><details class="real"><summary>🖥️ On a real GPU: see the cache vLLM reserves</summary><div class="mo-code"><div class="h"><span>shell</span><span>example, not executed by us</span></div><pre>vllm serve Qwen/Qwen3-8B --max-model-len 8192 --gpu-memory-utilization 0.9
+<div class="sb"><b class="sb-t">📊 Corvane scoreboard after Part 4</b><div class="sb-g"><div><span>GPU</span><b>H100 (assumed)</b></div><div><span>Requests at once</span><b>55 fit</b></div><div><span>First token</span><b>~0.2 s ideal + queue</b></div><div><span>Tokens/s per user</span><b>~48 at full batch</b></div><div><span>$ per M tokens</span><b>~$0.26 ideal 🔶</b></div></div><p>About $0.26 per million output tokens if the H100 is kept fully busy at an assumed $2.50 an hour. <b>Correction (9 Dec 2026):</b> an earlier version said one H100 carries Corvane's whole peak. It does not: at a full batch each request runs at ~48 tokens/s, so a 500-token answer takes ~10 s and about 80 requests are in flight at peak, more than the 55 that fit. Part 6 simulates how much one GPU really carries.</p></div><details class="real"><summary>🖥️ On a real GPU: see the cache vLLM reserves</summary><div class="mo-code"><div class="h"><span>shell</span><span>example, not executed by us</span></div><pre>vllm serve Qwen/Qwen3-8B --max-model-len 8192 --gpu-memory-utilization 0.9
 # the start-up log reports the KV cache size it allocated and the maximum concurrency
 # for requests of --max-model-len tokens; compare it with the planner above</pre></div><p><b>What to look for:</b> the log line giving KV cache memory and maximum concurrency; it should be close to the planner's figures for the same settings.</p></details>
 <h2 id="next" class="wr-sec">6. What comes next</h2>
@@ -987,13 +1025,13 @@ document.getElementById('kvo').innerHTML='<div><span>Fits?</span><b>'+(ok?'✅ y
 <h2 id="sources" class="wr-sec">7. Sources</h2>
 <ul class="mo-pts"><li>PagedAttention and the measured KV cache waste: <a href="https://arxiv.org/abs/2309.06180" target="_blank" rel="noopener">Kwon et al., 2023</a>. Grouped-query attention: <a href="https://arxiv.org/abs/2305.13245" target="_blank" rel="noopener">Ainslie et al., 2023</a>.</li><li>vLLM memory setting (default 0.9): <a href="https://docs.vllm.ai/en/latest/configuration/engine_args.html" target="_blank" rel="noopener">vLLM engine arguments</a>.</li><li>Model shape: <a href="https://huggingface.co/Qwen/Qwen3-8B/blob/main/config.json" target="_blank" rel="noopener">Qwen3-8B config.json</a>. GPU figures from vendor pages: <a href="https://www.nvidia.com/en-us/data-center/h100/" target="_blank" rel="noopener">H100</a>, <a href="https://www.nvidia.com/en-us/data-center/a100/" target="_blank" rel="noopener">A100</a>, <a href="https://www.nvidia.com/en-us/data-center/l40s/" target="_blank" rel="noopener">L40S</a> and the <a href="https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf" target="_blank" rel="noopener">Ada architecture whitepaper</a> (RTX 4090). BF16 figures are dense (vendors also quote double "with sparsity"); the RTX 4090 figure assumes FP32 accumulation.</li><li>Script: <code>data/code/srv-04-kv-cache/kv_sizing.py</code>. The $2.50/hour H100 price is an assumed example, not a quote.</li></ul>
 
-<div class="wr-box sf-ser"><b class="l">🛰️ Serving One Model, Step by Step · one example, from one request to a production cluster</b><ol><li><span>🛰️ Part 0</span> <a href="srv-00-one-request.html">One Request, End to End</a></li><li><span>📦 Part 1</span> <a href="srv-01-model-files.html">The Model on Disk: Files, Parameters and Bytes</a></li><li><span>🔁 Part 2</span> <a href="srv-02-decode-loop.html">Tokens and the Decode Loop: Why Answers Take Seconds</a></li><li><span>📈 Part 3</span> <a href="srv-03-gpu-roofline.html">GPU Physics: Memory, Bandwidth and the Roofline</a></li><li class="here"><span>🧮 Part 4</span> <b>The KV Cache: How Many Users Fit on One GPU</b></li><li><span>🖥️ Part 5</span> First Server: llama.cpp vs vLLM <i>(coming)</i></li><li><span>🚦 Part 6</span> Batching and the Scheduler <i>(coming)</i></li><li><span>🧱 Part 7</span> PagedAttention and Prefix Caching <i>(coming)</i></li><li><span>✂️ Part 8</span> Cheaper: Quantisation and Speculative Decoding <i>(coming)</i></li><li><span>🧩 Part 9</span> A Bigger Model on Several GPUs <i>(coming)</i></li><li><span>🌐 Part 10</span> The Cluster: Routing, Prefill/Decode Split, Autoscaling <i>(coming)</i></li><li><span>🏁 Part 11</span> Production: Service Levels, Security, Host or Buy <i>(coming)</i></li><li><span>🎓 Part 12</span> Capstone: The Whole Design on One Page <i>(coming)</i></li></ol><p>Related: <a href="how-llm-inference-works.html">how LLM inference works</a> · <a href="ml-inference-engines.html">the inference engines</a> · <a href="memory-wall-hbm.html">the memory wall</a> · <a href="ns-insurance-build.html">Corvane's triage agent, how it is built</a>.</p></div>
+<div class="wr-box sf-ser"><b class="l">🛰️ Serving One Model, Step by Step · one example, from one request to a production cluster</b><ol><li><span>🛰️ Part 0</span> <a href="srv-00-one-request.html">One Request, End to End</a></li><li><span>📦 Part 1</span> <a href="srv-01-model-files.html">The Model on Disk: Files, Parameters and Bytes</a></li><li><span>🔁 Part 2</span> <a href="srv-02-decode-loop.html">Tokens and the Decode Loop: Why Answers Take Seconds</a></li><li><span>📈 Part 3</span> <a href="srv-03-gpu-roofline.html">GPU Physics: Memory, Bandwidth and the Roofline</a></li><li class="here"><span>🧮 Part 4</span> <b>The KV Cache: How Many Users Fit on One GPU</b></li><li><span>🖥️ Part 5</span> <a href="srv-05-first-server.html">First Server: llama.cpp vs vLLM</a></li><li><span>🚦 Part 6</span> <a href="srv-06-batching.html">Batching and the Scheduler</a></li><li><span>🧱 Part 7</span> <a href="srv-07-paged-prefix.html">PagedAttention and Prefix Caching</a></li><li><span>✂️ Part 8</span> <a href="srv-08-cheaper.html">Cheaper: Quantisation and Speculative Decoding</a></li><li><span>🧩 Part 9</span> A Bigger Model on Several GPUs <i>(coming)</i></li><li><span>🌐 Part 10</span> The Cluster: Routing, Prefill/Decode Split, Autoscaling <i>(coming)</i></li><li><span>🏁 Part 11</span> Production: Service Levels, Security, Host or Buy <i>(coming)</i></li><li><span>🎓 Part 12</span> Capstone: The Whole Design on One Page <i>(coming)</i></li></ol><p>Related: <a href="how-llm-inference-works.html">how LLM inference works</a> · <a href="ml-inference-engines.html">the inference engines</a> · <a href="memory-wall-hbm.html">the memory wall</a> · <a href="ns-insurance-build.html">Corvane's triage agent, how it is built</a>.</p></div>
 <!-- SERIES:START (generated by scripts/build.py) -->
 <nav class="series-footer" aria-label="Series navigation">
-  <div class="series-footer-label">Part of <a href="../index.html#sec-serving">Serving One Model, Step by Step: Inference Engineering on One Example</a> · 5 of 5</div>
+  <div class="series-footer-label">Part of <a href="../index.html#sec-serving">Serving One Model, Step by Step: Inference Engineering on One Example</a> · 5 of 9</div>
   <div class="series-footer-links">
     <a class="series-prev" href="srv-03-gpu-roofline.html"><span>← Previous</span><strong>Serving One Model, Part 3: GPU Physics: Memory, Bandwidth and the Roofline</strong></a>
-    <span class="series-next is-empty"></span>
+    <a class="series-next" href="srv-05-first-server.html"><span>Next →</span><strong>Serving One Model, Part 5: First Server: llama.cpp vs vLLM</strong></a>
   </div>
 </nav>
 <!-- SERIES:END -->

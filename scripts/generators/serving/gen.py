@@ -17,7 +17,8 @@ PARTS = [  # (slug, title after "Serving One Model, Part N: ", emoji, built?)
  ('srv-10-cluster', 'The Cluster: Routing, Prefill/Decode Split, Autoscaling', '🌐'),
  ('srv-11-production', 'Production: Service Levels, Security, Host or Buy', '🏁'),
  ('srv-12-capstone', 'Capstone: The Whole Design on One Page', '🎓')]
-BUILT = 5
+BUILT = 9
+exec(open(R + 'scripts/generators/north-star/decks.py').read())
 n = int(sys.argv[1]); SLUG, SHORT, EMO = PARTS[n]
 TITLE = f'Serving One Model, Part {n}: {SHORT}'
 T = open(R + 'blog/computer-use-labs.html').read()
@@ -26,7 +27,7 @@ head = re.sub(r'<title>.*?</title>', '<title>' + E(TITLE) + ' — FrontierAGI Ac
 head = re.sub(r'<!-- SEO:START -->.*?<!-- SEO:END -->\n?', '', head, 1, flags=re.S)
 tail_css = T[T.index('</main>') + 7:T.index('<script src="../app.js')].replace('linear-gradient(135deg,#0f172a,#7c3aed 50%,#d97706)', 'linear-gradient(135deg,#0f172a,#4f46e5 50%,#0891b2)')
 CSS = open(R + 'scripts/generators/capstone/story.py').read().split("CSS = '''")[1].split("'''")[0]
-CSS += open(R + 'scripts/generators/north-star/light_code.css').read() + open(S + 'widgets.css').read()
+CSS += open(R + 'scripts/generators/north-star/light_code.css').read() + open(S + 'widgets.css').read() + DECK_CSS
 def P(*ps): return ''.join(f'<p>{p}</p>' for p in ps)
 def FACT(t, body): return f'<div class="fact"><b class="t">📌 {t}</b> {body}</div>'
 def SCEN(body): return f'<div class="wr-box wr-caveat"><b class="l">Scenario (made up)</b>{body}</div>'
@@ -44,6 +45,9 @@ def PREDICT(pid, q, opts, right, reveal):
     bs = ''.join(f'<button type="button" data-i="{i}">{E(o)}</button>' for i, o in enumerate(opts))
     return (f'<div class="pr" data-id="{SLUG}:{pid}" data-right="{right}"><b class="pr-t">🎯 Predict first</b><p class="pr-q">{q}</p>'
             f'<div class="pr-o">{bs}</div><div class="pr-r" hidden>{reveal}</div></div>')
+def HYP(title, decided, why, alt, change):
+    return (f'<div class="hyp"><b class="t">🔶 HYPOTHETICAL DECISION · {title}</b><dl><dt>Decided</dt><dd>{decided}</dd>'
+            f'<dt>Why</dt><dd>{why}</dd><dt>A real team might</dt><dd>{alt}</dd><dt>What would change it</dt><dd>{change}</dd></dl></div>')
 def REAL(title, cmd, look):
     return f'<details class="real"><summary>🖥️ On a real GPU: {title}</summary>{CODE("shell", cmd)}<p><b>What to look for:</b> {look}</p></details>'
 def TRACE(steps):
@@ -89,7 +93,7 @@ main = f'''
     {nav}
 {body}
 {SER}
-</main>{tail_css}<script>{open(S + "widgets.js").read()}</script><script src="../app.js"></script>
+</main>{tail_css}{DECK_JS if 'class="dk"' in body else ''}<script>{open(S + "widgets.js").read()}</script><script src="../app.js"></script>
 </body>
 </html>
 '''

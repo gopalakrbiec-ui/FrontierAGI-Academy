@@ -189,7 +189,11 @@
         "srv-01-model-files",
         "srv-02-decode-loop",
         "srv-03-gpu-roofline",
-        "srv-04-kv-cache"
+        "srv-04-kv-cache",
+        "srv-05-first-server",
+        "srv-06-batching",
+        "srv-07-paged-prefix",
+        "srv-08-cheaper"
       ]
     },
     {

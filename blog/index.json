@@ -1,6 +1,70 @@
 {
   "posts": [
     {
+      "slug": "srv-08-cheaper",
+      "title": "Serving One Model, Part 8: Cheaper: Quantisation and Speculative Decoding",
+      "excerpt": "FP8 and 4-bit numbers, an 8-bit KV cache and speculative decoding: what each saves on paper, when speculation stops helping, and why nothing ships before a quality test.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-09",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "✂️",
+      "featured": false
+    },
+    {
+      "slug": "srv-07-paged-prefix",
+      "title": "Serving One Model, Part 7: PagedAttention and Prefix Caching",
+      "excerpt": "Paging the KV cache and caching shared prompt prefixes, counted for Corvane: 2.5x more requests than reserving the maximum, and where prefix caching helps (chat) or barely does (the drafter).",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-09",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🧱",
+      "featured": false
+    },
+    {
+      "slug": "srv-06-batching",
+      "title": "Serving One Model, Part 6: Batching and the Scheduler",
+      "excerpt": "Static batching, continuous batching and chunked prefill simulated on one GPU: why new prompts freeze everyone's stream, and how much traffic one H100 really carries.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-09",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🚦",
+      "featured": false
+    },
+    {
+      "slug": "srv-05-first-server",
+      "title": "Serving One Model, Part 5: First Server: llama.cpp vs vLLM",
+      "excerpt": "llama.cpp and vLLM in their own words, a fair load test built from Corvane's month-end traffic, and the engine decision as the deck presented to the architecture board.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-09",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🖥️",
+      "featured": false
+    },
+    {
       "slug": "agentcore-harness-flow",
       "title": "The AgentCore Harness, Step by Step: One Request Through the Managed Agent Loop",
       "excerpt": "Amazon Bedrock AgentCore's managed harness as an interactive 13-step flow: play six scenarios and see exactly what each of its four lifecycle hooks can and cannot do, checked against AWS's documentation.",

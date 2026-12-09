@@ -36,7 +36,7 @@ UL('<b>Prefill is limited by arithmetic.</b> A forward pass costs about 2 floati
 
 sec('load', 'How much traffic Corvane expects',
 P('Dev\'s load estimate, all assumed 🔶: about 2 million requests a month across the four teams, used in a 10-hour working day on 22 days, with a month-end peak three times the average. '
-  'That gives about 7.6 requests a second at peak. <b>Little\'s law</b> (requests in flight = arrival rate × time each one takes) turns that into about 28 requests being served at the same moment, which is the number that decides how much GPU memory Corvane needs (Part 4).')
+  'That gives about 7.6 requests a second at peak. <b>Little\'s law</b> (requests in flight = arrival rate × time each one takes) turns that into about 28 requests being served at the same moment <i>if each ran at single-user speed</i>; Part 6 shows that batching slows each one down, so the real number is higher. It is the number that decides how much GPU memory Corvane needs (Part 4).')
 + TBL(['Measure', 'What it means', 'Corvane\'s target 🔶'], [
     ['Time to first token (TTFT)', 'From sending the request to the first word appearing', 'under 1 s at p95'],
     ['Time per output token (TPOT)', 'Gap between words while streaming', 'under 33 ms (30+ tokens/s per user)'],

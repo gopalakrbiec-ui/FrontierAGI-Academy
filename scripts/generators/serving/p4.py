@@ -36,7 +36,7 @@ document.getElementById('kvo').innerHTML='<div><span>Fits?</span><b>'+(ok?'✅ y
 ['kvg','kvc','kvn','kvw','kvk'].forEach(function(i){document.getElementById(i).addEventListener('input',u);});u();})();</script>'''
 
 sec('planner', 'Plan it yourself',
-P('Set Corvane\'s peak of 28 requests and try each GPU. Then try the levers Parts 7 and 8 will examine properly: an 8-bit KV cache halves its size, 4-bit weights free about 12 GB, and shorter prompts help everything.')
+P('Try 28 requests (Corvane\'s peak at single-user speed) and then 80 (the same peak at full-batch speed) on each GPU. Then try the levers Parts 7 and 8 will examine properly: an 8-bit KV cache halves its size, 4-bit weights free about 12 GB, and shorter prompts help everything.')
 + KV
 + YT('The staff assistant sometimes pastes whole underwriting guidelines into the prompt: 30,000 tokens. How many such requests fit on an H100 with a BF16 cache?', ['About 12 (53.6 GB ÷ 4.4 GB each). Long contexts, not model size, are what run a server out of memory.']))
 
@@ -46,8 +46,8 @@ P('All of the above assumes each request uses exactly the memory it needs. Early
   'Their fix, PagedAttention, stores the cache in small fixed-size blocks allocated as the request grows, like pages in an operating system. That is Part 7; for now it explains why the engine choice in Part 5 matters so much.'))
 
 sec('score', 'The scoreboard',
-SCORE({'GPU': 'H100 (assumed)', 'Requests at once': '55 fit; 28 needed', 'First token': '~0.2 s ideal + queue', 'Tokens/s per user': '~48 at full batch', '$ per M tokens': '~$0.26 ideal 🔶'},
-      'On paper one H100 carries Corvane\'s whole peak with room to spare, at about $0.26 per million output tokens if fully busy at an assumed $2.50 an hour. Paper is the problem: Part 5 starts a real engine and replaces ideal numbers with published measurements.')
+SCORE({'GPU': 'H100 (assumed)', 'Requests at once': '55 fit', 'First token': '~0.2 s ideal + queue', 'Tokens/s per user': '~48 at full batch', '$ per M tokens': '~$0.26 ideal 🔶'},
+      'About $0.26 per million output tokens if the H100 is kept fully busy at an assumed $2.50 an hour. <b>Correction (9 Dec 2026):</b> an earlier version said one H100 carries Corvane\'s whole peak. It does not: at a full batch each request runs at ~48 tokens/s, so a 500-token answer takes ~10 s and about 80 requests are in flight at peak, more than the 55 that fit. Part 6 simulates how much one GPU really carries.')
 + REAL('see the cache vLLM reserves', '''vllm serve Qwen/Qwen3-8B --max-model-len 8192 --gpu-memory-utilization 0.9
 # the start-up log reports the KV cache size it allocated and the maximum concurrency
 # for requests of --max-model-len tokens; compare it with the planner above''',
