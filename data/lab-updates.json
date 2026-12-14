@@ -2,7 +2,7 @@
   "about": "Frontier lab announcements, newest first. Curated by hand: every item links to its source. Dates are release/announcement dates; 'YYYY-MM' means only the month is confirmed. Benchmark and pricing facts are as announced by the lab.",
   "range": [
     "2021-10-01",
-    "2026-12-01"
+    "2026-12-14"
   ],
   "labs": [
     [
@@ -4353,6 +4353,167 @@
         "Space replaced Library 20 Nov 2026"
       ],
       "source": "https://openai.com/index/devday-2026-recap/",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261120-adversarial-distillation",
+      "date": "2026-11-20",
+      "lab": "openai",
+      "type": "research",
+      "title": "Combatting adversarial distillation",
+      "summary": "How OpenAI detects and disrupts unauthorised training on its models’ outputs, which could reproduce capabilities without the original safeguards.",
+      "facts": [],
+      "source": "https://openai.com/index/combatting-adversarial-distillation",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261201-managed-agents-bedrock",
+      "date": "2026-12-01",
+      "lab": "anthropic",
+      "type": "product",
+      "title": "Claude Managed Agents on Amazon Bedrock (beta)",
+      "summary": "Claude Managed Agents launched in beta on Amazon Bedrock: AWS operates it and bills usage, with access controlled by AWS IAM.",
+      "facts": [],
+      "source": "https://docs.anthropic.com/en/release-notes/overview",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261201-aws-reinvent",
+      "date": "2026-12-01",
+      "lab": "openai",
+      "type": "company",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "Cyber models on Amazon Bedrock, credits and joint engineering support; Amazon Bedrock Managed Agents for OpenAI in public preview.",
+      "facts": [],
+      "source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "flagship": false
+    },
+    {
+      "id": "mistral-20261202-glm-5-4-on-mistral-cloud",
+      "date": "2026-12-02",
+      "lab": "mistral",
+      "type": "product",
+      "title": "GLM-5.4 on Mistral Cloud",
+      "summary": "Mistral Cloud offers Z.ai’s GLM-5.4 on launch day: coding and agentic model with image input and a 1M-token context.",
+      "facts": [],
+      "source": "https://mistral.ai/news",
+      "flagship": false
+    },
+    {
+      "id": "google-20261203-mid-conversation-instructions",
+      "date": "2026-12-03",
+      "lab": "google",
+      "type": "api",
+      "title": "Mid-conversation instructions in the Gemini API",
+      "summary": "Developers can update a model’s instructions part-way through a conversation in the Gemini API.",
+      "facts": [],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "flagship": false
+    },
+    {
+      "id": "qwen-20261203-qwen4-35b-a3b",
+      "date": "2026-12-03",
+      "lab": "qwen",
+      "type": "model",
+      "title": "Qwen4-35B-A3B (open weights)",
+      "summary": "First open-weight Qwen4 model: 35B parameters with 3B active, hybrid linear and sparse attention, native 1M-token context, Apache 2.0.",
+      "facts": [
+        "Artificial Analysis Intelligence Index: 25 (xhigh)"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261205-cryptography-statement",
+      "date": "2026-12-05",
+      "lab": "openai",
+      "type": "research",
+      "title": "Joint statement with Anthropic on weaknesses in cryptography",
+      "summary": "While testing unreleased models, OpenAI and Anthropic separately found weaknesses in some internet cryptography (not in NIST’s post-quantum standards), reported them to the US government and back a faster move to post-quantum cryptography.",
+      "facts": [],
+      "source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261205-cryptography-statement",
+      "date": "2026-12-05",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Joint statement with OpenAI on weaknesses in cryptography",
+      "summary": "Same joint statement, published by both labs: model testing surfaced weaknesses in some cryptography protecting the internet, reported to the US government; the labs support speeding up post-quantum migration.",
+      "facts": [],
+      "source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "flagship": false
+    },
+    {
+      "id": "google-20261208-nano-banana-3",
+      "date": "2026-12-08",
+      "lab": "google",
+      "type": "model",
+      "title": "Nano Banana 3",
+      "summary": "Google calls it its best and most precise image model yet: better instruction following, character consistency and real-world knowledge, transparent backgrounds; rolling out globally in Search.",
+      "facts": [],
+      "source": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "flagship": true
+    },
+    {
+      "id": "openai-20261209-violence-interventions",
+      "date": "2026-12-09",
+      "lab": "openai",
+      "type": "research",
+      "title": "Earlier interventions against violence-related harm in ChatGPT",
+      "summary": "With Moonshot, OpenAI described earlier interventions in ChatGPT when conversations raise violence concerns, including in-chat warnings, ending some conversations and, in limited cases, temporary account pauses.",
+      "facts": [],
+      "source": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "flagship": false
+    },
+    {
+      "id": "google-20261210-gemini-4-live",
+      "date": "2026-12-10",
+      "lab": "google",
+      "type": "product",
+      "title": "Search Live gets visual answers with Gemini 4 Live",
+      "summary": "A new Gemini 4 Live model lets Search Live show glanceable on-screen visuals and links alongside the voice conversation.",
+      "facts": [],
+      "source": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261210-risk-report-update",
+      "date": "2026-12-10",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Risk Report update: misalignment and AI R&D",
+      "summary": "Anthropic updated two assessments from its August Risk Report in light of its newest internal models: catastrophic risk from misalignment is still “low” but has risen since August, when it was judged “very low”.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/risk-report-updates",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261211-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "lab": "openai",
+      "type": "model",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI’s new flagship for coding, visual design and professional work, in ChatGPT and the API; usage limits for Plus, Pro and Business raised 3× over GPT-6.2 Astra and API serving speeds up 25% (OpenAI’s figures).",
+      "facts": [
+        "Terminal-Bench 4.1 leaderboard: 68.2% with Codex, max effort",
+        "Artificial Analysis Intelligence Index: 64"
+      ],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "flagship": true
+    },
+    {
+      "id": "deepseek-20261214-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "lab": "deepseek",
+      "type": "model",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "summary": "Update to V4.1 Flash focused on long-horizon agent tasks and computer use, with parallel tool calls; live on web, app and API at unchanged prices, weights on Hugging Face under MIT.",
+      "facts": [
+        "DeepSeek-reported: Terminal-Bench 4.1 61.1, OSWorld 2.1 83.3 (Claude Code harness)"
+      ],
+      "source": "https://api-docs.deepseek.com/updates",
       "flagship": false
     }
   ]

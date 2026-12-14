@@ -45,6 +45,7 @@
           "page": "rsi-evolution",
           "line": "Recursive self-improvement research by autonomy level (L1–L5) and what gets rewritten.",
           "data": "data/rsi-papers.json",
+          "extra_data": ["data/rsi-supplement.json"],
           "shot": "rsi-evolution.webp"
         }
       ]

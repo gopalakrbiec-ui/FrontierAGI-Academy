@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-27",
+  "updated": "2026-12-14",
   "groups": [
     [
       "phys",
@@ -3748,6 +3748,58 @@
       "src": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
       "sec": 1,
       "art": "google-tpu-fleet"
+    },
+    {
+      "id": "inf-238",
+      "date": "2026-12",
+      "lane": "inf",
+      "title": "Hybrid linear + sparse attention with a 1M-token native context (Qwen4)",
+      "org": "Qwen",
+      "type": "o",
+      "open": 1,
+      "fam": "",
+      "flag": 0,
+      "sum": "The first open Qwen4 model mixes linear and sparse attention layers; Qwen says this sharply cuts the KV-cache footprint and speeds long-sequence inference, giving a native 1,048,576-token context in a 35B-total, 3B-active MoE (Apache 2.0).",
+      "src": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "agent-239",
+      "date": "2026-12",
+      "lane": "agent",
+      "title": "Mid-conversation instructions in the Gemini API",
+      "org": "Google",
+      "type": "p",
+      "open": 0,
+      "fam": "",
+      "flag": 0,
+      "sum": "Developers can change a model’s instructions part-way through a conversation instead of restarting it, useful for long-running agents whose task changes.",
+      "src": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "agent-240",
+      "date": "2026-12",
+      "lane": "agent",
+      "title": "Per-tool permission policies for managed agents",
+      "org": "Anthropic",
+      "type": "p",
+      "open": 0,
+      "fam": "",
+      "flag": 0,
+      "sum": "Claude Managed Agents can mark each custom tool “auto” (the server checks each call) or “always_ask” (a person approves each call), with the decision returned in API responses. (Claude helps write this site.)",
+      "src": "https://docs.anthropic.com/en/release-notes/overview"
+    },
+    {
+      "id": "asic-241",
+      "date": "2026-12",
+      "lane": "asic",
+      "title": "Open model trained across NVIDIA and Huawei Ascend 950DT GPUs",
+      "org": "DeepSeek",
+      "type": "o",
+      "open": 1,
+      "fam": "",
+      "flag": 0,
+      "sum": "DeepSeek says V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT hardware; the 14 Dec update (open weights, MIT) is live on its web, app and API.",
+      "src": "https://api-docs.deepseek.com/updates"
     }
   ],
   "enables": [

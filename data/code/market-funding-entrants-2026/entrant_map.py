@@ -7,6 +7,8 @@ Standard library only.
 """
 import json, os
 d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "ai-entrants-2026.json")))
+CUTOFF = "2026-11"  # this article is a November 2026 snapshot; later entrants belong to the next issue
+d["items"] = [x for x in d["items"] if str(x["date"]) <= CUTOFF]
 by = {}
 for x in d["items"]: by.setdefault(x["layer"], []).append(x)
 print(f"{'layer':11} {'companies':>9} {'avg lab overlap':>15}  examples")

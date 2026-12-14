@@ -166,6 +166,38 @@
       "stage": "Late stage",
       "theme": "inference",
       "src": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/"
+    },
+    {
+      "name": "Cognition",
+      "when": "2026-Q4",
+      "amt": 3,
+      "stage": "late-stage, $78B valuation (Reuters via secondary ⚠️)",
+      "theme": "coding agents",
+      "src": "https://theaiinsider.tech/2026/12/07/cognition-raises-more-than-3b-at-78b-valuation-to-build-teams-of-ai-coding-agents/"
+    },
+    {
+      "name": "Brain Co.",
+      "when": "2026-Q4",
+      "amt": 0.15,
+      "stage": "Series B, $1B valuation (reported)",
+      "theme": "vertical agents",
+      "src": "https://app.dealroom.co/news/note/brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents"
+    },
+    {
+      "name": "Viktor",
+      "when": "2026-Q4",
+      "amt": 0.1,
+      "stage": "Series B, $2B valuation (reported; lead investor unconfirmed ⚠️)",
+      "theme": "applications",
+      "src": "https://theaiinsider.tech/2026/12/14/viktor-secures-100m-series-b-at-2b-valuation-for-workplace-ai-agents/"
+    },
+    {
+      "name": "DatologyAI",
+      "when": "2026-Q4",
+      "amt": 0.1,
+      "stage": "Series B, ~$1B valuation (reported ⚠️)",
+      "theme": "data & AI platform",
+      "src": "https://theaiinsider.tech/2026/12/14/the-ai-insider-funding-pulse-6/"
     }
   ]
 }

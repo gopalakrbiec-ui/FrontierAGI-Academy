@@ -6018,6 +6018,107 @@
       "st": "ga",
       "full": "MAI Code 2 and MAI Code 2 Flash",
       "sec": 1
+    },
+    {
+      "id": "google-20261201-medgemma-2",
+      "date": "2026-12-01",
+      "lab": "google",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gemma",
+      "name": "MedGemma 2",
+      "full": "MedGemma 2 (26B-A4B and E4B): open health models under the Health AI Developer Foundations terms; date is the Hugging Face upload",
+      "src": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "flag": 0,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "qwen-20261203-qwen4-35b-a3b",
+      "ref": "qwen-20261203-qwen4-35b-a3b",
+      "date": "2026-12-03",
+      "lab": "qwen",
+      "mod": [
+        "llm"
+      ],
+      "fam": "qwen",
+      "name": "Qwen4-35B-A3B",
+      "full": "Qwen4-35B-A3B: open-weight MoE (35B total, 3B active, plus n-gram embeddings), native 1M-token context, Apache 2.0",
+      "src": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "flag": 0,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "google-20261208-nano-banana-3",
+      "ref": "google-20261208-nano-banana-3",
+      "date": "2026-12-08",
+      "lab": "google",
+      "mod": [
+        "image"
+      ],
+      "fam": "nanobanana",
+      "name": "Nano Banana 3",
+      "full": "Nano Banana 3: Google’s newest image generation and editing model, rolling out globally in Search, with transparent backgrounds",
+      "src": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "google-20261210-gemini-4-live",
+      "ref": "google-20261210-gemini-4-live",
+      "date": "2026-12-10",
+      "lab": "google",
+      "mod": [
+        "speech"
+      ],
+      "fam": "geminilive",
+      "name": "Gemini 4 Live",
+      "full": "Gemini 4 Live: voice model behind Search Live’s new on-screen visual responses (date is Google’s 10 Dec post; the model may have launched earlier)",
+      "src": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "openai-20261211-gpt-6-3-astra",
+      "ref": "openai-20261211-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "lab": "openai",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gpt",
+      "name": "GPT-6.3 Astra",
+      "full": "GPT-6.3 Astra: new OpenAI flagship for coding, visual design and professional work; in ChatGPT and the API (benchmark claims are OpenAI’s)",
+      "src": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "deepseek-20261214-v4-1-flash-1214",
+      "ref": "deepseek-20261214-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "lab": "deepseek",
+      "mod": [
+        "llm"
+      ],
+      "fam": "deepseek",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "full": "DeepSeek-V4.1-Flash-1214: updated V4.1 Flash for long-horizon agent work and computer use; weights on Hugging Face (MIT); scores are DeepSeek’s",
+      "src": "https://api-docs.deepseek.com/updates",
+      "flag": 0,
+      "open": 1,
+      "st": "ga",
+      "sec": 0
     }
   ]
 }

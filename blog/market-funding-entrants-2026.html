@@ -751,6 +751,8 @@ Standard library only.
 &quot;&quot;&quot;
 import json, os
 d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), &quot;..&quot;, &quot;..&quot;, &quot;ai-entrants-2026.json&quot;)))
+CUTOFF = &quot;2026-11&quot;  # this article is a November 2026 snapshot; later entrants belong to the next issue
+d[&quot;items&quot;] = [x for x in d[&quot;items&quot;] if str(x[&quot;date&quot;]) &lt;= CUTOFF]
 by = {}
 for x in d[&quot;items&quot;]: by.setdefault(x[&quot;layer&quot;], []).append(x)
 print(f&quot;{&#x27;layer&#x27;:11} {&#x27;companies&#x27;:&gt;9} {&#x27;avg lab overlap&#x27;:&gt;15}  examples&quot;)

@@ -963,15 +963,16 @@ MAP_DATES = ROOT / "data/map-updated.json"
 
 
 def map_list():
-    """[(page path, data path or None)] from data/readme-maps.json."""
+    """[(page path, data path or None, [extra data paths])] from data/readme-maps.json."""
     d = json.loads((ROOT / "data/readme-maps.json").read_text(encoding="utf-8"))
     out = []
     for _, maps in d["groups"]:
         for m in maps:
             page = next((x for x in (f"pages/{m['page']}.html", f"blog/{m['page']}.html") if (ROOT / x).exists()), None)
             data = m.get("data") if m.get("data") and (ROOT / m["data"]).is_file() else None
+            extra = [x for x in m.get("extra_data", []) if (ROOT / x).is_file()]  # more data files the map reads (freshness only)
             if page and page not in [o[0] for o in out]:
-                out.append((page, data))
+                out.append((page, data, extra))
     return out
 
 
@@ -1043,12 +1044,15 @@ def main():
     outputs[ROOT / "blog/idea-graph.json"], graph_problems = render_idea_graph()
     reg = json.loads(MAP_DATES.read_text(encoding="utf-8")) if MAP_DATES.exists() else {"about": "", "maps": {}}
     reg["about"] = "Last-updated date per interactive map (shown as the tag in its top-right corner). Maintained by scripts/build.py: the date changes only when the map's own content or its data file changes."
-    for page, data in map_list():
+    for page, data, extra in map_list():
         f = ROOT / page
         if f not in outputs:
             continue
         dp = ROOT / data if data else None
         dbytes = (outputs[dp].encode("utf-8") if dp in outputs else dp.read_bytes()) if dp else None
+        for x in extra:  # appended only when listed, so other maps keep their fingerprints
+            xp = ROOT / x
+            dbytes = (dbytes or b"") + b"\0" + (outputs[xp].encode("utf-8") if xp in outputs else xp.read_bytes())
         fp = map_fingerprint(outputs[f], dbytes)
         rec = reg["maps"].get(page)
         if not rec or rec["hash"] != fp:
