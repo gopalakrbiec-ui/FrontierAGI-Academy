@@ -193,7 +193,11 @@
         "srv-05-first-server",
         "srv-06-batching",
         "srv-07-paged-prefix",
-        "srv-08-cheaper"
+        "srv-08-cheaper",
+        "srv-09-many-gpus",
+        "srv-10-cluster",
+        "srv-11-production",
+        "srv-12-capstone"
       ]
     },
     {

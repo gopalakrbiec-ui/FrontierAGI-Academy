@@ -1,6 +1,70 @@
 {
   "posts": [
     {
+      "slug": "srv-12-capstone",
+      "title": "Serving One Model, Part 12: Capstone: The Whole Design on One Page",
+      "excerpt": "The whole series on one page: how the scoreboard moved, every hypothetical decision and what would reverse it, Corvane's final design and ten questions.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-14",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🎓",
+      "featured": false
+    },
+    {
+      "slug": "srv-11-production",
+      "title": "Serving One Model, Part 11: Production: Service Levels, Security, Host or Buy",
+      "excerpt": "Service levels, dashboards, failure handling and security for a self-hosted model, then the host-or-buy question as a break-even price per million tokens, with the go-live deck.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-14",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🏁",
+      "featured": false
+    },
+    {
+      "slug": "srv-10-cluster",
+      "title": "Serving One Model, Part 10: The Cluster: Routing, Prefill/Decode Split, Autoscaling",
+      "excerpt": "Several replicas: why round-robin throws away the KV cache, prefix-aware routing, splitting prefill from decode (DistServe, Splitwise), and autoscaling against minutes-long start-up.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-14",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🌐",
+      "featured": false
+    },
+    {
+      "slug": "srv-09-many-gpus",
+      "title": "Serving One Model, Part 9: A Bigger Model on Several GPUs",
+      "excerpt": "Qwen3-32B and the 235B mixture-of-experts model: how many GPUs, tensor vs pipeline vs expert parallelism, why fast links matter, and why 22B active still means 470 GB of weights.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-14",
+      "readTime": "6 min",
+      "tags": [
+        "Inference",
+        "Serving",
+        "GPUs"
+      ],
+      "emoji": "🧩",
+      "featured": false
+    },
+    {
       "slug": "srv-08-cheaper",
       "title": "Serving One Model, Part 8: Cheaper: Quantisation and Speculative Decoding",
       "excerpt": "FP8 and 4-bit numbers, an 8-bit KV cache and speculative decoding: what each saves on paper, when speculation stops helping, and why nothing ships before a quality test.",

@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**472 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-09
+**476 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-14
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -380,8 +380,8 @@ The AI factory's machine-learning software, component by component: the map → 
 
 #### 🛰️ Serving One Model, Step by Step: Inference Engineering on One Example
 
-One made-up insurer serves one open model (Qwen3-8B) on its own GPUs, from a single request to a production cluster. Every part adds one problem and one fix, with a runnable script, an interactive calculator, a "predict first" check and a running scoreboard of speed and cost. Parts 0–8 are out: the physics, then a real engine, batching, PagedAttention and prefix caching, quantisation and speculative decoding; many GPUs, clusters and production follow.  
-<sub>9 articles</sub>
+One made-up insurer serves one open model (Qwen3-8B) on its own GPUs, from a single request to a production cluster. Every part adds one problem and one fix, with a runnable script, an interactive calculator, a "predict first" check and a running scoreboard of speed and cost. Complete in 13 parts: the physics, a real engine, batching, PagedAttention and prefix caching, quantisation and speculative decoding, many GPUs, the cluster, production and a capstone.  
+<sub>13 articles</sub>
 
 🆕 *Newest series.*
 
@@ -396,6 +396,10 @@ One made-up insurer serves one open model (Qwen3-8B) on its own GPUs, from a sin
 | 7 | 🚦 [Serving One Model, Part 6: Batching and the Scheduler](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-06-batching.html) | 6 min |
 | 8 | 🧱 [Serving One Model, Part 7: PagedAttention and Prefix Caching](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-07-paged-prefix.html) | 6 min |
 | 9 | ✂️ [Serving One Model, Part 8: Cheaper: Quantisation and Speculative Decoding](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-08-cheaper.html) | 6 min |
+| 10 | 🧩 [Serving One Model, Part 9: A Bigger Model on Several GPUs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-09-many-gpus.html) | 6 min |
+| 11 | 🌐 [Serving One Model, Part 10: The Cluster: Routing, Prefill/Decode Split, Autoscaling](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-10-cluster.html) | 6 min |
+| 12 | 🏁 [Serving One Model, Part 11: Production: Service Levels, Security, Host or Buy](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-11-production.html) | 6 min |
+| 13 | 🎓 [Serving One Model, Part 12: Capstone: The Whole Design on One Page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-12-capstone.html) | 6 min |
 
 #### 🗃️ Inside the Data Layer: How AI Factories Collect, Clean and Feed Data
 

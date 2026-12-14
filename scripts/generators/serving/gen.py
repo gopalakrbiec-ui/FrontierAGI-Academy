@@ -17,7 +17,7 @@ PARTS = [  # (slug, title after "Serving One Model, Part N: ", emoji, built?)
  ('srv-10-cluster', 'The Cluster: Routing, Prefill/Decode Split, Autoscaling', '🌐'),
  ('srv-11-production', 'Production: Service Levels, Security, Host or Buy', '🏁'),
  ('srv-12-capstone', 'Capstone: The Whole Design on One Page', '🎓')]
-BUILT = 9
+BUILT = 13
 exec(open(R + 'scripts/generators/north-star/decks.py').read())
 n = int(sys.argv[1]); SLUG, SHORT, EMO = PARTS[n]
 TITLE = f'Serving One Model, Part {n}: {SHORT}'
