@@ -698,6 +698,39 @@
 .st .mini{font-size:.9rem}
 .runit summary{cursor:pointer;font-weight:800;font-size:1.05rem;color:#0f172a}
 </style><style>
+.dk{margin:22px 0 26px;border:1px solid #d0d7de;border-radius:14px;background:#f8fafc;padding:10px 10px 8px}
+.dk-cap{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;padding:2px 6px 8px;font-size:.88rem;color:#475569}
+.dk-cap b{color:#0f172a;font-size:.98rem}.dk-cap .who{font-family:ui-monospace,monospace;font-size:.78rem;background:#eef2ff;color:#3730a3;border-radius:6px;padding:2px 8px}
+.dk-stage{position:relative;aspect-ratio:16/9;background:#fff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;box-shadow:0 6px 20px rgba(15,23,42,.08)}
+.dk-s{position:absolute;inset:0;display:none;flex-direction:column;padding:4.2% 5% 7%;box-sizing:border-box;font-size:clamp(9px,1.55vw,17px);color:#0f172a}
+.dk-s.on{display:flex;animation:dkin .35s ease-out}
+@keyframes dkin{from{opacity:0;transform:translateX(12px)}}
+.dk-s h4{margin:0 0 .7em;font:800 1.55em/1.15 Inter,system-ui,sans-serif;color:#0f172a;border-left:.25em solid var(--dc,#1d4ed8);padding-left:.5em}
+.dk-s.title{justify-content:center;background:linear-gradient(135deg,#eff6ff,#fff 60%)}.dk-s.title h4{font-size:2.3em;border:0;padding:0}
+.dk-s.title p{font-size:1.15em;color:#475569;margin:.3em 0 0}
+.dk-s ul{margin:0;padding-left:1.2em;line-height:1.45}.dk-s li{margin:.25em 0}
+.dk-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:.8em;margin-top:.4em}
+.dk-kpi div{background:#f1f5f9;border-radius:.6em;padding:.7em .8em}.dk-kpi b{display:block;font:800 1.9em/1.05 Inter,system-ui;color:var(--dc,#1d4ed8)}.dk-kpi span{font-size:.85em;color:#334155}
+.dk-s table{border-collapse:collapse;width:100%;font-size:.86em}.dk-s th{background:#f1f5f9;text-align:left}.dk-s th,.dk-s td{border-bottom:1px solid #e2e8f0;padding:.32em .5em;vertical-align:top}
+.dk-bar{display:grid;grid-template-columns:34% 1fr;gap:.25em .7em;align-items:center;font-size:.9em}.dk-bar i{display:block;height:1.1em;border-radius:.3em;background:var(--dc,#1d4ed8)}
+.dk-bar em{font-style:normal;font-size:.85em;color:#475569;margin-left:.4em}
+.dk-two{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}.dk-two h5{margin:0 0 .3em;font-size:1em}
+.dk-q{font:600 1.35em/1.35 Inter,system-ui;color:#1e293b;margin:auto 0}.dk-q small{display:block;font-size:.65em;color:#64748b;margin-top:.6em}
+.dk-tag{position:absolute;right:4%;top:3.5%;font-size:.72em;background:#fffbeb;color:#92400e;border:1px solid #fcd34d;border-radius:.4em;padding:.15em .5em;max-width:40%}
+.dk-foot{position:absolute;left:5%;right:5%;bottom:2.6%;display:flex;justify-content:space-between;font-size:.62em;color:#94a3b8;border-top:1px solid #e2e8f0;padding-top:.4em}
+.dk-ctl{display:flex;align-items:center;gap:8px;padding:8px 4px 2px;flex-wrap:wrap}
+.dk-ctl button{border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:5px 12px;font:700 .85rem system-ui;cursor:pointer}
+.dk-ctl button:hover{background:#e2e8f0}.dk-n{font:600 .82rem ui-monospace,monospace;color:#475569;min-width:52px;text-align:center}
+.dk-dots{display:flex;gap:4px;margin-left:4px}.dk-dots i{width:7px;height:7px;border-radius:50%;background:#cbd5e1}.dk-dots i.on{background:#1d4ed8}
+.dk-sp{margin-left:auto}
+.dk-notes{display:none;margin:8px 4px 2px;background:#fff;border:1px dashed #cbd5e1;border-radius:8px;padding:8px 12px;font-size:.92rem;color:#334155}
+.dk.notes .dk-notes{display:block}
+.dk:fullscreen{background:#0f172a;display:flex;flex-direction:column;justify-content:center;padding:2vh 3vw}.dk:fullscreen .dk-cap,.dk:fullscreen .dk-notes{color:#e2e8f0}
+.dk:fullscreen .dk-stage{max-height:86vh;margin:0 auto;width:min(100%,153vh)}.dk:fullscreen .dk-s{font-size:min(2.1vw,3.6vh)}
+@media (max-width:600px){.dk-two{grid-template-columns:1fr}.dk-sp{margin-left:0}.dk-stage{aspect-ratio:auto;min-height:240px}.dk-s{position:relative;inset:auto;font-size:13px;padding:16px 14px 40px}.dk-s.title{min-height:240px}.dk-kpi{grid-template-columns:1fr 1fr}.dk-bar{grid-template-columns:30% 1fr}}
+.dk-bar em{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.dk-s.on{animation:none}}
+</style><style>
 /* North Star Engagements: light code theme "A · Jupyter light" (owner's choice, 3 Dec 2026) */
 main .mo-code{background:#f6f8fa;border:1px solid #d0d7de}
 main .mo-code .h{background:#eef1f4;color:#57606a;border-bottom:1px solid #d0d7de}
@@ -996,10 +1029,10 @@ Decision log:      &lt;link&gt;</pre></div>
 <h2 id="sources" class="wr-sec">15. Sources</h2>
 <ul class="mo-pts"><li>This method is our synthesis. Related articles on this site: <a href="fde-engagement.html">Inside an FDE engagement</a>, <a href="ent-agents-consulting.html">Is there room for AI consulting?</a>, <a href="agentic-blueprint-compared.html">Production agent blueprints compared</a>, <a href="eval-agent-gates.html">Eval your own agent: gates</a>.</li><li>Script: <code>data/code/ns-method/north_star_canvas.py</code> (made-up example inputs).</li><li>Diagram: <code>assets/diagrams/north-star/1-method.svg</code>, generated by <code>scripts/diagrams/diagrams_north_star.py</code>.</li></ul>
 
-<div class="wr-box sf-ser"><b class="l">🧭 North Star Engagements · each part has a Decide article and a Build-it lab</b><ol><li class="here"><span>🧭 Part 0</span> <b>The Method — From Every Idea to One Funded Agent</b></li><li><span>🧪 Part 0b · Build</span> <a href="ns-method-lab.html">The Lab Kit — An Agent You Can Run, Cell by Cell</a></li><li><span>🏦 Part 1</span> <a href="ns-banking.html">Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth</a></li><li><span>🧪 Part 1b · Build</span> <a href="ns-banking-lab.html">Banking, Build It — The AML Case-File Agent in a Runnable Notebook</a></li></ol><p>Coming next, one pair each: insurance, healthcare, pharma, manufacturing, retail, logistics, energy, telecom, public sector; then finance, legal, procurement, sales, customer service, IT, HR and marketing.</p><p>Related: <a href="fde-engagement.html">inside an FDE engagement</a> · <a href="agentic-blueprint-compared.html">production agent blueprints</a> · <a href="eval-agent-testset.html">eval your own agent</a> · <a href="agent-failures-playbook.html">agent failures</a> · <a href="capstone-build-one-agent.html">capstone: one agent, end to end</a>.</p></div>
+<div class="wr-box sf-ser"><b class="l">🧭 North Star Engagements · each part has a Decide article and a Build-it lab</b><ol><li class="here"><span>🧭 Part 0</span> <b>The Method — From Every Idea to One Funded Agent</b></li><li><span>🧪 Part 0b · Build</span> <a href="ns-method-lab.html">The Lab Kit — An Agent You Can Run, Cell by Cell</a></li><li><span>🏦 Part 1</span> <a href="ns-banking.html">Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth</a></li><li><span>🧪 Part 1b · Build</span> <a href="ns-banking-lab.html">Banking, Build It — The AML Case-File Agent in a Runnable Notebook</a></li><li><span>🛠️ Part 1c · Build</span> <a href="ns-banking-build.html">Banking, How It Is Built — The AML Alert Agent, Component by Component</a></li><li><span>🛡️ Part 2</span> <a href="ns-insurance.html">Insurance — 32 Agentic Ideas, Ranked, and a Submission Triage Agent in Depth</a></li><li><span>🛠️ Part 2b · Build</span> <a href="ns-insurance-build.html">Insurance, How It Is Built — The Submission Triage Agent, Component by Component</a></li></ol><p>Coming next, one pair each: insurance, healthcare, pharma, manufacturing, retail, logistics, energy, telecom, public sector; then finance, legal, procurement, sales, customer service, IT, HR and marketing.</p><p>Related: <a href="fde-engagement.html">inside an FDE engagement</a> · <a href="agentic-blueprint-compared.html">production agent blueprints</a> · <a href="eval-agent-testset.html">eval your own agent</a> · <a href="agent-failures-playbook.html">agent failures</a> · <a href="capstone-build-one-agent.html">capstone: one agent, end to end</a>.</p></div>
 <!-- SERIES:START (generated by scripts/build.py) -->
 <nav class="series-footer" aria-label="Series navigation">
-  <div class="series-footer-label">Part of <a href="../index.html#sec-northstar">North Star Engagements: Industry by Industry</a> · 1 of 6</div>
+  <div class="series-footer-label">Part of <a href="../index.html#sec-northstar">North Star Engagements: Industry by Industry</a> · 1 of 7</div>
   <div class="series-footer-links">
     <span class="series-prev is-empty"></span>
     <a class="series-next" href="ns-method-lab.html"><span>Next →</span><strong>North Star Engagements, Part 0b: The Lab Kit — An Agent You Can Run, Cell by Cell</strong></a>

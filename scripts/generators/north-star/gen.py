@@ -1,4 +1,4 @@
-# Builds one part of "North Star Engagements":  python3 scripts/generators/north-star/gen.py N   (N = 0, 1, ...)
+# Builds one part of "North Star Engagements":  python3 scripts/generators/north-star/gen.py <slug>  (or a legacy number 0-3)
 import html, re, subprocess, sys, os
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..') + '/'
 S = os.path.dirname(os.path.abspath(__file__)) + '/'
@@ -6,7 +6,12 @@ E = html.escape
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'series.py')).read())
 PARTS = [p for p in PARTS_ALL if p[4] in ('decide', 'howbuilt')]
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'decks.py')).read())
-n = int(sys.argv[1]); SLUG, TITLE, EMO, SHORT, KIND = PARTS[n]
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'trace.py')).read())
+FILES = {'ns-method': 'p0.py', 'ns-banking': 'p1.py', 'ns-insurance': 'p2.py', 'ns-insurance-build': 'p3.py', 'ns-banking-build': 'p1c.py',
+         'ns-healthcare': 'p4.py', 'ns-healthcare-build': 'p5.py'}
+_arg = sys.argv[1]  # a slug, or a legacy number (0 method, 1 banking, 2 insurance, 3 insurance-build)
+if _arg.isdigit(): _arg = ['ns-method', 'ns-banking', 'ns-insurance', 'ns-insurance-build'][int(_arg)]
+SLUG, TITLE, EMO, SHORT, KIND = next(p for p in PARTS if p[0] == _arg)
 T = open(R + 'blog/computer-use-labs.html').read()
 head = T[:T.index('<!-- NAV:END -->') + len('<!-- NAV:END -->')]
 head = re.sub(r'<title>.*?</title>', '<title>' + E(TITLE) + ' — FrontierAGI Academy</title>', head, 1)
@@ -44,7 +49,7 @@ SEC = []
 def sec(i, t, b): SEC.append((i, t, b))
 DISC = ('<b>Disclosure:</b> Claude, made by Anthropic, helps write this site. Some products named here are built with Anthropic, Google, Microsoft, Amazon or OpenAI models; '
         'Amazon and Google are Anthropic investors. We name vendors only where their own pages or reliable reporting show the product exists, and we do not recommend one over another.')
-exec(open(S + f'p{n}.py').read())
+exec(open(S + FILES[SLUG]).read())
 SEC.sort(key=lambda x: {'next': 1, 'sources': 2}.get(x[0], 0))
 SER = series_box(SLUG, E)
 nav = '<div class="wr-section-nav">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t, _ in SEC) + '</div>'

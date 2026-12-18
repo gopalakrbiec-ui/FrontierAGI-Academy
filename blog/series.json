@@ -474,6 +474,7 @@
         "ns-method-lab",
         "ns-banking",
         "ns-banking-lab",
+        "ns-banking-build",
         "ns-insurance",
         "ns-insurance-build"
       ]

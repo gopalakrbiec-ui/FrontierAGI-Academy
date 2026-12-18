@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "slug": "ns-banking-build",
+      "title": "North Star Engagements, Part 1c: Banking, How It Is Built — The AML Alert Agent, Component by Component",
+      "excerpt": "Harbourline's AML alert investigation agent explained without code: one alert followed hop by hop, data contracts, read-only tools, model choices, guardrails, model-risk validation and operations, with the architecture review and the ops handover as embedded decks.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-18",
+      "readTime": "12 min",
+      "tags": [
+        "Agents",
+        "Banking",
+        "Architecture"
+      ],
+      "emoji": "🛠️",
+      "featured": false
+    },
+    {
       "slug": "srv-12-capstone",
       "title": "Serving One Model, Part 12: Capstone: The Whole Design on One Page",
       "excerpt": "The whole series on one page: how the scoreboard moved, every hypothetical decision and what would reverse it, Corvane's final design and ten questions.",
@@ -451,7 +467,7 @@
     {
       "slug": "ns-banking",
       "title": "North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth",
-      "excerpt": "Every agentic idea across a bank's value chain, scored and re-ranked under three buyer profiles, then the winner, an AML alert investigation agent, taken from today's queue to a business case, an architecture on the bank's cloud and a 90-day plan, with every made-up decision flagged.",
+      "excerpt": "Every agentic idea across a bank's value chain, scored and re-ranked under three buyer profiles, then the winner, an AML alert investigation agent, taken from today's queue to a business case, an architecture on the bank's cloud and a 90-day plan, with every made-up decision flagged, with every decision meeting shown as the slide deck its presenter would use.",
       "author": "FrontierAGI Team",
       "authorInitials": "FL",
       "date": "2026-12-02",
