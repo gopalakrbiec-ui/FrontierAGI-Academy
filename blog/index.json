@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "slug": "ns-healthcare-build",
+      "title": "North Star Engagements, Part 3b: Healthcare, How It Is Built — The Prior Authorization Agent, Component by Component",
+      "excerpt": "Meridale's prior authorization agent explained without code: one request followed hop by hop, data contracts, criteria-scoped tools, model choices, minimum-necessary privacy controls, evaluation and operations, with the architecture review and the ops handover as embedded decks.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-18",
+      "readTime": "12 min",
+      "tags": [
+        "Agents",
+        "Healthcare",
+        "Architecture"
+      ],
+      "emoji": "🛠️",
+      "featured": false
+    },
+    {
+      "slug": "ns-healthcare",
+      "title": "North Star Engagements, Part 3: Healthcare — 32 Agentic Ideas, Ranked, and a Prior Authorization Agent in Depth",
+      "excerpt": "Every agentic idea across a health system, ranked under three buyer profiles; the winner, a prior authorization agent that does paperwork and never clinical judgement, taken to a funded pilot under HIPAA, FDA and CMS rules, with every decision meeting shown as a slide deck.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-18",
+      "readTime": "20 min",
+      "tags": [
+        "Agents",
+        "Healthcare",
+        "FDE"
+      ],
+      "emoji": "🏥",
+      "featured": false
+    },
+    {
       "slug": "ns-banking-build",
       "title": "North Star Engagements, Part 1c: Banking, How It Is Built — The AML Alert Agent, Component by Component",
       "excerpt": "Harbourline's AML alert investigation agent explained without code: one alert followed hop by hop, data contracts, read-only tools, model choices, guardrails, model-risk validation and operations, with the architecture review and the ops handover as embedded decks.",

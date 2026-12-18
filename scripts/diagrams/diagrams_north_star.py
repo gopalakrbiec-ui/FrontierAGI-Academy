@@ -215,4 +215,56 @@ s += box(960, 140, 220, 100, 'Guardrails', ['wrong declines ≤ today', 'extract
 s += note(30, 405, 'Values in data/code/ns-insurance/value_model.py; every input is a hypothetical range for a made-up insurer.', '#64748b', 11.5)
 save('ins-4-value-tree.svg', s)
 print('insurance diagrams written')
+
+# ---------- healthcare (Part 3) ----------
+rows = [('R1 Prior authorization agent', 86.8, '#7c3aed', '86.8'), ('R2 Denials and appeals', 82.4, '#0d9488', '82.4'), ('R4 Eligibility and benefits', 80.0, '#0d9488', '80.0'),
+        ('O4 Staff policy Q&A', 77.2, '#94a3b8', '77.2 (not agentic enough)'), ('A1 Referral and order intake', 77.2, '#2563eb', '77.2'), ('P1 Medication prior auth', 76.0, '#2563eb', '76.0'),
+        ('Q1 Registry abstraction', 76.0, '#2563eb', '76.0'), ('A4 No-show outreach', 75.6, '#2563eb', '75.6'), ('O3 IT service desk', 75.6, '#2563eb', '75.6'), ('D3 CDI query agent', 74.4, '#2563eb', '74.4')]
+hbars('hc-1-ranking.svg', 'Healthcare: the top 10 of 32 agentic ideas', 'Balanced weights, score 0–100. Scores are our judgement; clinical-decision ideas rank low on regulatory safety', rows, 100, '',
+      src='From data/code/ns-healthcare/rank_usecases.py.')
+
+W, H = 1200, 420
+s = head(W, H, 'How a prior authorization is handled today (typical flow)', 'Meridale Health volumes are hypothetical; the shape of the flow is how industry sources describe it') + ANIM
+B = [(20, 140, 180, 90, 'Order placed', ['imaging, surgery,', 'specialty drug'], '#334155'), (240, 140, 190, 90, 'Work queue', ['~20,000 a month 🔶', 'worked in order'], '#c2410c'),
+     (470, 140, 210, 90, 'Specialist assembles', ['notes, codes, forms', '~30 min each 🔶'], '#7c3aed'), (720, 70, 200, 70, 'Payer decides', ['72 h urgent / 7 days *'], '#2563eb'),
+     (720, 210, 200, 70, 'Pended or denied', ['missing documentation'], '#be123c'), (960, 70, 220, 70, 'Care scheduled', [], '#0f766e')]
+for i, b in enumerate(B): s += f'<g class="fd" style="animation-delay:{i*.1}s">' + box(*b[:4], b[4], b[5], b[6], fs=13.5) + '</g>'
+s += arr(200, 185, 238, 185) + arr(430, 185, 468, 185) + arr(680, 170, 718, 110) + arr(680, 200, 718, 245) + arr(920, 105, 958, 105) + arr(820, 280, 520, 232)
+s += note(20, 330, '* CMS-0057-F decision timeframes for impacted payers (Medicare Advantage, Medicaid, CHIP, marketplace plans); commercial plans vary.', '#0f172a', 12)
+s += note(20, 350, 'AMA physician survey ⚠️: about 37 prior authorizations per physician per week, 16.4 hours of physician and staff time. See the article for sources.', '#0f172a', 12)
+s += note(20, 400, 'Our drawing. The bottleneck is assembling and chasing paperwork before a payer even looks at the request.', '#64748b', 11.5)
+save('hc-2-today.svg', s)
+
+W, H = 1200, 600
+s = head(W, H, 'The prior authorization agent: reference architecture', 'Our design for the made-up health system. The agent assembles and checks; a specialist submits every request and clinicians own every clinical judgement') + ANIM
+s += band(20, 80, 250, 470, 'INPUTS (read-only)', '#334155') + band(300, 80, 560, 470, 'AGENT LAYER', '#7c3aed') + band(890, 80, 290, 470, 'PEOPLE & CONTROL', '#c2410c')
+src = ['Orders (EHR)', 'Clinical notes and results', 'Diagnosis + procedure codes', 'Coverage and eligibility', 'Payer criteria and forms', 'Prior requests and denials', 'Payer APIs / portals']
+for i, t in enumerate(src): s += box(36, 112 + i * 60, 218, 46, t, None, '#334155', fs=12.5)
+s += box(320, 112, 250, 70, 'Requirement check', ['is a PA needed for this payer?'], '#2563eb', fs=13)
+s += box(590, 112, 250, 70, 'Evidence finder', ['minimum necessary excerpts'], '#2563eb', fs=13)
+s += box(320, 212, 250, 90, 'Orchestrator', ['fixed plan per order type', '+ bounded follow-ups'], '#7c3aed', fs=13)
+s += box(590, 212, 250, 90, 'Completeness check', ['criteria vs evidence,', 'gaps listed'], '#0d9488', fs=13)
+s += box(320, 330, 520, 70, 'Packet + evidence links', ['every statement points at a record and line; nothing written that is not in the chart'], '#0f172a', fs=13)
+s += box(320, 425, 520, 90, 'Evals & monitoring', ['golden set of past requests with outcomes · completeness · faithfulness', 'denials by reason · PHI access audit · cost'], '#be123c', fs=13)
+s += box(910, 112, 250, 90, 'Specialist review', ['checks and submits', 'every packet'], '#c2410c', fs=13)
+s += box(910, 232, 250, 70, 'Clinician', ['adds missing notes'], '#c2410c', fs=13)
+s += box(910, 330, 250, 70, 'Status tracking', ['payer replies, follow-ups'], '#c2410c', fs=13)
+s += box(910, 425, 250, 90, 'Privacy & governance', ['HIPAA, BAA, access', 'review, AI inventory'], '#c2410c', fs=13)
+s += arr(254, 300, 318, 147) + arr(570, 147, 588, 147) + arr(445, 182, 445, 210) + arr(570, 257, 588, 257) + arr(840, 257, 908, 157) + arr(580, 302, 580, 328)
+s += arr(1035, 202, 1035, 230) + arr(1035, 302, 1035, 328)
+s += note(20, 585, 'Our design. Administrative support only: the agent never makes or changes a clinical decision, so it is designed to stay outside FDA device rules.', '#64748b', 11.5)
+save('hc-3-architecture.svg', s)
+
+W, H = 1200, 420
+s = head(W, H, 'Value tree: from the North Star to money', 'North Star = prior authorizations submitted complete within 1 business day of the order, with no rise in denials') + ANIM
+s += box(30, 170, 240, 90, 'North Star', ['complete on first submission,', 'within 1 business day'], '#7c3aed', fs=14)
+D = [('Assembly time', ['packet built by the agent'], 90), ('Completeness', ['gaps caught before submission'], 200), ('Tracking', ['payer replies chased daily'], 310)]
+for t, sub, y in D: s += box(340, y - 20, 260, 76, t, sub, '#2563eb', fs=13) + arr(270, 215, 338, y + 18)
+M = [('Specialist hours freed', ['× loaded cost = $'], 110), ('Fewer documentation denials', ['fewer write-offs 🔶'], 230), ('Care starts sooner', ['not counted in money'], 330)]
+for t, sub, y in M: s += box(680, y - 20, 250, 76, t, sub, '#0d9488', fs=13)
+s += arr(600, 108, 678, 128) + arr(600, 218, 678, 248) + arr(600, 328, 678, 330)
+s += box(960, 140, 220, 100, 'Guardrails', ['denial rate ≤ today', 'no PHI beyond minimum', 'a person submits each one'], '#be123c', fs=13)
+s += note(30, 405, 'Values in data/code/ns-healthcare/value_model.py; every input is a hypothetical range for a made-up health system.', '#64748b', 11.5)
+save('hc-4-value-tree.svg', s)
+print('healthcare diagrams written')
 print('north-star diagrams written')

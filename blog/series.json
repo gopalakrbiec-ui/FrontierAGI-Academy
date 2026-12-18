@@ -476,7 +476,9 @@
         "ns-banking-lab",
         "ns-banking-build",
         "ns-insurance",
-        "ns-insurance-build"
+        "ns-insurance-build",
+        "ns-healthcare",
+        "ns-healthcare-build"
       ]
     },
     {
