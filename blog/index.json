@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "slug": "ns-pharma-build",
+      "title": "North Star Engagements, Part 4b: Pharma, How It Is Built — The Adverse-Event Intake Agent, Component by Component",
+      "excerpt": "Halvorsen's adverse-event intake agent explained without code: one report followed hop by hop against the 15-day clock, data contracts, role-limited tools, dictionary-based coding, GxP validation and change control, with the architecture review and the ops handover as embedded decks.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-19",
+      "readTime": "12 min",
+      "tags": [
+        "Agents",
+        "Pharma",
+        "Architecture"
+      ],
+      "emoji": "🛠️",
+      "featured": false
+    },
+    {
+      "slug": "ns-pharma",
+      "title": "North Star Engagements, Part 4: Pharma — 32 Agentic Ideas, Ranked, and an Adverse-Event Intake Agent in Depth",
+      "excerpt": "Every agentic idea across a drug company, ranked under three buyer profiles; the winner, an adverse-event intake agent, does not pay for itself in staff time at mid-size volume, so the case becomes compliance with the 15-day reporting clock, delivered by configuring rather than building.",
+      "author": "FrontierAGI Team",
+      "authorInitials": "FL",
+      "date": "2026-12-19",
+      "readTime": "18 min",
+      "tags": [
+        "Agents",
+        "Pharma",
+        "FDE"
+      ],
+      "emoji": "💊",
+      "featured": false
+    },
+    {
       "slug": "ns-healthcare-build",
       "title": "North Star Engagements, Part 3b: Healthcare, How It Is Built — The Prior Authorization Agent, Component by Component",
       "excerpt": "Meridale's prior authorization agent explained without code: one request followed hop by hop, data contracts, criteria-scoped tools, model choices, minimum-necessary privacy controls, evaluation and operations, with the architecture review and the ops handover as embedded decks.",

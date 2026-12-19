@@ -478,7 +478,9 @@
         "ns-insurance",
         "ns-insurance-build",
         "ns-healthcare",
-        "ns-healthcare-build"
+        "ns-healthcare-build",
+        "ns-pharma",
+        "ns-pharma-build"
       ]
     },
     {

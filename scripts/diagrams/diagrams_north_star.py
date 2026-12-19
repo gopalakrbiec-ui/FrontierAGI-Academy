@@ -267,4 +267,56 @@ s += box(960, 140, 220, 100, 'Guardrails', ['denial rate ≤ today', 'no PHI bey
 s += note(30, 405, 'Values in data/code/ns-healthcare/value_model.py; every input is a hypothetical range for a made-up health system.', '#64748b', 11.5)
 save('hc-4-value-tree.svg', s)
 print('healthcare diagrams written')
+
+# ---------- pharma (Part 4) ----------
+rows = [('S1 Adverse-event case intake', 84.8, '#7c3aed', '84.8'), ('S2 Literature screening (AEs)', 82.4, '#0d9488', '82.4'), ('O1 Staff SOP Q&A', 77.2, '#94a3b8', '77.2 (not agentic enough)'),
+        ('D1 Literature + patent monitoring', 75.6, '#2563eb', '75.6'), ('O2 IT service desk', 75.6, '#2563eb', '75.6'), ('C6 Trial master file QC', 73.6, '#2563eb', '73.6'),
+        ('O3 Contract review', 73.6, '#2563eb', '73.6'), ('Y2 Serialization exceptions', 73.6, '#2563eb', '73.6'), ('C4 Clinical data queries', 73.2, '#2563eb', '73.2'), ('M1 Deviation investigation', 73.2, '#2563eb', '73.2')]
+hbars('ph-1-ranking.svg', 'Pharma: the top 10 of 32 agentic ideas', 'Balanced weights, score 0–100. Ideas replacing a responsible person\u2019s judgement (causality, signals, batch release) rank near the bottom', rows, 100, '',
+      src='From data/code/ns-pharma/rank_usecases.py.')
+
+W, H = 1200, 420
+s = head(W, H, 'How an adverse-event report is handled today (typical flow)', 'Halvorsen Pharma volumes are hypothetical; the 15-day clock is in FDA and EU rules') + ANIM
+B = [(20, 140, 180, 90, 'Report arrives', ['call centre, email,', 'literature, partners'], '#334155'), (240, 140, 190, 90, 'Intake queue', ['~5,000 a month 🔶', 'swells after spikes'], '#c2410c'),
+     (470, 140, 210, 90, 'Triage + data entry', ['four criteria, coding', '~50 min each 🔶'], '#7c3aed'), (720, 70, 200, 70, 'Medical review', ['safety physician'], '#2563eb'),
+     (720, 210, 200, 70, 'Wrongly rejected', ['found at weekly QC'], '#be123c'), (960, 70, 220, 70, 'Report to regulator', ['15 days if serious *'], '#0f766e')]
+for i, b in enumerate(B): s += f'<g class="fd" style="animation-delay:{i*.1}s">' + box(*b[:4], b[4], b[5], b[6], fs=13.5) + '</g>'
+s += arr(200, 185, 238, 185) + arr(430, 185, 468, 185) + arr(680, 170, 718, 110) + arr(680, 200, 718, 245) + arr(920, 105, 958, 105) + arr(820, 280, 520, 232)
+s += note(20, 330, '* US: serious and unexpected cases within 15 calendar days of first receipt (21 CFR 314.80). EU: serious within 15 days, non-serious within 90 (GVP Module VI).', '#0f172a', 12)
+s += note(20, 350, 'FDA\u2019s March 2026 warning letter to a drug company cited cases rejected because the reporter called them unrelated, and missing follow-up.', '#0f172a', 12)
+s += note(20, 400, 'Our drawing. Late reports come mostly from triage errors and backlogs after spikes, not from the regulator\u2019s side.', '#64748b', 11.5)
+save('ph-2-today.svg', s)
+
+W, H = 1200, 600
+s = head(W, H, 'The adverse-event case intake agent: reference architecture', 'Our design for the made-up drug company. The agent reads, checks and drafts; case processors and safety physicians decide and submit') + ANIM
+s += band(20, 80, 250, 470, 'INPUTS (read-only)', '#334155') + band(300, 80, 560, 470, 'AGENT LAYER', '#7c3aed') + band(890, 80, 290, 470, 'PEOPLE & CONTROL', '#c2410c')
+src = ['Safety mailbox + call notes', 'Partner and licensee reports', 'Literature screening hits', 'Safety database (existing cases)', 'Product labels (expectedness)', 'MedDRA dictionary', 'Case processing SOPs']
+for i, t in enumerate(src): s += box(36, 112 + i * 60, 218, 46, t, None, '#334155', fs=12.5)
+s += box(320, 112, 250, 70, 'Reader + extractor', ['patient, reporter, drug, event'], '#2563eb', fs=13)
+s += box(590, 112, 250, 70, 'Duplicate search', ['against existing cases'], '#2563eb', fs=13)
+s += box(320, 212, 250, 90, 'Orchestrator', ['fixed intake plan', '+ bounded follow-ups'], '#7c3aed', fs=13)
+s += box(590, 212, 250, 90, 'Checks + coding', ['four criteria, seriousness flags,', 'MedDRA term suggestions'], '#0d9488', fs=13)
+s += box(320, 330, 520, 70, 'Draft case + evidence', ['every field links to the source text; draft only, in the validated safety database'], '#0f172a', fs=13)
+s += box(320, 425, 520, 90, 'Evals & monitoring (validated)', ['golden set of past cases · extraction and coding accuracy · missed seriousness', 'audit trail (Part 11) · change control · cost'], '#be123c', fs=13)
+s += box(910, 112, 250, 90, 'Case processor', ['reviews every draft;', 'decides validity'], '#c2410c', fs=13)
+s += box(910, 232, 250, 70, 'Safety physician', ['causality, reportability'], '#c2410c', fs=13)
+s += box(910, 330, 250, 70, 'Submission', ['E2B(R3), by people'], '#c2410c', fs=13)
+s += box(910, 425, 250, 90, 'Quality + QPPV', ['validation, CAPA,', 'inspection readiness'], '#c2410c', fs=13)
+s += arr(254, 300, 318, 147) + arr(570, 147, 588, 147) + arr(445, 182, 445, 210) + arr(570, 257, 588, 257) + arr(840, 257, 908, 157) + arr(580, 302, 580, 328)
+s += arr(1035, 202, 1035, 230) + arr(1035, 302, 1035, 328)
+s += note(20, 585, 'Our design. The agent never assesses causality, decides reportability, rejects a case or submits; it runs as a validated computerised system.', '#64748b', 11.5)
+save('ph-3-architecture.svg', s)
+
+W, H = 1200, 420
+s = head(W, H, 'Value tree: from the North Star to money (and to compliance)', 'North Star = valid cases ready for medical review within 2 calendar days of receipt, with no late 15-day reports') + ANIM
+s += box(30, 170, 240, 90, 'North Star', ['ready for medical review', 'within 2 days of receipt'], '#7c3aed', fs=14)
+D = [('Intake time', ['reading + data entry by the agent'], 90), ('Seriousness first', ['serious cases jump the queue'], 200), ('Rule checks', ['no rejection without a person'], 310)]
+for t, sub, y in D: s += box(340, y - 20, 260, 76, t, sub, '#2563eb', fs=13) + arr(270, 215, 338, y + 18)
+M = [('Processing hours freed', ['× loaded cost = $'], 110), ('Fewer late reports', ['compliance, not counted in $'], 230), ('Fewer missed duplicates', ['data quality, not counted'], 330)]
+for t, sub, y in M: s += box(680, y - 20, 250, 76, t, sub, '#0d9488', fs=13)
+s += arr(600, 108, 678, 128) + arr(600, 218, 678, 248) + arr(600, 328, 678, 330)
+s += box(960, 140, 220, 100, 'Guardrails', ['zero late 15-day reports', 'no rejection by the agent', 'Part 11 audit trail'], '#be123c', fs=13)
+s += note(30, 405, 'Values in data/code/ns-pharma/value_model.py; every input is a hypothetical range for a made-up drug company.', '#64748b', 11.5)
+save('ph-4-value-tree.svg', s)
+print('pharma diagrams written')
 print('north-star diagrams written')

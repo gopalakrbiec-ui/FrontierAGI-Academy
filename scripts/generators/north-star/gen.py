@@ -8,7 +8,8 @@ PARTS = [p for p in PARTS_ALL if p[4] in ('decide', 'howbuilt')]
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'decks.py')).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'trace.py')).read())
 FILES = {'ns-method': 'p0.py', 'ns-banking': 'p1.py', 'ns-insurance': 'p2.py', 'ns-insurance-build': 'p3.py', 'ns-banking-build': 'p1c.py',
-         'ns-healthcare': 'p4.py', 'ns-healthcare-build': 'p5.py'}
+         'ns-healthcare': 'p4.py', 'ns-healthcare-build': 'p5.py',
+         'ns-pharma': 'p6.py', 'ns-pharma-build': 'p7.py'}
 _arg = sys.argv[1]  # a slug, or a legacy number (0 method, 1 banking, 2 insurance, 3 insurance-build)
 if _arg.isdigit(): _arg = ['ns-method', 'ns-banking', 'ns-insurance', 'ns-insurance-build'][int(_arg)]
 SLUG, TITLE, EMO, SHORT, KIND = next(p for p in PARTS if p[0] == _arg)

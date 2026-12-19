@@ -5,7 +5,7 @@
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
 <!-- STATS:START -->
-**479 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-18
+**481 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-19
 <!-- STATS:END -->
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
@@ -671,7 +671,7 @@ The role from the job posts up: 255 live postings at ten companies (who hires, p
 #### 07.13 North Star Engagements: Industry by Industry
 
 How an FDE, AI solution architect or consultant finds and solves agentic use cases for a client. Each part is a pair: a Decide article (every agentic idea in an industry or function, ranked in the open, then the winner taken to a business case, an architecture and a 90-day plan, with every made-up decision flagged) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
-<sub>9 articles</sub>
+<sub>11 articles</sub>
 
 🆕 *Newest series.*
 
@@ -686,6 +686,8 @@ How an FDE, AI solution architect or consultant finds and solves agentic use cas
 | 7 | 🛠️ [North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-insurance-build.html) | 14 min |
 | 8 | 🏥 [North Star Engagements, Part 3: Healthcare — 32 Agentic Ideas, Ranked, and a Prior Authorization Agent in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-healthcare.html) | 20 min |
 | 9 | 🛠️ [North Star Engagements, Part 3b: Healthcare, How It Is Built — The Prior Authorization Agent, Component by Component](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-healthcare-build.html) | 12 min |
+| 10 | 💊 [North Star Engagements, Part 4: Pharma — 32 Agentic Ideas, Ranked, and an Adverse-Event Intake Agent in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-pharma.html) | 18 min |
+| 11 | 🛠️ [North Star Engagements, Part 4b: Pharma, How It Is Built — The Adverse-Event Intake Agent, Component by Component](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-pharma-build.html) | 12 min |
 
 #### 📚 Agent Design, Paper by Paper
 
