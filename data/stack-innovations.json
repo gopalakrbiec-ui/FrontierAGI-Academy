@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-31",
   "groups": [
     [
       "phys",
@@ -3800,6 +3800,45 @@
       "flag": 0,
       "sum": "DeepSeek says V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT hardware; the 14 Dec update (open weights, MIT) is live on its web, app and API.",
       "src": "https://api-docs.deepseek.com/updates"
+    },
+    {
+      "id": "kern-242",
+      "date": "2026-12",
+      "lane": "kern",
+      "title": "Models write and tune kernels for unseen silicon",
+      "org": "OpenAI, Etched",
+      "type": "r",
+      "open": 0,
+      "fam": "",
+      "flag": 0,
+      "sum": "Given only documentation for Etched’s architecture, OpenAI models built a numerically accurate attention kernel and tuned it to 97% of roofline in 28 hours (OpenAI’s figures).",
+      "src": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "id": "agent-243",
+      "date": "2026-12",
+      "lane": "agent",
+      "title": "Model Hardware Standard extended with Arm",
+      "org": "Anthropic, HHMI Janelia, Arm",
+      "type": "s",
+      "open": 1,
+      "fam": "",
+      "flag": 0,
+      "sum": "A specification for AI agents to operate physical devices safely, from sensors to robots, now co-developed with Arm, which added networking features. (Claude helps write this site.)",
+      "src": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "id": "agent-244",
+      "date": "2026-12",
+      "lane": "agent",
+      "title": "Safety cases enforced before every research job",
+      "org": "OpenAI",
+      "type": "p",
+      "open": 0,
+      "fam": "",
+      "flag": 0,
+      "sum": "Every OpenAI research workload involving inference needs an approved safety case before it runs, enforced automatically by an internal system called Control Room.",
+      "src": "https://openai.com/index/openai-safety-cases-update"
     }
   ],
   "enables": [

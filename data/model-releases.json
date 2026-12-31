@@ -6119,6 +6119,174 @@
       "open": 1,
       "st": "ga",
       "sec": 0
+    },
+    {
+      "id": "anthropic-20261221-claude-opus-5-6",
+      "ref": "anthropic-20261221-claude-opus-5-6",
+      "date": "2026-12-21",
+      "lab": "anthropic",
+      "mod": [
+        "llm"
+      ],
+      "fam": "claude",
+      "name": "Claude Opus 5.6",
+      "full": "Claude Opus 5.6: for long-running agentic coding and knowledge work; $4 / $20 per million input / output tokens; on the Claude API and the major clouds",
+      "src": "https://docs.anthropic.com/en/release-notes/overview",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "anthropic-20261221-claude-sonnet-5-6",
+      "ref": "anthropic-20261221-claude-opus-5-6",
+      "date": "2026-12-21",
+      "lab": "anthropic",
+      "mod": [
+        "llm"
+      ],
+      "fam": "claude",
+      "name": "Claude Sonnet 5.6",
+      "full": "Claude Sonnet 5.6: for well-scoped coding, agent and enterprise work; $2 / $10 per million input / output tokens",
+      "src": "https://docs.anthropic.com/en/release-notes/overview",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "google-20261218-gemini-helium",
+      "ref": "google-20261218-gemini-helium",
+      "date": "2026-12-18",
+      "lab": "google",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gemini",
+      "name": "Gemini Helium",
+      "full": "Gemini Helium: fast, low-cost model building on Gemini Hydrogen; Google says it matches Hydrogen’s top intelligence score with over 40% fewer output tokens",
+      "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "google-20261216-gemini-titanium",
+      "ref": "google-20261216-gemini-titanium",
+      "date": "2026-12-16",
+      "lab": "google",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gemini",
+      "name": "Gemini Titanium",
+      "full": "Gemini Titanium: frontier cyber-defence model for approved partners in the Fairwind Beacon tier; performance claims are Google’s",
+      "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "flag": 0,
+      "open": 0,
+      "st": "preview",
+      "sec": 0
+    },
+    {
+      "id": "openai-20261218-gpt-live-1-2",
+      "ref": "openai-20261218-gpt-live-1-2",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "mod": [
+        "speech"
+      ],
+      "fam": "realtime",
+      "name": "GPT-Live-1.2",
+      "full": "GPT-Live-1.2: voice model with full-duplex video (listens, speaks and sees at once) in ChatGPT Voice",
+      "src": "https://openai.com/index/introducing-gpt-live-1-2",
+      "flag": 1,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "openai-20261221-gpt-6-2-cyber",
+      "ref": "openai-20261221-gpt-6-2-cyber",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gpt",
+      "name": "GPT-6.2 Cyber",
+      "full": "GPT-6.2 Cyber: exploit finding and patching model for select Daybreak Red customers, including via Amazon Bedrock",
+      "src": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "flag": 0,
+      "open": 0,
+      "st": "preview",
+      "sec": 0
+    },
+    {
+      "id": "openai-20261221-gpt-ada",
+      "ref": "openai-20261221-voyager-gpt-ada",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "mod": [
+        "llm"
+      ],
+      "fam": "gpt",
+      "name": "GPT-Ada (Voyager)",
+      "full": "GPT-Ada: first model offered through the OpenAI Voyager programme for companies and researchers; access by programme only",
+      "src": "https://openai.com/index/voyager",
+      "flag": 1,
+      "open": 0,
+      "st": "preview",
+      "sec": 0
+    },
+    {
+      "id": "google-202612-gemini-live-duplex-1",
+      "date": "2026-12",
+      "lab": "google",
+      "mod": [
+        "speech"
+      ],
+      "fam": "geminilive",
+      "name": "Gemini Live Duplex 1 / Gemini Live 1",
+      "full": "Gemini Live Duplex 1: Google’s first full-duplex model that sees, hears and speaks at once; Gemini Live 1 powers the Gemini app’s voice (exact dates not given in Google’s recap)",
+      "src": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "flag": 0,
+      "open": 0,
+      "st": "ga",
+      "sec": 0
+    },
+    {
+      "id": "mistral-20261216-mistral-5-preview",
+      "ref": "mistral-20261216-mistral-5-preview",
+      "date": "2026-12-16",
+      "lab": "mistral",
+      "mod": [
+        "llm"
+      ],
+      "fam": "mistral",
+      "name": "Mistral 5 Flash / Nano (preview)",
+      "full": "Mistral 5 Flash Preview (422B total, 24B active) and Nano Preview (95B, 7B active): open weights under the Mistral 5 Ecosystem Open-Weight licence, pretrained with NVIDIA",
+      "src": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "flag": 1,
+      "open": 1,
+      "st": "preview",
+      "sec": 0
+    },
+    {
+      "id": "nvidia-20261218-nemotron-cascade-3",
+      "date": "2026-12-18",
+      "lab": "nvidia",
+      "mod": [
+        "llm"
+      ],
+      "fam": "nemotron",
+      "name": "Nemotron-Labs Cascade 3 30B-A3B",
+      "full": "Nemotron-Labs Cascade 3: open 30B mixture-of-experts reasoning model (3B active) on the Nemotron 3 Nano base; OpenMDW licence",
+      "src": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "flag": 0,
+      "open": 1,
+      "st": "research",
+      "sec": 0
     }
   ]
 }

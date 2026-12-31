@@ -50,7 +50,10 @@ WEIGHTS = {  # hypothetical decision: three buyer profiles
 }
 
 def score(row, w):
-    return sum(w[c] * row[3 + i] for i, c in enumerate(CRIT)) / 5 * 100
+    total = 0.0
+    for i, c in enumerate(CRIT):   # plain left-to-right addition, so ties sort the same on every Python version
+        total += w[c] * row[3 + i]
+    return total / 5 * 100
 
 ranks = {}
 for prof, w in WEIGHTS.items():

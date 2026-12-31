@@ -2,16 +2,16 @@
   "about": "Last-updated date per interactive map (shown as the tag in its top-right corner). Maintained by scripts/build.py: the date changes only when the map's own content or its data file changes.",
   "maps": {
     "pages/lab-updates.html": {
-      "date": "2026-12-14",
-      "hash": "4f321c616aad"
+      "date": "2026-12-31",
+      "hash": "d7c391274ac1"
     },
     "pages/model-releases.html": {
-      "date": "2026-12-14",
-      "hash": "25538662e942"
+      "date": "2026-12-31",
+      "hash": "6ea89af6fde5"
     },
     "pages/benchmarks.html": {
-      "date": "2026-12-14",
-      "hash": "698982ade7a6"
+      "date": "2026-12-31",
+      "hash": "88ca7e09d061"
     },
     "pages/agi-waves.html": {
       "date": "2026-11-27",
@@ -22,8 +22,8 @@
       "hash": "d2609f895eec"
     },
     "pages/rsi-evolution.html": {
-      "date": "2026-12-26",
-      "hash": "afdced14c87d"
+      "date": "2026-12-31",
+      "hash": "1b4cf6adfcd4"
     },
     "pages/idea-flow.html": {
       "date": "2026-10-28",
@@ -58,8 +58,8 @@
       "hash": "5b6eef364e64"
     },
     "pages/stack-innovations.html": {
-      "date": "2026-12-14",
-      "hash": "3b67e564ad80"
+      "date": "2026-12-31",
+      "hash": "dade5ce446c6"
     },
     "pages/llm-api-journey.html": {
       "date": "2026-12-02",
@@ -146,8 +146,8 @@
       "hash": "fea54f9acdf2"
     },
     "pages/agent-incidents.html": {
-      "date": "2026-12-02",
-      "hash": "7991e053dc73"
+      "date": "2026-12-31",
+      "hash": "c61da09ba1ce"
     },
     "pages/agent-eval-lab.html": {
       "date": "2026-11-29",
@@ -170,8 +170,8 @@
       "hash": "8aba60776e17"
     },
     "pages/ai-market-map.html": {
-      "date": "2026-12-14",
-      "hash": "bd4b03553c0e"
+      "date": "2026-12-31",
+      "hash": "2d3e1478472d"
     },
     "pages/ai-investment-history.html": {
       "date": "2026-11-18",
@@ -186,20 +186,20 @@
       "hash": "c53065ce05f4"
     },
     "pages/claude-platform-rings.html": {
-      "date": "2026-12-14",
-      "hash": "40a46e6d32d2"
+      "date": "2026-12-31",
+      "hash": "4a6f3e62f9fb"
     },
     "pages/claude-evolution.html": {
-      "date": "2026-12-14",
-      "hash": "757117ff217e"
+      "date": "2026-12-31",
+      "hash": "4d9453a94bf5"
     },
     "pages/openai-platform-rings.html": {
-      "date": "2026-12-14",
-      "hash": "3a9785477b76"
+      "date": "2026-12-31",
+      "hash": "3eeb891faa3b"
     },
     "pages/openai-evolution.html": {
-      "date": "2026-12-14",
-      "hash": "65c82a8ad2da"
+      "date": "2026-12-31",
+      "hash": "f608fc2469c5"
     }
   }
 }

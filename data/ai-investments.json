@@ -198,6 +198,22 @@
       "stage": "Series B, ~$1B valuation (reported ⚠️)",
       "theme": "data & AI platform",
       "src": "https://theaiinsider.tech/2026/12/14/the-ai-insider-funding-pulse-6/"
+    },
+    {
+      "name": "Databricks",
+      "when": "2026-Q4",
+      "amt": 4,
+      "stage": "strategic, $236B valuation (reported)",
+      "theme": "data & AI platform",
+      "src": "https://digicreates.com/blog/startups/ai-startup-funding-december-2026-early-deals/"
+    },
+    {
+      "name": "Cyera",
+      "when": "2026-Q4",
+      "amt": 1,
+      "stage": "Series H, $20B valuation (reported ⚠️)",
+      "theme": "applications",
+      "src": "https://doomers.ai/startups/billion-dollar-rounds"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "about": "Frontier lab announcements, newest first. Curated by hand: every item links to its source. Dates are release/announcement dates; 'YYYY-MM' means only the month is confirmed. Benchmark and pricing facts are as announced by the lab.",
   "range": [
     "2021-10-01",
-    "2026-12-14"
+    "2026-12-31"
   ],
   "labs": [
     [
@@ -4513,6 +4513,210 @@
       "facts": [
         "DeepSeek-reported: Terminal-Bench 4.1 61.1, OSWorld 2.1 83.3 (Claude Code harness)"
       ],
+      "source": "https://api-docs.deepseek.com/updates",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261221-claude-opus-5-6",
+      "date": "2026-12-21",
+      "lab": "anthropic",
+      "type": "model",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Opus 5.6 for long-running agentic coding and knowledge work ($4 / $20 per million tokens) and Sonnet 5.6 for well-scoped coding and agent work ($2 / $10); Opus 5.6 needs 30-day data retention unless an organisation is eligible for zero retention.",
+      "facts": [
+        "Terminal-Bench 4.1 leaderboard: Opus 5.6 70.3%, Sonnet 5.6 69.4% (Claude Code, max)",
+        "Artificial Analysis index: Opus 5.6 65, Sonnet 5.6 59"
+      ],
+      "source": "https://docs.anthropic.com/en/release-notes/overview",
+      "flagship": true
+    },
+    {
+      "id": "anthropic-20261221-speed-limit-pilot",
+      "date": "2026-12-21",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Piloting a \"speed limit\" on AI self-improvement",
+      "summary": "Anthropic reports on its first 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research, part of keeping humans in the loop as AI does more of its own development.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261218-ai-research-safeguards",
+      "date": "2026-12-18",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Expanding safeguards on AI research",
+      "summary": "Starting with its next Opus model, Anthropic will block use of Claude for pretraining research, and says it has changed how public models are trained to slow how fast each improves at LLM research and development.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261216-model-hardware-standard-arm",
+      "date": "2026-12-16",
+      "lab": "anthropic",
+      "type": "product",
+      "title": "Model Hardware Standard with Arm",
+      "summary": "Anthropic, HHMI Janelia and Arm extend the Model Hardware Standard (MHS), a specification for AI agents to operate physical devices safely, to more equipment from sensors to robots.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261215-embedded-evaluators",
+      "date": "2026-12-15",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Principles for independent evaluators inside frontier labs",
+      "summary": "Seven policy principles for embedding independent evaluators in frontier AI companies.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "flagship": false
+    },
+    {
+      "id": "anthropic-20261215-disrupting-recruitment-operation",
+      "date": "2026-12-15",
+      "lab": "anthropic",
+      "type": "research",
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "Anthropic describes detecting and stopping the use of Claude in a deceptive recruitment operation linked to Russia’s war in Ukraine.",
+      "facts": [],
+      "source": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261221-voyager-gpt-ada",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "type": "model",
+      "title": "OpenAI Voyager and GPT-Ada",
+      "summary": "A programme giving companies and researchers access to OpenAI’s most capable models for hard problems; GPT-Ada is its first model, used in two physics preprints OpenAI describes.",
+      "facts": [],
+      "source": "https://openai.com/index/voyager",
+      "flagship": true
+    },
+    {
+      "id": "openai-20261221-gpt-6-2-cyber",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "type": "model",
+      "title": "GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "A model for finding exploits and patching them, for select Daybreak Red customers including through Amazon Bedrock; Daybreak Red customers also get GPT-6.3 Astra with fewer refusals for security work.",
+      "facts": [],
+      "source": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261218-gpt-live-1-2",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "type": "model",
+      "title": "GPT-Live-1.2 with full-duplex video",
+      "summary": "Voice model that listens, speaks and sees at the same time; live video in ChatGPT Voice on paid plans.",
+      "facts": [],
+      "source": "https://openai.com/index/introducing-gpt-live-1-2",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261222-safety-cases",
+      "date": "2026-12-22",
+      "lab": "openai",
+      "type": "research",
+      "title": "Safety cases required for research workloads",
+      "summary": "Every OpenAI research job involving inference now needs an approved safety case before it runs, enforced by an internal system called Control Room.",
+      "facts": [],
+      "source": "https://openai.com/index/openai-safety-cases-update",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261218-human-oversight-ai-research",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "type": "research",
+      "title": "Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI studies which consequential decisions agents make during its own research and how much people oversee them.",
+      "facts": [],
+      "source": "https://openai.com/index/human-oversight-of-ai-research",
+      "flagship": false
+    },
+    {
+      "id": "openai-20261218-etched-kernels",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "type": "research",
+      "title": "Models write inference kernels for new silicon (Etched)",
+      "summary": "With Etched, OpenAI models built and optimised a kernel for an architecture absent from their training data, reaching 97% of roofline in 28 hours (OpenAI’s figures).",
+      "facts": [],
+      "source": "https://openai.com/index/faster-inference-with-etched",
+      "flagship": false
+    },
+    {
+      "id": "google-20261218-gemini-helium",
+      "date": "2026-12-18",
+      "lab": "google",
+      "type": "model",
+      "title": "Gemini Helium",
+      "summary": "Fast, low-cost model building on Gemini Hydrogen; rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode.",
+      "facts": [
+        "Terminal-Bench 4.1 leaderboard: 60.6% (Antigravity CLI, xhigh)",
+        "Artificial Analysis index: 55"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "flagship": true
+    },
+    {
+      "id": "google-20261216-gemini-titanium",
+      "date": "2026-12-16",
+      "lab": "google",
+      "type": "model",
+      "title": "Gemini Titanium",
+      "summary": "Frontier cyber-defence model for approved partners through the new Fairwind Beacon tier.",
+      "facts": [],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "flagship": false
+    },
+    {
+      "id": "google-20261217-embeddinggemma-biomed",
+      "date": "2026-12-17",
+      "lab": "google",
+      "type": "model",
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Open multimodal embedding model mapping medical images, clinical text and single-cell gene-expression data into one space, for private, offline search and classification.",
+      "facts": [],
+      "source": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "flagship": false
+    },
+    {
+      "id": "mistral-20261216-mistral-5-preview",
+      "date": "2026-12-16",
+      "lab": "mistral",
+      "type": "model",
+      "title": "Mistral 5 Flash and Nano (preview, open weights)",
+      "summary": "Open-weight previews pretrained with NVIDIA through the Nemotron Coalition: Flash at 422B total / 24B active parameters and Nano at 95B / 7B.",
+      "facts": [],
+      "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "flagship": false
+    },
+    {
+      "id": "nvidia-20261218-nemotron-cascade-3",
+      "date": "2026-12-18",
+      "lab": "nvidia",
+      "type": "model",
+      "title": "Nemotron-Labs Cascade 3",
+      "summary": "Open 30B mixture-of-experts reasoning model with 3B active parameters, built on the Nemotron 3 Nano base.",
+      "facts": [],
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "flagship": false
+    },
+    {
+      "id": "deepseek-20261225-search-api-images",
+      "date": "2026-12-25",
+      "lab": "deepseek",
+      "type": "api",
+      "title": "Image search in the DeepSeek Search API",
+      "summary": "Text-to-image and image-to-image search on DeepSeek’s in-house search engine, billed like text search.",
+      "facts": [],
       "source": "https://api-docs.deepseek.com/updates",
       "flagship": false
     }

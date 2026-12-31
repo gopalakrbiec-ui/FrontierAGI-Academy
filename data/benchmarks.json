@@ -1,6 +1,6 @@
 {
   "about": "Hand-curated benchmark scores for frontier language models. Each score says who reported it: lab = the model's own lab; other = a competitor lab's published table; independent = a third-party evaluator. sec 1 = the figure reached us through a secondary source (⚠️). Scores run under different harnesses, effort settings or subsets are not directly comparable: read the note.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-31",
   "categories": [
     [
       "general",
@@ -2089,6 +2089,83 @@
       "src": "https://api-docs.deepseek.com/updates",
       "sec": 0,
       "note": "DeepSeek’s own figure; subset not stated"
+    },
+    {
+      "m": "anthropic-20261221-claude-opus-5-6",
+      "b": "terminal-bench-4-1",
+      "v": 70.3,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 31 Dec 2026"
+    },
+    {
+      "m": "anthropic-20261221-claude-sonnet-5-6",
+      "b": "terminal-bench-4-1",
+      "v": 69.4,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 31 Dec 2026"
+    },
+    {
+      "m": "google-20261218-gemini-helium",
+      "b": "terminal-bench-4-1",
+      "v": 60.6,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Antigravity CLI, xhigh; read 31 Dec 2026"
+    },
+    {
+      "m": "deepseek-20261214-v4-1-flash-1214",
+      "b": "terminal-bench-4-1",
+      "v": 57.0,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Terminal-Bench 4.1 leaderboard",
+      "src": "https://www.tbench.ai/leaderboard",
+      "sec": 0,
+      "note": "Agent: Claude Code, max; read 31 Dec 2026 (DeepSeek’s own figure: 61.1)"
+    },
+    {
+      "m": "anthropic-20261221-claude-opus-5-6",
+      "b": "aa-index-5",
+      "v": 65,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Artificial Analysis model page",
+      "src": "https://artificialanalysis.ai/models/claude-opus-5-6",
+      "sec": 0,
+      "note": "Highest effort listed; read 31 Dec 2026"
+    },
+    {
+      "m": "anthropic-20261221-claude-sonnet-5-6",
+      "b": "aa-index-5",
+      "v": 59,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Artificial Analysis model page",
+      "src": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+      "sec": 0,
+      "note": "Highest effort listed; read 31 Dec 2026"
+    },
+    {
+      "m": "google-20261218-gemini-helium",
+      "b": "aa-index-5",
+      "v": 55,
+      "d": "2026-12-31",
+      "rep": "independent",
+      "by": "Artificial Analysis model page",
+      "src": "https://artificialanalysis.ai/models/gemini-helium",
+      "sec": 0,
+      "note": "Highest effort listed; read 31 Dec 2026"
     }
   ]
 }
